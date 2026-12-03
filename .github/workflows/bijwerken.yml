@@ -1,0 +1,25 @@
+name: bijwerken
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Haal de cijfers op
+        run: |
+          for f in cijfers.json cijfers-plaats.csv cijfers-provincie.csv; do
+            curl -fsS --retry 3 "https://p2000overzicht.nl/data/$f" -o "data/$f.nieuw"
+            mv "data/$f.nieuw" "data/$f"
+          done
+          head -1 data/cijfers-plaats.csv | grep -q '^maand,provincie,plaats'
+      - name: Leg vast
+        run: |
+          git config user.name "Het bedrijf"
+          git config user.email "bedrijf@clardale.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: wekelijkse bijwerking" && git push
