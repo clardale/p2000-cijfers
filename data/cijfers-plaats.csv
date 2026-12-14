@@ -1713,1283 +1713,1573 @@ maand,provincie,plaats,brandweer,ambulance,politie,onbekend,totaal,dagen_geteld
 2026-11,Noord-Holland,Zwaagdijk-West,1,0,0,0,1,21
 2026-11,Overijssel,Zwartsluis,1,0,0,0,1,21
 2026-11,Drenthe,Zwiggelte,1,0,0,0,1,21
-2026-12,Noord-Holland,Amsterdam,237,1287,73,0,1597,7
-2026-12,Zuid-Holland,Rotterdam,201,1232,78,0,1511,7
-2026-12,,Den Haag,216,1088,53,0,1357,7
-2026-12,Noord-Brabant,Eindhoven,44,448,21,0,513,7
-2026-12,Noord-Brabant,Tilburg,39,412,19,0,470,7
-2026-12,Gelderland,Apeldoorn,23,200,155,0,378,7
-2026-12,Noord-Brabant,Breda,26,309,13,0,348,7
-2026-12,Utrecht,Utrecht,66,259,19,0,344,7
-2026-12,Zuid-Holland,Zoetermeer,35,247,7,0,289,7
-2026-12,Gelderland,Arnhem,33,232,16,0,281,7
-2026-12,Zuid-Holland,Leiden,38,225,12,0,275,7
-2026-12,,Almere,22,240,11,0,273,7
-2026-12,Zuid-Holland,Delft,31,218,12,0,261,7
-2026-12,Gelderland,Nijmegen,19,231,9,0,259,7
-2026-12,Zuid-Holland,Dordrecht,20,220,9,0,249,7
-2026-12,Noord-Brabant,'s-Hertogenbosch,18,207,7,0,232,7
-2026-12,Zuid-Holland,Alphen aan den Rijn,20,199,10,0,229,7
-2026-12,Zuid-Holland,Voorburg,16,192,1,0,209,7
-2026-12,Zuid-Holland,Schiedam,16,182,8,0,206,7
-2026-12,Noord-Holland,Haarlem,21,169,0,0,190,7
-2026-12,Zuid-Holland,Gouda,22,154,5,0,181,7
-2026-12,Zuid-Holland,Vlaardingen,27,144,7,0,178,7
-2026-12,Zuid-Holland,Spijkenisse,22,146,3,0,171,7
-2026-12,Utrecht,Amersfoort,20,143,7,0,170,7
-2026-12,Zuid-Holland,Capelle aan den IJssel,19,151,0,0,170,7
-2026-12,,Lelystad,13,148,6,0,167,7
-2026-12,Noord-Brabant,Bergen op Zoom,9,143,5,0,157,7
-2026-12,Noord-Brabant,Helmond,7,140,5,0,152,7
-2026-12,Noord-Holland,Alkmaar,14,132,0,0,146,7
-2026-12,Noord-Holland,Zaandam,7,136,0,0,143,7
-2026-12,Zuid-Holland,Leidschendam,28,108,6,0,142,7
-2026-12,Noord-Brabant,Roosendaal,4,132,4,0,140,7
-2026-12,Noord-Holland,Hoofddorp,15,122,0,0,137,7
-2026-12,Noord-Holland,Hilversum,24,103,5,0,132,7
-2026-12,Noord-Brabant,Oss,7,117,6,0,130,7
-2026-12,Zuid-Holland,Rijswijk,14,110,4,0,128,7
-2026-12,Noord-Holland,Amstelveen,15,108,3,0,126,7
-2026-12,Gelderland,Ede,15,104,6,0,125,7
-2026-12,Noord-Holland,Purmerend,10,113,0,0,123,7
-2026-12,Zuid-Holland,Nootdorp,3,115,0,0,118,7
-2026-12,Zuid-Holland,Naaldwijk,5,105,3,0,113,7
-2026-12,Zuid-Holland,Zwijndrecht,14,86,4,0,104,7
-2026-12,Zuid-Holland,Gorinchem,3,91,6,0,100,7
-2026-12,Noord-Brabant,Veldhoven,6,91,2,0,99,7
-2026-12,Zuid-Holland,Hoogvliet,13,77,8,0,98,7
-2026-12,Zuid-Holland,Barendrecht,7,76,14,0,97,7
-2026-12,Utrecht,Nieuwegein,4,86,5,0,95,7
-2026-12,Zuid-Holland,Hellevoetsluis,1,88,5,0,94,7
-2026-12,Gelderland,Harderwijk,9,82,2,0,93,7
-2026-12,Noord-Brabant,Etten-Leur,4,86,2,0,92,7
-2026-12,Zuid-Holland,Ridderkerk,5,78,7,0,90,7
-2026-12,Zuid-Holland,Noordwijk,4,82,3,0,89,7
-2026-12,Noord-Brabant,Oosterhout,1,86,2,0,89,7
-2026-12,Noord-Brabant,Uden,2,87,0,0,89,7
-2026-12,Zuid-Holland,Leiderdorp,13,72,3,0,88,7
-2026-12,Noord-Brabant,Waalwijk,4,79,3,0,86,7
-2026-12,Zuid-Holland,Katwijk,7,76,1,0,84,7
-2026-12,Gelderland,Doetinchem,9,72,2,0,83,7
-2026-12,,Den Helder,10,70,0,0,80,7
-2026-12,Noord-Holland,Beverwijk,13,65,0,0,78,7
-2026-12,Zeeland,Goes,1,74,3,0,78,7
-2026-12,Zeeland,Middelburg,6,70,2,0,78,7
-2026-12,Limburg,Geleen,8,65,4,0,77,7
-2026-12,Noord-Holland,Hoorn,3,72,2,0,77,7
-2026-12,Gelderland,Zutphen,3,69,3,0,75,7
-2026-12,Zuid-Holland,Hendrik-Ido-Ambacht,19,50,3,0,72,7
-2026-12,Zuid-Holland,Maassluis,4,64,2,0,70,7
-2026-12,Utrecht,Veenendaal,4,64,2,0,70,7
-2026-12,Zuid-Holland,Waddinxveen,14,51,2,0,67,7
-2026-12,Zuid-Holland,Wassenaar,11,53,3,0,67,7
-2026-12,Utrecht,Zeist,3,60,3,0,66,7
-2026-12,Gelderland,Nunspeet,0,62,2,0,64,7
-2026-12,Noord-Holland,Huizen,9,52,2,0,63,7
-2026-12,Noord-Brabant,Veghel,4,55,3,0,62,7
-2026-12,Noord-Brabant,Geldrop,0,58,2,0,60,7
-2026-12,Zuid-Holland,Oegstgeest,7,53,0,0,60,7
-2026-12,Zuid-Holland,Sliedrecht,8,52,0,0,60,7
-2026-12,,Terneuzen,6,51,2,0,59,7
-2026-12,Flevoland,Emmeloord,8,46,3,0,57,7
-2026-12,Zuid-Holland,Papendrecht,2,53,2,0,57,7
-2026-12,,Vlissingen,4,51,2,0,57,7
-2026-12,Gelderland,Culemborg,3,52,1,0,56,7
-2026-12,Groningen,Groningen,31,3,22,0,56,7
-2026-12,Gelderland,Barneveld,11,42,2,0,55,7
-2026-12,Noord-Brabant,Vught,13,40,2,0,55,7
-2026-12,Noord-Holland,Bussum,9,44,1,0,54,7
-2026-12,Noord-Holland,Heerhugowaard,1,53,0,0,54,7
-2026-12,Noord-Brabant,Oisterwijk,0,52,2,0,54,7
-2026-12,Limburg,Sittard,10,42,2,0,54,7
-2026-12,Flevoland,Zeewolde,9,41,4,0,54,7
-2026-12,Zuid-Holland,Bodegraven,9,42,2,0,53,7
-2026-12,Noord-Brabant,Oud Gastel,0,50,3,0,53,7
-2026-12,Noord-Brabant,Rosmalen,0,51,2,0,53,7
-2026-12,Noord-Holland,Heemskerk,1,51,0,0,52,7
-2026-12,Zuid-Holland,Voorschoten,5,42,3,0,50,7
-2026-12,Flevoland,Dronten,0,48,1,0,49,7
-2026-12,Gelderland,Groenlo,0,48,0,0,48,7
-2026-12,Noord-Holland,Nieuw-Vennep,10,38,0,0,48,7
-2026-12,Noord-Brabant,Raamsdonksveer,0,47,1,0,48,7
-2026-12,Overijssel,Enschede,25,8,14,0,47,7
-2026-12,Noord-Holland,Heemstede,5,42,0,0,47,7
-2026-12,Zuid-Holland,Den Hoorn (Zuid-Holland),7,37,2,0,46,7
-2026-12,Noord-Brabant,Dongen,5,41,0,0,46,7
-2026-12,Utrecht,Maarssen,6,38,1,0,45,7
-2026-12,Gelderland,Tiel,5,39,1,0,45,7
-2026-12,Noord-Brabant,Valkenswaard,3,41,1,0,45,7
-2026-12,Gelderland,Dieren,6,37,1,0,44,7
-2026-12,Utrecht,Soest,5,38,1,0,44,7
-2026-12,Limburg,Venlo,15,23,6,0,44,7
-2026-12,Zuid-Holland,Berkel en Rodenrijs,6,31,6,0,43,7
-2026-12,Noord-Brabant,Boxtel,2,41,0,0,43,7
-2026-12,Zuid-Holland,Krimpen aan den IJssel,3,39,1,0,43,7
-2026-12,Zuid-Holland,Oud-Beijerland,3,37,3,0,43,7
-2026-12,Noord-Holland,Wormerveer,4,39,0,0,43,7
-2026-12,Zuid-Holland,Alblasserdam,2,34,6,0,42,7
-2026-12,Gelderland,Beneden-Leeuwen,2,40,0,0,42,7
-2026-12,Limburg,Weert,6,36,0,0,42,7
-2026-12,Gelderland,Wijchen,1,40,1,0,42,7
-2026-12,Gelderland,Winterswijk,3,38,1,0,42,7
-2026-12,Zuid-Holland,Bleiswijk,7,27,7,0,41,7
-2026-12,Noord-Brabant,Nuenen,3,37,1,0,41,7
-2026-12,Noord-Holland,Volendam,3,38,0,0,41,7
-2026-12,Zuid-Holland,Dirksland,1,37,2,0,40,7
-2026-12,Limburg,Maastricht,24,9,7,0,40,7
-2026-12,Noord-Holland,Weesp,5,34,1,0,40,7
-2026-12,Noord-Brabant,Asten,2,37,0,0,39,7
-2026-12,Utrecht,Houten,6,32,1,0,39,7
-2026-12,Zeeland,Zierikzee,2,37,0,0,39,7
-2026-12,Noord-Holland,Aalsmeer,2,34,2,0,38,7
-2026-12,Gelderland,Duiven,2,34,2,0,38,7
-2026-12,Gelderland,Zevenaar,7,30,1,0,38,7
-2026-12,Noord-Holland,Diemen,4,30,3,0,37,7
-2026-12,Gelderland,Ermelo,7,28,2,0,37,7
-2026-12,Gelderland,Waardenburg,0,35,1,0,36,7
-2026-12,Gelderland,Wageningen,3,32,1,0,36,7
-2026-12,Noord-Brabant,Best,0,34,1,0,35,7
-2026-12,Noord-Holland,Heiloo,5,30,0,0,35,7
-2026-12,Noord-Holland,Blaricum,4,30,0,0,34,7
-2026-12,Gelderland,Groesbeek,2,29,3,0,34,7
-2026-12,Zeeland,Hulst,1,32,1,0,34,7
-2026-12,Noord-Holland,IJmuiden,2,32,0,0,34,7
-2026-12,Zuid-Holland,Poortugaal,2,31,1,0,34,7
-2026-12,Noord-Holland,Uithoorn,5,29,0,0,34,7
-2026-12,Gelderland,Elst,8,23,2,0,33,7
-2026-12,Zuid-Holland,Lisse,3,28,2,0,33,7
-2026-12,Noord-Brabant,Schijndel,3,30,0,0,33,7
-2026-12,Gelderland,'t Harde,1,31,0,0,32,7
-2026-12,Zuid-Holland,Hillegom,2,28,2,0,32,7
-2026-12,Zuid-Holland,Voorhout,1,30,1,0,32,7
-2026-12,Zuid-Holland,'s-Gravenzande,3,28,0,0,31,7
-2026-12,Noord-Brabant,Drunen,5,25,1,0,31,7
-2026-12,Fryslân,Leeuwarden,14,2,15,0,31,7
-2026-12,Zuid-Holland,Nieuwerkerk aan den IJssel,8,20,3,0,31,7
-2026-12,Noord-Holland,Schiphol,23,8,0,0,31,7
-2026-12,,Urk,6,23,2,0,31,7
-2026-12,Utrecht,Baarn,3,26,1,0,30,7
-2026-12,Noord-Brabant,Deurne,0,29,1,0,30,7
-2026-12,Noord-Holland,Noord-Scharwoude,0,30,0,0,30,7
-2026-12,Noord-Brabant,Bergeijk,1,28,0,0,29,7
-2026-12,Noord-Brabant,Cuijk,2,23,4,0,29,7
-2026-12,Utrecht,IJsselstein,4,23,2,0,29,7
-2026-12,Limburg,Roermond,12,15,2,0,29,7
-2026-12,Utrecht,Vianen,5,23,1,0,29,7
-2026-12,Utrecht,Woerden,3,26,0,0,29,7
-2026-12,Zuid-Holland,Europoort,13,6,9,0,28,7
-2026-12,Noord-Brabant,Goirle,0,28,0,0,28,7
-2026-12,Zuid-Holland,Pijnacker,4,24,0,0,28,7
-2026-12,Zuid-Holland,Rhoon,3,23,2,0,28,7
-2026-12,Noord-Brabant,Rijen,0,26,2,0,28,7
-2026-12,Zuid-Holland,Rozenburg,1,27,0,0,28,7
-2026-12,Noord-Holland,Schagen,4,24,0,0,28,7
-2026-12,Gelderland,Velp,1,25,2,0,28,7
-2026-12,Noord-Holland,Zandvoort,6,22,0,0,28,7
-2026-12,Overijssel,Zwolle,13,0,15,0,28,7
-2026-12,Noord-Brabant,Almkerk,0,27,0,0,27,7
-2026-12,Noord-Brabant,Boxmeer,5,21,1,0,27,7
-2026-12,Zuid-Holland,Rijnsburg,1,24,2,0,27,7
-2026-12,Gelderland,Ubbergen,0,27,0,0,27,7
-2026-12,Zuid-Holland,Brielle,5,21,0,0,26,7
-2026-12,Overijssel,Deventer,17,3,6,0,26,7
-2026-12,Gelderland,Heerde,2,23,1,0,26,7
-2026-12,Gelderland,Hengelo (Gld),2,20,4,0,26,7
-2026-12,Noord-Brabant,Kaatsheuvel,0,26,0,0,26,7
-2026-12,Noord-Brabant,Zevenbergen,1,25,0,0,26,7
-2026-12,Zuid-Holland,Bergschenhoek,3,19,3,0,25,7
-2026-12,Noord-Holland,Naarden,2,20,3,0,25,7
-2026-12,Noord-Brabant,Someren,2,19,4,0,25,7
-2026-12,Noord-Brabant,Vlijmen,2,22,1,0,25,7
-2026-12,Gelderland,Zaltbommel,5,20,0,0,25,7
-2026-12,Noord-Holland,Badhoevedorp,5,19,0,0,24,7
-2026-12,Gelderland,Bennekom,5,15,4,0,24,7
-2026-12,Noord-Brabant,Berkel-Enschot,0,23,1,0,24,7
-2026-12,Noord-Brabant,Beugen,0,24,0,0,24,7
-2026-12,Zeeland,IJzendijke,1,22,1,0,24,7
-2026-12,Gelderland,Nijkerk,4,17,3,0,24,7
-2026-12,Noord-Brabant,Son en Breugel,0,24,0,0,24,7
-2026-12,Noord-Brabant,Steenbergen,3,20,1,0,24,7
-2026-12,Noord-Holland,Velserbroek,3,21,0,0,24,7
-2026-12,Zuid-Holland,Wateringen,4,20,0,0,24,7
-2026-12,Zuid-Holland,Zevenhuizen (Zuid-Holland),5,18,1,0,24,7
-2026-12,Utrecht,De Meern,0,16,7,0,23,7
-2026-12,Gelderland,Didam,4,19,0,0,23,7
-2026-12,Noord-Brabant,Hoogerheide,0,22,1,0,23,7
-2026-12,Noord-Holland,Koog aan de Zaan,9,14,0,0,23,7
-2026-12,Zuid-Holland,Maasvlakte,20,3,0,0,23,7
-2026-12,Zuid-Holland,Moordrecht,8,13,2,0,23,7
-2026-12,Zuid-Holland,Bergambacht,0,22,0,0,22,7
-2026-12,Utrecht,Breukelen,4,15,3,0,22,7
-2026-12,Utrecht,Driebergen-Rijsenburg,7,15,0,0,22,7
-2026-12,Gelderland,Elburg,2,18,2,0,22,7
-2026-12,Noord-Brabant,Gilze,0,22,0,0,22,7
-2026-12,Zuid-Holland,Hoek van Holland,1,21,0,0,22,7
-2026-12,Noord-Brabant,Mierlo,0,20,2,0,22,7
-2026-12,Noord-Brabant,Oudenbosch,3,19,0,0,22,7
-2026-12,Noord-Brabant,Berlicum,0,20,1,0,21,7
-2026-12,Utrecht,Doorn,0,21,0,0,21,7
-2026-12,Gelderland,Epe,1,20,0,0,21,7
-2026-12,Noord-Brabant,Hapert,0,21,0,0,21,7
-2026-12,Zuid-Holland,Honselersdijk,5,14,2,0,21,7
-2026-12,Zuid-Holland,Klaaswaal,4,16,1,0,21,7
-2026-12,Gelderland,Lochem,1,19,1,0,21,7
-2026-12,Gelderland,Putten,1,16,4,0,21,7
-2026-12,Gelderland,Renkum,0,21,0,0,21,7
-2026-12,Drenthe,Emmen,13,0,7,0,20,7
-2026-12,,Enkhuizen,1,19,0,0,20,7
-2026-12,Limburg,Heerlen,12,5,3,0,20,7
-2026-12,Gelderland,Huissen,4,16,0,0,20,7
-2026-12,Noord-Holland,Krommenie,0,20,0,0,20,7
-2026-12,Noord-Holland,Wognum,0,20,0,0,20,7
-2026-12,Overijssel,Almelo,10,3,6,0,19,7
-2026-12,Noord-Brabant,Beek en Donk,0,19,0,0,19,7
-2026-12,Zuid-Holland,Krimpen aan de Lek,3,15,1,0,19,7
-2026-12,Zeeland,Kruiningen,0,19,0,0,19,7
-2026-12,Noord-Brabant,Oirschot,4,15,0,0,19,7
-2026-12,Zeeland,Oostburg,1,18,0,0,19,7
-2026-12,Zuid-Holland,Sassenheim,3,14,2,0,19,7
-2026-12,Noord-Brabant,Sint-Oedenrode,0,18,1,0,19,7
-2026-12,Utrecht,Vinkeveen,8,11,0,0,19,7
-2026-12,Utrecht,Vleuten,6,13,0,0,19,7
-2026-12,Noord-Holland,Zwaag,0,19,0,0,19,7
-2026-12,Noord-Holland,Bergen (NH),3,15,0,0,18,7
-2026-12,Gelderland,Beuningen Gld,2,16,0,0,18,7
-2026-12,Gelderland,Borculo,3,15,0,0,18,7
-2026-12,Noord-Holland,Castricum,1,17,0,0,18,7
-2026-12,Noord-Brabant,Halsteren,3,15,0,0,18,7
-2026-12,Noord-Holland,Laren,1,15,2,0,18,7
-2026-12,Utrecht,Leusden,4,13,1,0,18,7
-2026-12,Utrecht,Mijdrecht,1,17,0,0,18,7
-2026-12,Gelderland,Oosterbeek,3,14,1,0,18,7
-2026-12,Gelderland,Terschuur,0,12,6,0,18,7
-2026-12,Noord-Brabant,Waalre,0,18,0,0,18,7
-2026-12,Gelderland,Westervoort,0,18,0,0,18,7
-2026-12,Noord-Holland,Assendelft,0,17,0,0,17,7
-2026-12,Utrecht,Bunschoten-Spakenburg,3,14,0,0,17,7
-2026-12,Noord-Holland,Hoogkarspel,1,16,0,0,17,7
-2026-12,Noord-Holland,Julianadorp,0,17,0,0,17,7
-2026-12,Gelderland,Lichtenvoorde,0,17,0,0,17,7
-2026-12,Noord-Holland,Monnickendam,3,14,0,0,17,7
-2026-12,Zuid-Holland,Noordwijkerhout,3,13,1,0,17,7
-2026-12,Zuid-Holland,Oostvoorne,1,16,0,0,17,7
-2026-12,Gelderland,Voorthuizen,1,13,3,0,17,7
-2026-12,Utrecht,Wijk bij Duurstede,0,17,0,0,17,7
-2026-12,Gelderland,Bemmel,0,15,1,0,16,7
-2026-12,Zuid-Holland,Boskoop,0,16,0,0,16,7
-2026-12,Zuid-Holland,Botlek,10,3,3,0,16,7
-2026-12,Noord-Brabant,Eersel,0,16,0,0,16,7
-2026-12,Gelderland,Geldermalsen,1,14,1,0,16,7
-2026-12,Noord-Brabant,Gemert,0,16,0,0,16,7
-2026-12,Limburg,Gennep,0,15,1,0,16,7
-2026-12,Zuid-Holland,Hardinxveld-Giessendam,1,15,0,0,16,7
-2026-12,Noord-Brabant,Heesch,1,15,0,0,16,7
-2026-12,Zuid-Holland,Poeldijk,4,10,2,0,16,7
-2026-12,Zuid-Holland,Schoonhoven,0,15,1,0,16,7
-2026-12,Limburg,Susteren,9,6,1,0,16,7
-2026-12,Noord-Holland,Velsen-Zuid,1,15,0,0,16,7
-2026-12,Utrecht,Woudenberg,2,11,3,0,16,7
-2026-12,Noord-Brabant,Zeeland,0,15,1,0,16,7
-2026-12,Noord-Brabant,Zundert,2,14,0,0,16,7
-2026-12,Drenthe,Assen,6,1,8,0,15,7
-2026-12,Utrecht,Bilthoven,2,13,0,0,15,7
-2026-12,Gelderland,Doesburg,2,13,0,0,15,7
-2026-12,Noord-Brabant,Fijnaart,6,9,0,0,15,7
-2026-12,Noord-Brabant,Geertruidenberg,0,15,0,0,15,7
-2026-12,Limburg,Hoensbroek,5,8,2,0,15,7
-2026-12,Gelderland,Kesteren,0,15,0,0,15,7
-2026-12,Gelderland,Lienden,1,11,3,0,15,7
-2026-12,Noord-Brabant,Made,0,14,1,0,15,7
-2026-12,Noord-Brabant,Reusel,5,10,0,0,15,7
-2026-12,Noord-Brabant,Sint-Michielsgestel,0,15,0,0,15,7
-2026-12,Gelderland,Varsseveld,0,15,0,0,15,7
-2026-12,Noord-Holland,Velsen-Noord,5,10,0,0,15,7
-2026-12,Gelderland,Voorst,0,15,0,0,15,7
-2026-12,Gelderland,Warnsveld,1,14,0,0,15,7
-2026-12,Noord-Brabant,Werkendam,1,14,0,0,15,7
-2026-12,Noord-Holland,Westzaan,2,13,0,0,15,7
-2026-12,Noord-Brabant,Wijk en Aalburg,1,14,0,0,15,7
-2026-12,Zuid-Holland,Zoeterwoude,6,8,1,0,15,7
-2026-12,Limburg,Beek,1,11,2,0,14,7
-2026-12,Noord-Brabant,Boekel,0,14,0,0,14,7
-2026-12,Noord-Brabant,Budel,0,13,1,0,14,7
-2026-12,Noord-Holland,Den Burg,0,14,0,0,14,7
-2026-12,Gelderland,Eerbeek,7,7,0,0,14,7
-2026-12,Utrecht,Lopik,1,13,0,0,14,7
-2026-12,Zuid-Holland,Monster,3,11,0,0,14,7
-2026-12,,Muiden,1,11,2,0,14,7
-2026-12,Zuid-Holland,Reeuwijk,4,10,0,0,14,7
-2026-12,Utrecht,Rhenen,3,11,0,0,14,7
-2026-12,Noord-Brabant,Sprang-Capelle,1,12,1,0,14,7
-2026-12,Noord-Holland,Uitgeest,1,13,0,0,14,7
-2026-12,Gelderland,Ulft,1,13,0,0,14,7
-2026-12,Groningen,Veendam,11,1,2,0,14,7
-2026-12,Gelderland,Wezep,0,13,1,0,14,7
-2026-12,,Yerseke,2,12,0,0,14,7
-2026-12,Noord-Holland,Zwanenburg,1,13,0,0,14,7
-2026-12,Gelderland,Beusichem,10,3,0,0,13,7
-2026-12,Gelderland,Brummen,4,9,0,0,13,7
-2026-12,Zuid-Holland,Heinenoord,0,9,4,0,13,7
-2026-12,Utrecht,Leersum,3,9,1,0,13,7
-2026-12,Gelderland,Lunteren,1,12,0,0,13,7
-2026-12,Limburg,Nederweert,1,12,0,0,13,7
-2026-12,Zuid-Holland,Numansdorp,0,13,0,0,13,7
-2026-12,Noord-Holland,Oostzaan,2,11,0,0,13,7
-2026-12,Gelderland,Scherpenzeel,0,13,0,0,13,7
-2026-12,Limburg,Tegelen,5,7,1,0,13,7
-2026-12,Gelderland,Zelhem,2,11,0,0,13,7
-2026-12,Zuid-Holland,Zuid-Beijerland,1,12,0,0,13,7
-2026-12,Noord-Brabant,Alphen,2,10,0,0,12,7
-2026-12,Limburg,Born,1,11,0,0,12,7
-2026-12,Zuid-Holland,De Lier,1,10,1,0,12,7
-2026-12,Gelderland,Druten,2,10,0,0,12,7
-2026-12,Zeeland,Grijpskerke,0,12,0,0,12,7
-2026-12,Zuid-Holland,Hazerswoude-Rijndijk,3,9,0,0,12,7
-2026-12,Zuid-Holland,Heerjansdam,3,8,1,0,12,7
-2026-12,Noord-Brabant,Heeze,0,12,0,0,12,7
-2026-12,Noord-Holland,Kortenhoef,2,10,0,0,12,7
-2026-12,Utrecht,Leerdam,0,12,0,0,12,7
-2026-12,Zuid-Holland,Maasdam,1,11,0,0,12,7
-2026-12,Zuid-Holland,Maasdijk,2,8,2,0,12,7
-2026-12,Zuid-Holland,Nieuw-Lekkerland,5,7,0,0,12,7
-2026-12,Zuid-Holland,Nieuwveen,0,11,1,0,12,7
-2026-12,Zeeland,Oost-Souburg,0,12,0,0,12,7
-2026-12,Noord-Brabant,Ossendrecht,0,12,0,0,12,7
-2026-12,Zuid-Holland,Pernis,1,7,4,0,12,7
-2026-12,Zuid-Holland,Schelluinen,0,12,0,0,12,7
-2026-12,Utrecht,Soesterberg,7,5,0,0,12,7
-2026-12,Zuid-Holland,Sommelsdijk,0,12,0,0,12,7
-2026-12,Gelderland,Vuren,5,5,2,0,12,7
-2026-12,,Wieringerwerf,0,12,0,0,12,7
-2026-12,Noord-Holland,Zaandijk,2,10,0,0,12,7
-2026-12,Gelderland,Aalten,0,11,0,0,11,7
-2026-12,Noord-Brabant,Baarle-Nassau,2,9,0,0,11,7
-2026-12,Noord-Brabant,Bladel,2,9,0,0,11,7
-2026-12,Limburg,Brunssum,3,8,0,0,11,7
-2026-12,Zeeland,Burgh-Haamstede,1,9,1,0,11,7
-2026-12,Noord-Brabant,Dinteloord,1,9,1,0,11,7
-2026-12,Gelderland,Doorwerth,2,9,0,0,11,7
-2026-12,Noord-Holland,Edam,2,9,0,0,11,7
-2026-12,Utrecht,Eemnes,0,7,4,0,11,7
-2026-12,Noord-Brabant,Hoeven,0,10,1,0,11,7
-2026-12,Utrecht,Hoogland,2,9,0,0,11,7
-2026-12,Fryslân,Joure,10,0,1,0,11,7
-2026-12,Zeeland,Koewacht,2,9,0,0,11,7
-2026-12,Noord-Holland,Loosdrecht,1,10,0,0,11,7
-2026-12,Limburg,Nuth,3,8,0,0,11,7
-2026-12,Zuid-Holland,Oude-Tonge,1,10,0,0,11,7
-2026-12,Noord-Brabant,Prinsenbeek,1,9,1,0,11,7
-2026-12,Flevoland,Tollebeek,8,3,0,0,11,7
-2026-12,Noord-Brabant,Ulvenhout,0,11,0,0,11,7
-2026-12,Zeeland,Vogelwaarde,1,10,0,0,11,7
-2026-12,Noord-Brabant,Waspik,0,11,0,0,11,7
-2026-12,Utrecht,Abcoude,2,7,1,0,10,7
-2026-12,Noord-Holland,Amsterdam-Duivendrecht,3,6,1,0,10,7
-2026-12,Zeeland,Arnemuiden,0,10,0,0,10,7
-2026-12,Flevoland,Biddinghuizen,0,8,2,0,10,7
-2026-12,Noord-Brabant,Grave,0,9,1,0,10,7
-2026-12,Noord-Holland,Grootebroek,2,8,0,0,10,7
-2026-12,Noord-Brabant,Heeswijk-Dinther,0,10,0,0,10,7
-2026-12,Overijssel,Hengelo,6,1,3,0,10,7
-2026-12,Gelderland,Heteren,3,7,0,0,10,7
-2026-12,Noord-Brabant,Hilvarenbeek,1,9,0,0,10,7
-2026-12,Zeeland,Kapelle,0,9,1,0,10,7
-2026-12,Gelderland,Kerkdriel,4,6,0,0,10,7
-2026-12,Noord-Brabant,Klundert,2,8,0,0,10,7
-2026-12,Zuid-Holland,Lekkerkerk,0,10,0,0,10,7
-2026-12,Noord-Brabant,Loon op Zand,0,9,1,0,10,7
-2026-12,Utrecht,Maarn,4,6,0,0,10,7
-2026-12,Noord-Brabant,Mill,0,9,1,0,10,7
-2026-12,Noord-Brabant,Moerdijk,2,7,1,0,10,7
-2026-12,Gelderland,Neede,1,9,0,0,10,7
-2026-12,Zuid-Holland,Puttershoek,0,9,1,0,10,7
-2026-12,Noord-Brabant,Rijsbergen,2,8,0,0,10,7
-2026-12,Noord-Brabant,Sint Willebrord,0,10,0,0,10,7
-2026-12,Noord-Brabant,Sleeuwijk,1,6,3,0,10,7
-2026-12,Noord-Brabant,Terheijden,3,7,0,0,10,7
-2026-12,Zeeland,Tholen,0,10,0,0,10,7
-2026-12,Gelderland,Ugchelen,0,8,2,0,10,7
-2026-12,Gelderland,Vaassen,2,8,0,0,10,7
-2026-12,Noord-Holland,Wormer,0,10,0,0,10,7
-2026-12,Gelderland,'s-Heerenberg,1,8,0,0,9,7
-2026-12,Utrecht,Amerongen,1,7,1,0,9,7
-2026-12,Noord-Holland,Berkhout,2,7,0,0,9,7
-2026-12,Noord-Holland,Blokker,1,8,0,0,9,7
-2026-12,Utrecht,De Bilt,1,7,1,0,9,7
-2026-12,Noord-Holland,De Kwakel,0,9,0,0,9,7
-2026-12,Noord-Brabant,Den Dungen,0,9,0,0,9,7
-2026-12,Zuid-Holland,Haastrecht,4,5,0,0,9,7
-2026-12,Utrecht,Harmelen,1,7,1,0,9,7
-2026-12,Limburg,Heythuysen,0,8,1,0,9,7
-2026-12,Zeeland,Hoek,5,4,0,0,9,7
-2026-12,Gelderland,Lent,1,7,1,0,9,7
-2026-12,Noord-Holland,Lijnden,0,9,0,0,9,7
-2026-12,Noord-Brabant,Luyksgestel,0,9,0,0,9,7
-2026-12,Gelderland,Malden,2,7,0,0,9,7
-2026-12,,Medemblik,1,8,0,0,9,7
-2026-12,Zuid-Holland,Middelharnis,0,8,1,0,9,7
-2026-12,Noord-Brabant,Moergestel,0,9,0,0,9,7
-2026-12,Zeeland,Nieuwerkerk,4,5,0,0,9,7
-2026-12,Fryslân,Oldeholtwolde,6,2,1,0,9,7
-2026-12,Zuid-Holland,Ouddorp,1,7,1,0,9,7
-2026-12,Noord-Brabant,Ravenstein,0,9,0,0,9,7
-2026-12,Gelderland,Ruurlo,0,9,0,0,9,7
-2026-12,Noord-Holland,Schoorl,1,8,0,0,9,7
-2026-12,Noord-Brabant,Udenhout,0,9,0,0,9,7
-2026-12,Noord-Holland,Zuid-Scharwoude,2,7,0,0,9,7
-2026-12,Noord-Brabant,Bavel,0,8,0,0,8,7
-2026-12,Gelderland,Beekbergen,0,6,2,0,8,7
-2026-12,Noord-Holland,Bloemendaal,0,8,0,0,8,7
-2026-12,Overijssel,Borne,5,0,3,0,8,7
-2026-12,Zeeland,Breskens,0,8,0,0,8,7
-2026-12,Overijssel,Diffelen,4,0,4,0,8,7
-2026-12,Gelderland,Dinxperlo,1,7,0,0,8,7
-2026-12,Gelderland,Dodewaard,1,7,0,0,8,7
-2026-12,Fryslân,Drachten,4,1,3,0,8,7
-2026-12,Noord-Holland,Egmond aan Zee,0,8,0,0,8,7
-2026-12,Gelderland,Eibergen,1,7,0,0,8,7
-2026-12,Noord-Brabant,Haps,0,7,1,0,8,7
-2026-12,Drenthe,Hoogeveen,4,1,3,0,8,7
-2026-12,Overijssel,Kampen,6,0,2,0,8,7
-2026-12,Zeeland,Koudekerke,0,8,0,0,8,7
-2026-12,Noord-Brabant,Lage Zwaluwe,0,8,0,0,8,7
-2026-12,Zuid-Holland,Leimuiden,0,8,0,0,8,7
-2026-12,Limburg,Maastricht-Airport,0,8,0,0,8,7
-2026-12,Drenthe,Meppel,7,0,1,0,8,7
-2026-12,Limburg,Milsbeek,3,4,1,0,8,7
-2026-12,Zuid-Holland,Moerkapelle,0,8,0,0,8,7
-2026-12,Zuid-Holland,Ooltgensplaat,0,6,2,0,8,7
-2026-12,Limburg,Ospel,1,7,0,0,8,7
-2026-12,Zeeland,Poortvliet,0,8,0,0,8,7
-2026-12,Gelderland,Rheden,0,7,1,0,8,7
-2026-12,Zuid-Holland,Roelofarendsveen,2,6,0,0,8,7
-2026-12,Noord-Brabant,Schaijk,1,7,0,0,8,7
-2026-12,Zuid-Holland,Strijen,0,7,1,0,8,7
-2026-12,Gelderland,Twello,5,2,1,0,8,7
-2026-12,Gelderland,Uddel,2,6,0,0,8,7
-2026-12,Limburg,Urmond,0,5,3,0,8,7
-2026-12,Noord-Holland,Vijfhuizen,1,7,0,0,8,7
-2026-12,Noord-Holland,Watergang,1,7,0,0,8,7
-2026-12,Gelderland,Zeddam,0,8,0,0,8,7
-2026-12,Zuid-Holland,'s-Gravendeel,1,6,0,0,7,7
-2026-12,Utrecht,Benschop,2,4,1,0,7,7
-2026-12,Noord-Brabant,Bosschenhoofd,1,5,1,0,7,7
-2026-12,Noord-Holland,Bovenkarspel,0,7,0,0,7,7
-2026-12,Gelderland,Echteld,1,2,4,0,7,7
-2026-12,Limburg,Elsloo (Limburg),0,6,1,0,7,7
-2026-12,Zuid-Holland,Goedereede,1,5,1,0,7,7
-2026-12,Gelderland,Gorssel,2,5,0,0,7,7
-2026-12,Zuid-Holland,Gouderak,1,6,0,0,7,7
-2026-12,Noord-Holland,Halfweg,2,5,0,0,7,7
-2026-12,Noord-Brabant,Helvoirt,3,4,0,0,7,7
-2026-12,Zuid-Holland,Hoogblokland,0,6,1,0,7,7
-2026-12,Groningen,Hoogezand,4,0,3,0,7,7
-2026-12,Limburg,Landgraaf,5,1,1,0,7,7
-2026-12,Noord-Brabant,Leende,2,5,0,0,7,7
-2026-12,Limburg,Maasbree,7,0,0,0,7,7
-2026-12,Limburg,Meijel,0,6,1,0,7,7
-2026-12,Noord-Holland,Middenmeer,0,7,0,0,7,7
-2026-12,Utrecht,Montfoort,1,5,1,0,7,7
-2026-12,Zuid-Holland,Nieuwkoop,0,6,1,0,7,7
-2026-12,Overijssel,Oldenzaal,6,0,1,0,7,7
-2026-12,Zuid-Holland,Oud Ade,3,3,1,0,7,7
-2026-12,Noord-Holland,Ouderkerk aan de Amstel,0,6,1,0,7,7
-2026-12,Utrecht,Oudewater,1,6,0,0,7,7
-2026-12,Noord-Holland,Rijsenhout,1,6,0,0,7,7
-2026-12,Noord-Brabant,Rucphen,0,7,0,0,7,7
-2026-12,Noord-Holland,Santpoort-Noord,1,6,0,0,7,7
-2026-12,Gelderland,Silvolde,0,7,0,0,7,7
-2026-12,Noord-Brabant,Sprundel,1,6,0,0,7,7
-2026-12,Groningen,Stadskanaal,5,0,2,0,7,7
-2026-12,Limburg,Stein,0,7,0,0,7,7
-2026-12,Gelderland,Terborg,0,7,0,0,7,7
-2026-12,Noord-Brabant,Teteringen,0,7,0,0,7,7
-2026-12,Gelderland,Vorden,1,6,0,0,7,7
-2026-12,Noord-Brabant,Aarle-Rixtel,0,6,0,0,6,7
-2026-12,Gelderland,Ammerzoden,0,6,0,0,6,7
-2026-12,Zeeland,Axel,1,5,0,0,6,7
-2026-12,Gelderland,Brakel,0,6,0,0,6,7
-2026-12,Utrecht,Bunnik,0,4,2,0,6,7
-2026-12,Overijssel,De Pol,4,2,0,0,6,7
-2026-12,Overijssel,Dedemsvaart,6,0,0,0,6,7
-2026-12,Gelderland,Deil,2,3,1,0,6,7
-2026-12,Zuid-Holland,Delfgauw,1,5,0,0,6,7
-2026-12,,Den Oever,3,3,0,0,6,7
-2026-12,Noord-Holland,Driehuis (Noord-Holland),0,6,0,0,6,7
-2026-12,Gelderland,Eefde,1,4,1,0,6,7
-2026-12,Gelderland,Elspeet,0,6,0,0,6,7
-2026-12,Utrecht,Elst Ut,0,6,0,0,6,7
-2026-12,Drenthe,Emmer-Compascuum,5,0,1,0,6,7
-2026-12,Fryslân,Franeker,5,0,1,0,6,7
-2026-12,Gelderland,Gaanderen,0,5,1,0,6,7
-2026-12,Noord-Brabant,Geffen,0,6,0,0,6,7
-2026-12,Gelderland,Giesbeek,0,6,0,0,6,7
-2026-12,Zuid-Holland,Giessenburg,0,5,1,0,6,7
-2026-12,Zuid-Holland,Groot-Ammers,2,4,0,0,6,7
-2026-12,Noord-Brabant,Haaren,0,6,0,0,6,7
-2026-12,Gelderland,Hoevelaken,1,5,0,0,6,7
-2026-12,Limburg,Kerkrade,2,1,3,0,6,7
-2026-12,,Kloosterzande,0,6,0,0,6,7
-2026-12,Zuid-Holland,Kwintsheul,0,6,0,0,6,7
-2026-12,Noord-Holland,Landsmeer,1,5,0,0,6,7
-2026-12,Zeeland,Lewedorp,2,4,0,0,6,7
-2026-12,Utrecht,Loenen aan de Vecht,1,5,0,0,6,7
-2026-12,Zuid-Holland,Mijnsheerenland,0,6,0,0,6,7
-2026-12,Noord-Holland,Nederhorst den Berg,0,6,0,0,6,7
-2026-12,Noord-Brabant,Nispen,1,4,1,0,6,7
-2026-12,Noord-Brabant,Nistelrode,1,5,0,0,6,7
-2026-12,Gelderland,Oldebroek,0,6,0,0,6,7
-2026-12,Gelderland,Oosterwolde Gld,1,5,0,0,6,7
-2026-12,Noord-Holland,Oudorp,0,6,0,0,6,7
-2026-12,Limburg,Schinveld,5,1,0,0,6,7
-2026-12,Noord-Brabant,Sint Anthonis,0,6,0,0,6,7
-2026-12,Noord-Holland,Sint Pancras,0,6,0,0,6,7
-2026-12,Zeeland,Sluiskil,1,5,0,0,6,7
-2026-12,Fryslân,Sneek,4,0,2,0,6,7
-2026-12,Flevoland,Swifterbant,1,5,0,0,6,7
-2026-12,Zuid-Holland,Ter Aar,0,6,0,0,6,7
-2026-12,Noord-Holland,Tuitjenhorn,2,4,0,0,6,7
-2026-12,Limburg,Ulestraten,6,0,0,0,6,7
-2026-12,Fryslân,Waaksens,6,0,0,0,6,7
-2026-12,Gelderland,Wapenveld,1,5,0,0,6,7
-2026-12,Gelderland,Wehl,1,5,0,0,6,7
-2026-12,Noord-Brabant,Wernhout,0,6,0,0,6,7
-2026-12,Zuid-Holland,Westmaas,0,6,0,0,6,7
-2026-12,Noord-Brabant,Woudrichem,0,6,0,0,6,7
-2026-12,Noord-Brabant,Zegge,0,6,0,0,6,7
-2026-12,Noord-Holland,Zwaanshoek,1,5,0,0,6,7
-2026-12,Zuid-Holland,Achthuizen,1,4,0,0,5,7
-2026-12,Noord-Holland,Akersloot,0,5,0,0,5,7
-2026-12,Noord-Holland,Avenhorn,1,4,0,0,5,7
-2026-12,Noord-Holland,Beets,1,4,0,0,5,7
-2026-12,Groningen,Bellingwolde,5,0,0,0,5,7
-2026-12,Noord-Brabant,Berghem,0,5,0,0,5,7
-2026-12,Fryslân,Bolsward,4,1,0,0,5,7
-2026-12,Utrecht,Bosch en Duin,0,4,1,0,5,7
-2026-12,Noord-Holland,Breezand,0,5,0,0,5,7
-2026-12,Noord-Brabant,Dorst,1,4,0,0,5,7
-2026-12,Noord-Brabant,Drimmelen,0,5,0,0,5,7
-2026-12,Noord-Holland,Duivendrecht,2,3,0,0,5,7
-2026-12,Limburg,Echt,2,3,0,0,5,7
-2026-12,Noord-Holland,Egmond aan den Hoef,2,3,0,0,5,7
-2026-12,Noord-Brabant,Esch,1,4,0,0,5,7
-2026-12,Groningen,Finsterwolde,5,0,0,0,5,7
-2026-12,Gelderland,Gameren,0,5,0,0,5,7
-2026-12,Gelderland,Garderen,0,5,0,0,5,7
-2026-12,Gelderland,Gendringen,0,5,0,0,5,7
-2026-12,Gelderland,Gendt,1,3,1,0,5,7
-2026-12,Overijssel,Haaksbergen,1,4,0,0,5,7
-2026-12,Limburg,Haelen,1,3,1,0,5,7
-2026-12,Zeeland,Heinkenszand,0,5,0,0,5,7
-2026-12,Noord-Brabant,Hoogeloon,0,5,0,0,5,7
-2026-12,Limburg,Horn,2,3,0,0,5,7
-2026-12,Noord-Holland,Katwoude,1,4,0,0,5,7
-2026-12,Limburg,Kelpen-Oler,2,3,0,0,5,7
-2026-12,Zeeland,Kortgene,0,5,0,0,5,7
-2026-12,Noord-Brabant,Landhorst,2,2,1,0,5,7
-2026-12,Utrecht,Lexmond,0,4,1,0,5,7
-2026-12,Noord-Brabant,Liessel,0,4,1,0,5,7
-2026-12,Utrecht,Linschoten,0,4,1,0,5,7
-2026-12,Noord-Holland,Lutjebroek,0,5,0,0,5,7
-2026-12,Noord-Holland,Lutjewinkel,0,5,0,0,5,7
-2026-12,Zuid-Holland,Maasland,2,3,0,0,5,7
-2026-12,Utrecht,Meerkerk,2,2,1,0,5,7
-2026-12,Zuid-Holland,Melissant,2,3,0,0,5,7
-2026-12,Noord-Holland,Midwoud,1,4,0,0,5,7
-2026-12,Gelderland,Millingen aan de Rijn,0,5,0,0,5,7
-2026-12,Limburg,Mook,0,5,0,0,5,7
-2026-12,Noord-Brabant,Nieuwendijk,0,4,1,0,5,7
-2026-12,Overijssel,Nieuwleusen,5,0,0,0,5,7
-2026-12,Overijssel,Nijverdal,1,3,1,0,5,7
-2026-12,Noord-Brabant,Oost West en Middelbeers,0,5,0,0,5,7
-2026-12,Noord-Holland,Oosthuizen,0,5,0,0,5,7
-2026-12,Zeeland,Oostkapelle,3,2,0,0,5,7
-2026-12,,Ritthem,0,5,0,0,5,7
-2026-12,Drenthe,Roden,3,0,2,0,5,7
-2026-12,Noord-Holland,Rozenburg (Noord-Holland),0,5,0,0,5,7
-2026-12,Zeeland,Sas van Gent,0,5,0,0,5,7
-2026-12,Noord-Holland,Spaarndam,0,5,0,0,5,7
-2026-12,Noord-Holland,Spanbroek,0,5,0,0,5,7
-2026-12,Zeeland,Spui,0,5,0,0,5,7
-2026-12,Noord-Brabant,Sterksel,2,3,0,0,5,7
-2026-12,Zuid-Holland,Streefkerk,0,5,0,0,5,7
-2026-12,Noord-Holland,Venhuizen,1,4,0,0,5,7
-2026-12,Limburg,Venray,1,3,1,0,5,7
-2026-12,Noord-Brabant,Volkel,0,5,0,0,5,7
-2026-12,Zuid-Holland,Woubrugge,2,3,0,0,5,7
-2026-12,Zeeland,Zaamslag,0,4,1,0,5,7
-2026-12,Zeeland,'s-Heerenhoek,0,4,0,0,4,7
-2026-12,Noord-Holland,'t Veld,0,4,0,0,4,7
-2026-12,,Andijk,1,3,0,0,4,7
-2026-12,Gelderland,Angeren,0,4,0,0,4,7
-2026-12,Noord-Holland,Anna Paulowna,1,3,0,0,4,7
-2026-12,Gelderland,Babberich,4,0,0,0,4,7
-2026-12,Noord-Brabant,Bakel,0,4,0,0,4,7
-2026-12,Noord-Holland,Barsingerhorn,3,1,0,0,4,7
-2026-12,Zeeland,Borssele,0,4,0,0,4,7
-2026-12,,Brouwershaven,1,3,0,0,4,7
-2026-12,Fryslân,Buitenpost,3,0,1,0,4,7
-2026-12,Noord-Holland,Burgerbrug,0,4,0,0,4,7
-2026-12,Noord-Holland,De Rijp,0,4,0,0,4,7
-2026-12,Overijssel,Den Ham,0,2,2,0,4,7
-2026-12,Gelderland,Doornspijk,1,3,0,0,4,7
-2026-12,Gelderland,Drempt,0,4,0,0,4,7
-2026-12,Flevoland,Ens,1,3,0,0,4,7
-2026-12,Noord-Brabant,Erp,0,4,0,0,4,7
-2026-12,Gelderland,Ewijk,2,2,0,0,4,7
-2026-12,Noord-Brabant,Gassel,0,3,1,0,4,7
-2026-12,Zuid-Holland,Geervliet,0,4,0,0,4,7
-2026-12,Overijssel,Goor,1,3,0,0,4,7
-2026-12,Zeeland,Groede,1,3,0,0,4,7
-2026-12,Fryslân,Grou,2,0,2,0,4,7
-2026-12,Noord-Brabant,Hank,0,3,1,0,4,7
-2026-12,Gelderland,Hattemerbroek,0,3,1,0,4,7
-2026-12,Zuid-Holland,Heenvliet,1,3,0,0,4,7
-2026-12,Fryslân,Heerenveen,3,0,1,0,4,7
-2026-12,Noord-Brabant,Heijningen,0,4,0,0,4,7
-2026-12,Noord-Brabant,Herpen,0,4,0,0,4,7
-2026-12,Noord-Brabant,Heusden (Asten),1,3,0,0,4,7
-2026-12,Gelderland,Hierden,2,2,0,0,4,7
-2026-12,Utrecht,Hooglanderveen,0,3,1,0,4,7
-2026-12,Zuid-Holland,Hoogmade,2,2,0,0,4,7
-2026-12,Gelderland,Horssen,0,4,0,0,4,7
-2026-12,Noord-Holland,Ilpendam,0,4,0,0,4,7
-2026-12,Gelderland,Kilder,0,4,0,0,4,7
-2026-12,Zeeland,Kloetinge,0,4,0,0,4,7
-2026-12,Noord-Brabant,Kruisland,1,3,0,0,4,7
-2026-12,Noord-Holland,Kudelstaart,0,4,0,0,4,7
-2026-12,Noord-Brabant,Langenboom,1,3,0,0,4,7
-2026-12,Noord-Holland,Limmen,0,4,0,0,4,7
-2026-12,Flevoland,Luttelgeest,1,2,1,0,4,7
-2026-12,Overijssel,Markelo,0,4,0,0,4,7
-2026-12,Flevoland,Marknesse,0,4,0,0,4,7
-2026-12,Gelderland,Meteren,0,4,0,0,4,7
-2026-12,Limburg,Munstergeleen,1,3,0,0,4,7
-2026-12,Noord-Brabant,Nuland,1,3,0,0,4,7
-2026-12,Gelderland,Ochten,1,3,0,0,4,7
-2026-12,Noord-Brabant,Oeffelt,1,3,0,0,4,7
-2026-12,Noord-Holland,Oostwoud,2,2,0,0,4,7
-2026-12,Zeeland,Oud-Vossemeer,0,4,0,0,4,7
-2026-12,Noord-Holland,Oude Meer,4,0,0,0,4,7
-2026-12,Zuid-Holland,Ouderkerk aan den IJssel,3,1,0,0,4,7
-2026-12,Noord-Holland,Oudesluis,3,1,0,0,4,7
-2026-12,Overijssel,Raalte,2,0,2,0,4,7
-2026-12,Noord-Brabant,Raamsdonk,0,3,1,0,4,7
-2026-12,Utrecht,Renswoude,0,2,2,0,4,7
-2026-12,Zuid-Holland,Rijpwetering,1,3,0,0,4,7
-2026-12,Overijssel,Rijssen,2,2,0,0,4,7
-2026-12,Zeeland,Rilland,0,2,2,0,4,7
-2026-12,Zuid-Holland,Rockanje,0,4,0,0,4,7
-2026-12,Noord-Brabant,Schijf,0,4,0,0,4,7
-2026-12,Zeeland,Sint Kruis,2,1,1,0,4,7
-2026-12,Limburg,Spaubeek,1,1,2,0,4,7
-2026-12,Noord-Brabant,Standdaarbuiten,0,4,0,0,4,7
-2026-12,Overijssel,Steenwijk,3,0,1,0,4,7
-2026-12,Zuid-Holland,Stellendam,0,4,0,0,4,7
-2026-12,Noord-Brabant,Strijbeek,1,2,1,0,4,7
-2026-12,Groningen,Ter Apel,2,0,2,0,4,7
-2026-12,Limburg,Vijlen,4,0,0,0,4,7
-2026-12,Noord-Brabant,Vinkel,1,3,0,0,4,7
-2026-12,Limburg,Voerendaal,4,0,0,0,4,7
-2026-12,Overijssel,Vroomshoop,3,0,1,0,4,7
-2026-12,Noord-Brabant,Wagenberg,0,4,0,0,4,7
-2026-12,Zuid-Holland,Warmond,1,3,0,0,4,7
-2026-12,Gelderland,Wenum Wiesel,0,4,0,0,4,7
-2026-12,Noord-Holland,Wervershoof,0,4,0,0,4,7
-2026-12,Noord-Holland,Weteringbrug,1,3,0,0,4,7
-2026-12,Gelderland,Weurt,1,3,0,0,4,7
-2026-12,Noord-Holland,Wijdewormer,0,4,0,0,4,7
-2026-12,Noord-Brabant,Willemstad,0,4,0,0,4,7
-2026-12,Utrecht,Wilnis,0,4,0,0,4,7
-2026-12,Noord-Brabant,Zevenbergschen Hoek,0,4,0,0,4,7
-2026-12,Zeeland,Zuiddorpe,1,2,1,0,4,7
-2026-12,Zuid-Holland,Zuidland,0,4,0,0,4,7
-2026-12,Zuid-Holland,Zwammerdam,1,3,0,0,4,7
-2026-12,Zuid-Holland,Zwartewaal,0,3,1,0,4,7
-2026-12,Zeeland,'s-Heer Arendskerke,0,3,0,0,3,7
-2026-12,Gelderland,Aalst,1,2,0,0,3,7
-2026-12,Noord-Holland,Aerdenhout,0,3,0,0,3,7
-2026-12,Limburg,Amstenrade,0,3,0,0,3,7
-2026-12,Zuid-Holland,Arkel,1,2,0,0,3,7
-2026-12,Gelderland,Asch,0,2,1,0,3,7
-2026-12,Limburg,Baexem,0,3,0,0,3,7
-2026-12,Gelderland,Beesd,0,3,0,0,3,7
-2026-12,Drenthe,Beilen,1,0,2,0,3,7
-2026-12,Noord-Holland,Bennebroek,0,3,0,0,3,7
-2026-12,Zuid-Holland,Benthuizen,3,0,0,0,3,7
-2026-12,Noord-Holland,Bentveld,0,3,0,0,3,7
-2026-12,Gelderland,Berg en Dal,0,3,0,0,3,7
-2026-12,Zuid-Holland,Berkenwoude,0,3,0,0,3,7
-2026-12,Noord-Holland,Broek op Langedijk,0,3,0,0,3,7
-2026-12,Gelderland,Bruchem,3,0,0,0,3,7
-2026-12,Limburg,Buchten,1,1,1,0,3,7
-2026-12,Noord-Brabant,Budel-Schoot,0,3,0,0,3,7
-2026-12,Gelderland,Buren,0,3,0,0,3,7
-2026-12,Zeeland,Cadzand,1,2,0,0,3,7
-2026-12,Drenthe,Coevorden,3,0,0,0,3,7
-2026-12,,De Cocksdorp,2,1,0,0,3,7
-2026-12,Noord-Holland,De Goorn,0,3,0,0,3,7
-2026-12,,Delfzijl,3,0,0,0,3,7
-2026-12,Utrecht,Den Dolder,1,2,0,0,3,7
-2026-12,Overijssel,Denekamp,2,0,1,0,3,7
-2026-12,Gelderland,Doornenburg,0,3,0,0,3,7
-2026-12,Gelderland,Dreumel,1,2,0,0,3,7
-2026-12,Gelderland,Driel,0,3,0,0,3,7
-2026-12,Limburg,Ell,0,2,1,0,3,7
-2026-12,Gelderland,Enspijk,0,2,1,0,3,7
-2026-12,Overijssel,Enter,1,0,2,0,3,7
-2026-12,Groningen,Farmsum,3,0,0,0,3,7
-2026-12,Gelderland,Geesteren (Gelderland),0,3,0,0,3,7
-2026-12,Noord-Brabant,Gemonde,0,3,0,0,3,7
-2026-12,Zuid-Holland,Goudswaard,0,3,0,0,3,7
-2026-12,Noord-Holland,Groet,0,3,0,0,3,7
-2026-12,Overijssel,Hardenberg,3,0,0,0,3,7
-2026-12,Groningen,Haren Gn,2,0,1,0,3,7
-2026-12,Overijssel,Hasselt,3,0,0,0,3,7
-2026-12,Zuid-Holland,Hazerswoude-Dorp,2,1,0,0,3,7
-2026-12,Gelderland,Hedel,1,2,0,0,3,7
-2026-12,Gelderland,Heelsum,0,3,0,0,3,7
-2026-12,Limburg,Helden,0,3,0,0,3,7
-2026-12,Overijssel,Hellendoorn,3,0,0,0,3,7
-2026-12,Limburg,Herkenbosch,2,1,0,0,3,7
-2026-12,Limburg,Horst,0,3,0,0,3,7
-2026-12,Noord-Brabant,Huijbergen,0,3,0,0,3,7
-2026-12,Utrecht,Kamerik,0,3,0,0,3,7
-2026-12,Gelderland,Kekerdom,3,0,0,0,3,7
-2026-12,Utrecht,Kockengen,0,3,0,0,3,7
-2026-12,Zuid-Holland,Koudekerk aan den Rijn,0,3,0,0,3,7
-2026-12,Noord-Holland,Kreileroord,0,3,0,0,3,7
-2026-12,Gelderland,Laag-Soeren,2,1,0,0,3,7
-2026-12,Zuid-Holland,Langerak,0,3,0,0,3,7
-2026-12,Noord-Brabant,Ledeacker,0,3,0,0,3,7
-2026-12,Noord-Holland,Leimuiderbrug,0,3,0,0,3,7
-2026-12,Noord-Brabant,Liempde,0,3,0,0,3,7
-2026-12,Noord-Brabant,Lierop,0,3,0,0,3,7
-2026-12,Noord-Brabant,Lieshout,0,3,0,0,3,7
-2026-12,Gelderland,Lievelde,0,2,1,0,3,7
-2026-12,Drenthe,Linde,0,3,0,0,3,7
-2026-12,Gelderland,Loenen,0,3,0,0,3,7
-2026-12,Utrecht,Maartensdijk,0,2,1,0,3,7
-2026-12,Limburg,Maasbracht,0,3,0,0,3,7
-2026-12,Limburg,Melick,2,1,0,0,3,7
-2026-12,Noord-Brabant,Milheeze,0,3,0,0,3,7
-2026-12,Limburg,Molenhoek,0,3,0,0,3,7
-2026-12,Flevoland,Nagele,0,3,0,0,3,7
-2026-12,Zeeland,Nieuw Namen,0,3,0,0,3,7
-2026-12,Zuid-Holland,Nieuw-Beijerland,0,1,2,0,3,7
-2026-12,Noord-Brabant,Nieuw-Vossemeer,0,3,0,0,3,7
-2026-12,,Nieuwdorp,0,3,0,0,3,7
-2026-12,Zuid-Holland,Nieuwe-Tonge,1,2,0,0,3,7
-2026-12,Limburg,Nieuwstadt,0,3,0,0,3,7
-2026-12,Gelderland,Nijkerkerveen,0,3,0,0,3,7
-2026-12,Drenthe,Norg,3,0,0,0,3,7
-2026-12,Overijssel,Olst,2,0,1,0,3,7
-2026-12,Noord-Brabant,Oploo,0,3,0,0,3,7
-2026-12,Groningen,Oude Pekela,0,1,2,0,3,7
-2026-12,,Oudeschild,0,3,0,0,3,7
-2026-12,Gelderland,Overasselt,0,3,0,0,3,7
-2026-12,Noord-Holland,Overveen,0,3,0,0,3,7
-2026-12,Zeeland,Ovezande,0,3,0,0,3,7
-2026-12,Gelderland,Pannerden,2,1,0,0,3,7
-2026-12,Limburg,Panningen,1,2,0,0,3,7
-2026-12,Zeeland,Philippine,0,3,0,0,3,7
-2026-12,Noord-Brabant,Putte,0,3,0,0,3,7
-2026-12,Noord-Brabant,Riel,0,3,0,0,3,7
-2026-12,Noord-Brabant,Rijswijk (NB),0,3,0,0,3,7
-2026-12,Gelderland,Rumpt,0,3,0,0,3,7
-2026-12,Overijssel,Schalkhaar,3,0,0,0,3,7
-2026-12,,Schellinkhout,0,3,0,0,3,7
-2026-12,Zeeland,Scherpenisse,0,3,0,0,3,7
-2026-12,Zuid-Holland,Schipluiden,0,3,0,0,3,7
-2026-12,Drenthe,Schoonebeek,3,0,0,0,3,7
-2026-12,Utrecht,Schoonrewoerd,1,2,0,0,3,7
-2026-12,Limburg,Sevenum,2,1,0,0,3,7
-2026-12,Zeeland,Sint Philipsland,2,1,0,0,3,7
-2026-12,Noord-Holland,Slootdorp,0,3,0,0,3,7
-2026-12,Noord-Holland,Spierdijk,0,3,0,0,3,7
-2026-12,Limburg,Stramproy,0,3,0,0,3,7
-2026-12,Utrecht,Tienhoven aan de Lek,1,2,0,0,3,7
-2026-12,Noord-Holland,Ursem,0,3,0,0,3,7
-2026-12,Limburg,Vaals,3,0,0,0,3,7
-2026-12,Gelderland,Varik,0,2,1,0,3,7
-2026-12,Zeeland,Veere,1,2,0,0,3,7
-2026-12,Limburg,Veulen,1,2,0,0,3,7
-2026-12,Zuid-Holland,Vierpolders,0,2,1,0,3,7
-2026-12,Gelderland,Vorchten,1,1,1,0,3,7
-2026-12,Utrecht,Vreeland,1,2,0,0,3,7
-2026-12,Noord-Holland,Waarland,0,3,0,0,3,7
-2026-12,Noord-Holland,Warmenhuizen,1,2,0,0,3,7
-2026-12,Noord-Holland,Wieringerwaard,0,3,0,0,3,7
-2026-12,Noord-Holland,Wijdenes,0,3,0,0,3,7
-2026-12,Overijssel,Wijhe,2,0,1,0,3,7
-2026-12,Noord-Holland,Wijk aan Zee,0,3,0,0,3,7
-2026-12,Groningen,Winschoten,0,0,3,0,3,7
-2026-12,Gelderland,Winterswijk Woold,0,3,0,0,3,7
-2026-12,Zuid-Holland,Woerdense Verlaat,0,3,0,0,3,7
-2026-12,Gelderland,Wolfheze,0,3,0,0,3,7
-2026-12,Utrecht,Zijderveld,1,1,1,0,3,7
-2026-12,Groningen,Zijldijk,0,2,1,0,3,7
-2026-12,Noord-Brabant,'s Gravenmoer,2,0,0,0,2,7
-2026-12,Gelderland,'t Loo,0,2,0,0,2,7
-2026-12,Noord-Holland,'t Zand,0,2,0,0,2,7
-2026-12,Zeeland,Aagtekerke,0,2,0,0,2,7
-2026-12,Zeeland,Aardenburg,0,2,0,0,2,7
-2026-12,Gelderland,Almen,2,0,0,0,2,7
-2026-12,Gelderland,Altforst,0,1,1,0,2,7
-2026-12,Utrecht,Ameide,0,2,0,0,2,7
-2026-12,Noord-Brabant,Andel,0,2,0,0,2,7
-2026-12,Noord-Holland,Ankeveen,0,2,0,0,2,7
-2026-12,Gelderland,Asperen,0,2,0,0,2,7
-2026-12,Gelderland,Azewijn,1,1,0,0,2,7
-2026-12,,Baarland,0,2,0,0,2,7
-2026-12,Gelderland,Barchem,1,1,0,0,2,7
-2026-12,Groningen,Bedum,2,0,0,0,2,7
-2026-12,Gelderland,Beek (Montferland),0,2,0,0,2,7
-2026-12,Limburg,Belfeld,1,1,0,0,2,7
-2026-12,Gelderland,Beltrum,0,2,0,0,2,7
-2026-12,Noord-Holland,Bergen aan Zee,1,1,0,0,2,7
-2026-12,Limburg,Beringe,1,1,0,0,2,7
-2026-12,Zeeland,Biervliet,0,2,0,0,2,7
-2026-12,Noord-Brabant,Biezenmortel,0,2,0,0,2,7
-2026-12,Groningen,Blijham,2,0,0,0,2,7
-2026-12,Gelderland,Boven-Leeuwen,1,1,0,0,2,7
-2026-12,Zeeland,Bruinisse,0,2,0,0,2,7
-2026-12,Fryslân,Burgum,2,0,0,0,2,7
-2026-12,Gelderland,Buurmalsen,1,1,0,0,2,7
-2026-12,Zeeland,Clinge,0,2,0,0,2,7
-2026-12,,Creil,0,1,1,0,2,7
-2026-12,Noord-Brabant,Cromvoirt,0,2,0,0,2,7
-2026-12,Noord-Holland,Cruquius,0,2,0,0,2,7
-2026-12,Zuid-Holland,Dalem,0,2,0,0,2,7
-2026-12,Drenthe,de Wijk,2,0,0,0,2,7
-2026-12,Zuid-Holland,De Zilk,0,2,0,0,2,7
-2026-12,Noord-Holland,Den Hoorn,1,1,0,0,2,7
-2026-12,Overijssel,Deurningen,0,0,2,0,2,7
-2026-12,Fryslân,Dokkum,0,0,2,0,2,7
-2026-12,Zeeland,Dreischor,0,2,0,0,2,7
-2026-12,Zeeland,Driewegen,1,1,0,0,2,7
-2026-12,Fryslân,Dronryp,0,0,2,0,2,7
-2026-12,Noord-Brabant,Duizel,0,2,0,0,2,7
-2026-12,Drenthe,Dwingeloo,1,1,0,0,2,7
-2026-12,Zeeland,Ellewoutsdijk,0,2,0,0,2,7
-2026-12,Noord-Brabant,Elshout,0,2,0,0,2,7
-2026-12,Gelderland,Empe,1,1,0,0,2,7
-2026-12,Gelderland,Emst,0,2,0,0,2,7
-2026-12,Gelderland,Etten,0,2,0,0,2,7
-2026-12,Groningen,Garmerwolde,0,0,2,0,2,7
-2026-12,Drenthe,Gasselternijveenschemond,1,0,1,0,2,7
-2026-12,Noord-Brabant,Giessen,1,1,0,0,2,7
-2026-12,Limburg,Grathem,0,2,0,0,2,7
-2026-12,Limburg,Grevenbicht,0,2,0,0,2,7
-2026-12,Gelderland,Groessen,0,2,0,0,2,7
-2026-12,Limburg,Gronsveld,1,0,1,0,2,7
-2026-12,Gelderland,Haaften,0,2,0,0,2,7
-2026-12,Noord-Brabant,Haarsteeg,0,2,0,0,2,7
-2026-12,Utrecht,Hagestein,0,2,0,0,2,7
-2026-12,,Hansweert,0,2,0,0,2,7
-2026-12,Gelderland,Harfsen,0,2,0,0,2,7
-2026-12,Gelderland,Hattem,0,0,2,0,2,7
-2026-12,Drenthe,Havelte,0,0,2,0,2,7
-2026-12,Limburg,Hegelsom,2,0,0,0,2,7
-2026-12,Limburg,Heijen,0,2,0,0,2,7
-2026-12,Noord-Brabant,Helenaveen,0,2,0,0,2,7
-2026-12,Gelderland,Herveld,0,1,1,0,2,7
-2026-12,Gelderland,Herwen,1,1,0,0,2,7
-2026-12,Gelderland,Herwijnen,0,2,0,0,2,7
-2026-12,Gelderland,Heukelum,0,2,0,0,2,7
-2026-12,Noord-Holland,Hippolytushoef,0,2,0,0,2,7
-2026-12,,Hoedekenskerke,0,2,0,0,2,7
-2026-12,Drenthe,Hollandscheveld,1,0,1,0,2,7
-2026-12,Overijssel,Holten,0,0,2,0,2,7
-2026-12,Limburg,Holtum,0,2,0,0,2,7
-2026-12,Groningen,Holwierde,1,0,1,0,2,7
-2026-12,Noord-Holland,Hoogwoud,0,2,0,0,2,7
-2026-12,Zuid-Holland,Hoornaar,0,2,0,0,2,7
-2026-12,Utrecht,Huis ter Heide (Utrecht),0,2,0,0,2,7
-2026-12,Noord-Holland,Huisduinen,0,2,0,0,2,7
-2026-12,Limburg,Hulsberg,2,0,0,0,2,7
-2026-12,Gelderland,Hulshorst,0,1,1,0,2,7
-2026-12,Gelderland,Hummelo,0,2,0,0,2,7
-2026-12,Gelderland,Hurwenen,0,2,0,0,2,7
-2026-12,Gelderland,Ingen,1,1,0,0,2,7
-2026-12,Gelderland,Joppe,2,0,0,0,2,7
-2026-12,Noord-Brabant,Katwijk (Noord-Brabant),0,2,0,0,2,7
-2026-12,Limburg,Kessel,1,1,0,0,2,7
-2026-12,Noord-Brabant,Klein Zundert,0,1,1,0,2,7
-2026-12,Noord-Brabant,Knegsel,0,1,1,0,2,7
-2026-12,Gelderland,Kootwijkerbroek,0,2,0,0,2,7
-2026-12,Zeeland,Krabbendijke,0,2,0,0,2,7
-2026-12,Gelderland,Lathum,0,2,0,0,2,7
-2026-12,Gelderland,Leuth,0,2,0,0,2,7
-2026-12,Noord-Holland,Lisserbroek,0,2,0,0,2,7
-2026-12,Noord-Brabant,Lith,0,2,0,0,2,7
-2026-12,Overijssel,Losser,2,0,0,0,2,7
-2026-12,Noord-Brabant,Maarheeze,0,2,0,0,2,7
-2026-12,Noord-Brabant,Maren-Kessel,0,1,1,0,2,7
-2026-12,,Marken,0,2,0,0,2,7
-2026-12,Limburg,Meerssen,0,2,0,0,2,7
-2026-12,Noord-Brabant,Megen,1,1,0,0,2,7
-2026-12,Zeeland,Meliskerke,0,2,0,0,2,7
-2026-12,Limburg,Merkelbeek,0,2,0,0,2,7
-2026-12,Noord-Brabant,Molenschot,0,2,0,0,2,7
-2026-12,Gelderland,Nederhemert,0,2,0,0,2,7
-2026-12,Fryslân,Nes (Ameland),1,0,1,0,2,7
-2026-12,Zuid-Holland,Nieuwe Wetering,1,1,0,0,2,7
-2026-12,Fryslân,Nij Beets,0,0,2,0,2,7
-2026-12,Drenthe,Nooitgedacht,2,0,0,0,2,7
-2026-12,Zuid-Holland,Noordeloos,0,2,0,0,2,7
-2026-12,Limburg,Obbicht,0,2,0,0,2,7
-2026-12,Noord-Holland,Obdam,0,2,0,0,2,7
-2026-12,Utrecht,Odijk,2,0,0,0,2,7
-2026-12,Gelderland,Oene,0,2,0,0,2,7
-2026-12,Gelderland,Ooij,0,2,0,0,2,7
-2026-12,Noord-Brabant,Oosteind,0,2,0,0,2,7
-2026-12,Fryslân,Oosterwolde,1,0,1,0,2,7
-2026-12,Limburg,Oostrum,1,1,0,0,2,7
-2026-12,Gelderland,Ophemert,0,2,0,0,2,7
-2026-12,Noord-Holland,Opperdoes,1,1,0,0,2,7
-2026-12,Drenthe,Oranje,0,2,0,0,2,7
-2026-12,Zuid-Holland,Ottoland,0,2,0,0,2,7
-2026-12,Zuid-Holland,Oudenhoorn,0,2,0,0,2,7
-2026-12,Noord-Brabant,Oudheusden,1,1,0,0,2,7
-2026-12,Noord-Brabant,Overloon,1,1,0,0,2,7
-2026-12,Zuid-Holland,Piershil,0,2,0,0,2,7
-2026-12,Noord-Brabant,Riethoven,0,2,0,0,2,7
-2026-12,Noord-Brabant,Rijkevoort,0,2,0,0,2,7
-2026-12,Limburg,Roggel,0,2,0,0,2,7
-2026-12,Gelderland,Rossum (Gelderland),0,2,0,0,2,7
-2026-12,Zuid-Holland,Rotterdam-Albrandswaard,0,2,0,0,2,7
-2026-12,Noord-Brabant,Sambeek,0,2,0,0,2,7
-2026-12,Noord-Holland,Schardam,0,2,0,0,2,7
-2026-12,Noord-Holland,Schiphol-Rijk,1,1,0,0,2,7
-2026-12,Zeeland,Schore,0,2,0,0,2,7
-2026-12,Zuid-Holland,Simonshaven,0,2,0,0,2,7
-2026-12,Noord-Brabant,Sint Hubert,0,2,0,0,2,7
-2026-12,Zeeland,Sint-Annaland,0,2,0,0,2,7
-2026-12,Zuid-Holland,Stad aan 't Haringvliet,0,2,0,0,2,7
-2026-12,Gelderland,Steenderen,1,1,0,0,2,7
-2026-12,Gelderland,Stokkum,1,1,0,0,2,7
-2026-12,Zuid-Holland,Stolwijk,0,2,0,0,2,7
-2026-12,Zuid-Holland,Strijensas,0,2,0,0,2,7
-2026-12,Groningen,Ten Boer,1,0,1,0,2,7
-2026-12,Overijssel,Tubbergen,1,0,1,0,2,7
-2026-12,Fryslân,Twijzel,0,1,1,0,2,7
-2026-12,Noord-Brabant,Ulicoten,0,2,0,0,2,7
-2026-12,Noord-Brabant,Veen,0,2,0,0,2,7
-2026-12,Gelderland,Velddriel,1,0,1,0,2,7
-2026-12,Noord-Brabant,Velp (Noord-Brabant),0,2,0,0,2,7
-2026-12,Noord-Brabant,Vierlingsbeek,0,2,0,0,2,7
-2026-12,,Vlieland,1,1,0,0,2,7
-2026-12,Noord-Brabant,Vlierden,0,2,0,0,2,7
-2026-12,Noord-Holland,Vogelenzang,0,2,0,0,2,7
-2026-12,Overijssel,Vollenhove,1,0,1,0,2,7
-2026-12,Noord-Brabant,Vortum-Mullem,0,2,0,0,2,7
-2026-12,Utrecht,Werkhoven,0,2,0,0,2,7
-2026-12,Limburg,Wessem,0,2,0,0,2,7
-2026-12,Gelderland,Westendorp,0,2,0,0,2,7
-2026-12,Groningen,Westerlee,0,1,1,0,2,7
-2026-12,Noord-Holland,Westknollendam,0,2,0,0,2,7
-2026-12,Noord-Brabant,Wilbertoord,0,1,1,0,2,7
-2026-12,Zeeland,Wilhelminadorp,0,2,0,0,2,7
-2026-12,Gelderland,Wilp,0,1,1,0,2,7
-2026-12,Noord-Holland,Winkel,0,2,0,0,2,7
-2026-12,Gelderland,Winssen,0,2,0,0,2,7
-2026-12,Gelderland,Winterswijk Huppel,0,1,1,0,2,7
-2026-12,Drenthe,Witteveen,0,0,2,0,2,7
-2026-12,Zeeland,Wolphaartsdijk,0,2,0,0,2,7
-2026-12,,Workum,2,0,0,0,2,7
-2026-12,Groningen,Zevenhuizen,0,1,1,0,2,7
-2026-12,Noord-Holland,Zuidermeer,1,1,0,0,2,7
-2026-12,Groningen,Zuidhorn,1,0,1,0,2,7
-2026-12,Noord-Holland,Zuidoostbeemster,0,2,0,0,2,7
-2026-12,Drenthe,Zuidwolde,1,0,1,0,2,7
-2026-12,Zeeland,'s-Gravenpolder,0,1,0,0,1,7
-2026-12,Zuid-Holland,Abbenbroek,0,1,0,0,1,7
-2026-12,Fryslân,Achlum,0,0,1,0,1,7
-2026-12,Gelderland,Achterveld,0,1,0,0,1,7
-2026-12,Groningen,Adorp,0,0,1,0,1,7
-2026-12,Groningen,Aduard,1,0,0,0,1,7
-2026-12,Gelderland,Afferden,0,1,0,0,1,7
-2026-12,Limburg,Afferden (Limburg),1,0,0,0,1,7
-2026-12,Gelderland,Alphen (Gelderland),0,1,0,0,1,7
-2026-12,Overijssel,Ambt Delden,0,1,0,0,1,7
-2026-12,Zuid-Holland,Ammerstol,0,1,0,0,1,7
-2026-12,Utrecht,Amstelhoek,0,1,0,0,1,7
-2026-12,Gelderland,Andelst,0,1,0,0,1,7
-2026-12,Fryslân,Appelscha,0,0,1,0,1,7
-2026-12,Gelderland,Appeltern,0,1,0,0,1,7
-2026-12,Groningen,Appingedam,1,0,0,0,1,7
-2026-12,Limburg,Arcen,1,0,0,0,1,7
-2026-12,Utrecht,Austerlitz,0,1,0,0,1,7
-2026-12,Utrecht,Baambrugge,0,1,0,0,1,7
-2026-12,Limburg,Baarlo,0,1,0,0,1,7
-2026-12,Fryslân,Bakkeveen,0,0,1,0,1,7
-2026-12,Overijssel,Balkbrug,0,0,1,0,1,7
-2026-12,,Ballum,1,0,0,0,1,7
-2026-12,Gelderland,Batenburg,0,1,0,0,1,7
-2026-12,Limburg,Beegden,1,0,0,0,1,7
-2026-12,Gelderland,Beemte Broekland,0,1,0,0,1,7
-2026-12,Noord-Brabant,Beers (Noord-Brabant),0,1,0,0,1,7
-2026-12,Limburg,Beesel,0,1,0,0,1,7
-2026-12,Fryslân,Beetsterzwaag,1,0,0,0,1,7
-2026-12,Noord-Holland,Benningbroek,0,1,0,0,1,7
-2026-12,Limburg,Berg en Terblijt,0,0,1,0,1,7
-2026-12,Gelderland,Bergharen,0,1,0,0,1,7
-2026-12,Zuid-Holland,Bleskensgraaf ca,0,1,0,0,1,7
-2026-12,Fryslân,Blessum,1,0,0,0,1,7
-2026-12,Noord-Holland,Boesingheliede,0,1,0,0,1,7
-2026-12,Drenthe,Borger,1,0,0,0,1,7
-2026-12,Gelderland,Braamt,0,1,0,0,1,7
-2026-12,Gelderland,Breedenbroek,0,1,0,0,1,7
-2026-12,Noord-Holland,Breukeleveen,0,1,0,0,1,7
-2026-12,Noord-Holland,Broek in Waterland,1,0,0,0,1,7
-2026-12,Gelderland,Bronkhorst,0,1,0,0,1,7
-2026-12,Noord-Brabant,Budel-Dorplein,0,1,0,0,1,7
-2026-12,Noord-Holland,Buitenkaag,0,1,0,0,1,7
-2026-12,Noord-Holland,Callantsoog,0,1,0,0,1,7
-2026-12,Noord-Brabant,Casteren,1,0,0,0,1,7
-2026-12,Noord-Brabant,Chaam,0,1,0,0,1,7
-2026-12,Overijssel,Daarle,1,0,0,0,1,7
-2026-12,Overijssel,Dalfsen,0,0,1,0,1,7
-2026-12,Fryslân,Damwâld,0,0,1,0,1,7
-2026-12,Gelderland,De Klomp,0,1,0,0,1,7
-2026-12,Noord-Holland,De Koog,0,1,0,0,1,7
-2026-12,Noord-Brabant,De Moer,0,1,0,0,1,7
-2026-12,Noord-Brabant,De Rips,0,1,0,0,1,7
-2026-12,Noord-Holland,De Waal,0,1,0,0,1,7
-2026-12,Gelderland,Deest,0,1,0,0,1,7
-2026-12,Overijssel,Delden,1,0,0,0,1,7
-2026-12,,Den Bommel,0,1,0,0,1,7
-2026-12,Groningen,Den Ham (Groningen),0,0,1,0,1,7
-2026-12,Noord-Brabant,Den Hout,0,1,0,0,1,7
-2026-12,Noord-Brabant,Diessen,1,0,0,0,1,7
-2026-12,Noord-Holland,Dirkshorn,0,1,0,0,1,7
-2026-12,Zeeland,Domburg,0,1,0,0,1,7
-2026-12,Fryslân,Drachten-Azeven,0,0,1,0,1,7
-2026-12,Zuid-Holland,Driebruggen,1,0,0,0,1,7
-2026-12,Gelderland,Ederveen,0,1,0,0,1,7
-2026-12,Drenthe,Eelde,1,0,0,0,1,7
-2026-12,Noord-Holland,Egmond-Binnen,0,1,0,0,1,7
-2026-12,Limburg,Einighausen,0,1,0,0,1,7
-2026-12,Drenthe,Elim,0,0,1,0,1,7
-2026-12,Limburg,Elkenrade,1,0,0,0,1,7
-2026-12,Gelderland,Epse,1,0,0,0,1,7
-2026-12,Noord-Brabant,Esbeek,0,1,0,0,1,7
-2026-12,Drenthe,Eursinge,0,0,1,0,1,7
-2026-12,Utrecht,Everdingen,0,1,0,0,1,7
-2026-12,Limburg,Evertsoord,0,1,0,0,1,7
-2026-12,Drenthe,Frederiksoord,0,0,1,0,1,7
-2026-12,Noord-Brabant,Gastel,0,1,0,0,1,7
-2026-12,Overijssel,Geerdijk,0,0,1,0,1,7
-2026-12,Zeeland,Geersdijk,0,1,0,0,1,7
-2026-12,Gelderland,Gellicum,0,1,0,0,1,7
-2026-12,Limburg,Geulle,0,1,0,0,1,7
-2026-12,Zeeland,Graauw,0,1,0,0,1,7
-2026-12,Overijssel,Gramsbergen,1,0,0,0,1,7
-2026-12,Limburg,Grubbenvorst,0,1,0,0,1,7
-2026-12,Limburg,Guttecoven,0,1,0,0,1,7
-2026-12,Noord-Holland,Haarlemmerliede,0,1,0,0,1,7
-2026-12,Utrecht,Haarzuilens,0,1,0,0,1,7
-2026-12,Noord-Brabant,Haghorst,0,1,0,0,1,7
-2026-12,Limburg,Haler,0,1,0,0,1,7
-2026-12,Gelderland,Halle,0,1,0,0,1,7
-2026-12,Gelderland,Harskamp,0,1,0,0,1,7
-2026-12,Fryslân,Haskerhorne,0,0,1,0,1,7
-2026-12,Noord-Brabant,Hedikhuizen,0,1,0,0,1,7
-2026-12,Gelderland,Heerewaarden,0,1,0,0,1,7
-2026-12,Noord-Brabant,Heerle,0,1,0,0,1,7
-2026-12,Gelderland,Heesselt,0,1,0,0,1,7
-2026-12,Limburg,Heide,0,0,1,0,1,7
-2026-12,Zuid-Holland,Hekelingen,0,1,0,0,1,7
-2026-12,Zuid-Holland,Herkingen,0,1,0,0,1,7
-2026-12,Noord-Brabant,Heusden,0,1,0,0,1,7
-2026-12,Gelderland,Heveadorp,0,1,0,0,1,7
-2026-12,Utrecht,Hollandsche Rading,0,1,0,0,1,7
-2026-12,,Hoofdplaat,0,1,0,0,1,7
-2026-12,Gelderland,Hoog Soeren,0,1,0,0,1,7
-2026-12,Noord-Brabant,Hooge Zwaluwe,0,1,0,0,1,7
-2026-12,Noord-Brabant,Hulten,0,1,0,0,1,7
-2026-12,Overijssel,IJsselmuiden,1,0,0,0,1,7
-2026-12,Limburg,Jabeek,0,1,0,0,1,7
-2026-12,Noord-Holland,Jisp,1,0,0,0,1,7
-2026-12,Zuid-Holland,Kaag,0,1,0,0,1,7
-2026-12,Zeeland,Kamperland,0,1,0,0,1,7
-2026-12,Zeeland,Kapellebrug,0,1,0,0,1,7
-2026-12,Utrecht,Kedichem,0,1,0,0,1,7
-2026-12,Gelderland,Keijenborg,0,1,0,0,1,7
-2026-12,Drenthe,Klazienaveen,0,0,1,0,1,7
-2026-12,Overijssel,Kloosterhaar,1,0,0,0,1,7
-2026-12,Noord-Holland,Kolhorn,0,1,0,0,1,7
-2026-12,Limburg,Koningsbosch,0,1,0,0,1,7
-2026-12,Limburg,Koningslust,0,1,0,0,1,7
-2026-12,Fryslân,Kootstertille,1,0,0,0,1,7
-2026-12,Zeeland,Kwadendamme,0,1,0,0,1,7
-2026-12,Noord-Holland,Kwadijk,0,1,0,0,1,7
-2026-12,Utrecht,Langbroek,1,0,0,0,1,7
-2026-12,Gelderland,Laren (Gelderland),0,1,0,0,1,7
-2026-12,Groningen,Leek,1,0,0,0,1,7
-2026-12,Overijssel,Lemelerveld,0,0,1,0,1,7
-2026-12,Limburg,Lemiers,0,0,1,0,1,7
-2026-12,,Lemmer,0,0,1,0,1,7
-2026-12,Noord-Brabant,Lepelstraat,0,1,0,0,1,7
-2026-12,Limburg,Linne,0,1,0,0,1,7
-2026-12,Gelderland,Lobith,0,1,0,0,1,7
-2026-12,Noord-Brabant,Loosbroek,0,1,0,0,1,7
-2026-12,Utrecht,Maarsbergen,1,0,0,0,1,7
-2026-12,Gelderland,Maasbommel,0,1,0,0,1,7
-2026-12,Noord-Brabant,Mariahout,0,1,0,0,1,7
-2026-12,Groningen,Marum,0,0,1,0,1,7
-2026-12,Gelderland,Maurik,0,1,0,0,1,7
-2026-12,Groningen,Meeden,0,0,1,0,1,7
-2026-12,Gelderland,Megchelen,0,1,0,0,1,7
-2026-12,Limburg,Merselo,1,0,0,0,1,7
-2026-12,Limburg,Meterik,1,0,0,0,1,7
-2026-12,Limburg,Middelaar,0,1,0,0,1,7
-2026-12,Noord-Holland,Middelie,0,1,0,0,1,7
-2026-12,Noord-Holland,Middenbeemster,1,0,0,0,1,7
-2026-12,Noord-Brabant,Moerstraten,0,1,0,0,1,7
-2026-12,Zuid-Holland,Molenaarsgraaf,0,0,1,0,1,7
-2026-12,Zuid-Holland,Mookhoek,1,0,0,0,1,7
-2026-12,Fryslân,Mûnein,1,0,0,0,1,7
-2026-12,Groningen,Musselkanaal,1,0,0,0,1,7
-2026-12,Limburg,Neer,0,1,0,0,1,7
-2026-12,Gelderland,Netterden,0,1,0,0,1,7
-2026-12,Noord-Holland,Nibbixwoud,0,1,0,0,1,7
-2026-12,Drenthe,Nieuw-Amsterdam,0,0,1,0,1,7
-2026-12,Drenthe,Nieuw-Dordrecht,1,0,0,0,1,7
-2026-12,Drenthe,Nieuw-Weerdinge,0,0,1,0,1,7
-2026-12,Noord-Holland,Nieuwe Niedorp,0,1,0,0,1,7
-2026-12,Zuid-Holland,Nieuwerbrug aan den Rijn,0,1,0,0,1,7
-2026-12,Noord-Brabant,Nieuwkuijk,0,1,0,0,1,7
-2026-12,Utrecht,Nieuwland,1,0,0,0,1,7
-2026-12,Zuid-Holland,Nieuwpoort,0,1,0,0,1,7
-2026-12,Noord-Holland,Noordeinde,0,1,0,0,1,7
-2026-12,Zeeland,Noordgouwe,0,1,0,0,1,7
-2026-12,Noord-Brabant,Noordhoek,0,1,0,0,1,7
-2026-12,Noord-Brabant,Odiliapeel,0,1,0,0,1,7
-2026-12,Drenthe,Odoorn,1,0,0,0,1,7
-2026-12,Overijssel,Ommen,1,0,0,0,1,7
-2026-12,Gelderland,Ommeren,0,1,0,0,1,7
-2026-12,,Oostdijk,0,1,0,0,1,7
-2026-12,Fryslân,Oosterbierum,1,0,0,0,1,7
-2026-12,Noord-Holland,Oosterblokker,0,1,0,0,1,7
-2026-12,Zeeland,Oosterland,0,1,0,0,1,7
-2026-12,Gelderland,Opheusden,0,1,0,0,1,7
-2026-12,Noord-Holland,Opmeer,0,1,0,0,1,7
-2026-12,Fryslân,Oppenhuizen,1,0,0,0,1,7
-2026-12,Gelderland,Otterlo,0,1,0,0,1,7
-2026-12,Utrecht,Oud Zuilen,0,1,0,0,1,7
-2026-12,Zuid-Holland,Oud-Alblas,0,1,0,0,1,7
-2026-12,Noord-Holland,Oude Niedorp,0,1,0,0,1,7
-2026-12,Zuid-Holland,Oude Wetering,0,1,0,0,1,7
-2026-12,Fryslân,Oudehaske,0,0,1,0,1,7
-2026-12,Noord-Holland,Oudkarspel,0,1,0,0,1,7
-2026-12,Zeeland,Ouwerkerk,0,1,0,0,1,7
-2026-12,Noord-Brabant,Overlangel,0,1,0,0,1,7
-2026-12,Drenthe,Paterswolde,1,0,0,0,1,7
-2026-12,Noord-Holland,Petten,0,1,0,0,1,7
-2026-12,Limburg,Plasmolen,0,1,0,0,1,7
-2026-12,Limburg,Posterholt,0,1,0,0,1,7
-2026-12,Noord-Holland,Purmerland,0,1,0,0,1,7
-2026-12,Gelderland,Randwijk,0,1,0,0,1,7
-2026-12,Noord-Brabant,Reek,0,1,0,0,1,7
-2026-12,Limburg,Reijmerstok,1,0,0,0,1,7
-2026-12,Gelderland,Rekken,0,1,0,0,1,7
-2026-12,,Renesse,0,1,0,0,1,7
-2026-12,Limburg,Reuver,0,1,0,0,1,7
-2026-12,Gelderland,Rhenoy,0,1,0,0,1,7
-2026-12,Gelderland,Rietmolen,0,1,0,0,1,7
-2026-12,Gelderland,Rijswijk (GLD),0,1,0,0,1,7
-2026-12,Drenthe,Rolde,0,0,1,0,1,7
-2026-12,Gelderland,Rozendaal,0,1,0,0,1,7
-2026-12,Flevoland,Rutten,1,0,0,0,1,7
-2026-12,Fryslân,Ryptsjerk,0,0,1,0,1,7
-2026-12,Noord-Holland,Santpoort-Zuid,0,1,0,0,1,7
-2026-12,Zeeland,Scharendijke,0,1,0,0,1,7
-2026-12,Noord-Holland,Scharwoude,0,1,0,0,1,7
-2026-12,Zeeland,Schoondijke,0,1,0,0,1,7
-2026-12,Drenthe,Schoonoord,0,1,0,0,1,7
-2026-12,Groningen,Sebaldeburen,0,0,1,0,1,7
-2026-12,Limburg,Siebengewald,1,0,0,0,1,7
-2026-12,Fryslân,Sint Annaparochie,1,0,0,0,1,7
-2026-12,Zeeland,Sint Jansteen,0,1,0,0,1,7
-2026-12,Noord-Holland,Sint Maartensbrug,0,1,0,0,1,7
-2026-12,Limburg,Sint Odiliënberg,0,1,0,0,1,7
-2026-12,Zeeland,Sint-Maartensdijk,1,0,0,0,1,7
-2026-12,Fryslân,Sloten,1,0,0,0,1,7
-2026-12,Zeeland,Sluis,0,1,0,0,1,7
-2026-12,Utrecht,Snelrewaard,0,1,0,0,1,7
-2026-12,Noord-Brabant,Soerendonk,0,1,0,0,1,7
-2026-12,Gelderland,Spankeren,0,1,0,0,1,7
-2026-12,Noord-Brabant,Stampersgat,0,1,0,0,1,7
-2026-12,Overijssel,Staphorst,0,0,1,0,1,7
-2026-12,,Stavenisse,0,1,0,0,1,7
-2026-12,,Stavoren,1,0,0,0,1,7
-2026-12,Fryslân,Stiens,1,0,0,0,1,7
-2026-12,Noord-Holland,Stompetoren,0,1,0,0,1,7
-2026-12,Gelderland,Stroe,0,1,0,0,1,7
-2026-12,Fryslân,Stroobos,1,0,0,0,1,7
-2026-12,Limburg,Swalmen,0,1,0,0,1,7
-2026-12,Limburg,Sweikhuizen,0,1,0,0,1,7
-2026-12,Zuid-Holland,Ter Heijde,0,1,0,0,1,7
-2026-12,Gelderland,Teuge,0,1,0,0,1,7
-2026-12,Limburg,Thorn,0,1,0,0,1,7
-2026-12,Groningen,Tolbert,1,0,0,0,1,7
-2026-12,Gelderland,Toldijk,0,1,0,0,1,7
-2026-12,Gelderland,Tolkamer,0,1,0,0,1,7
-2026-12,Gelderland,Tricht,0,1,0,0,1,7
-2026-12,Gelderland,Tuil,0,1,0,0,1,7
-2026-12,Utrecht,Tull en 't Waal,1,0,0,0,1,7
-2026-12,Noord-Holland,Uitdam,0,1,0,0,1,7
-2026-12,Groningen,Uithuizen,1,0,0,0,1,7
-2026-12,Noord-Brabant,Ulvenhout (Noord-Brabant),0,1,0,0,1,7
-2026-12,Limburg,Valkenburg,0,0,1,0,1,7
-2026-12,Zuid-Holland,Valkenburg (Zuid-Holland),1,0,0,0,1,7
-2026-12,Gelderland,Varsselder,0,1,0,0,1,7
-2026-12,Drenthe,Veenhuizen,1,0,0,0,1,7
-2026-12,Drenthe,Veeningen,1,0,0,0,1,7
-2026-12,Limburg,Velden,1,0,0,0,1,7
-2026-12,Gelderland,Vierhouten,1,0,0,0,1,7
-2026-12,Groningen,Vlagtwedde,0,0,1,0,1,7
-2026-12,Zuid-Holland,Vlist,1,0,0,0,1,7
-2026-12,Limburg,Vlodrop,0,1,0,0,1,7
-2026-12,Zuid-Holland,Vondelingenplaat,1,0,0,0,1,7
-2026-12,Noord-Brabant,Vorstenbosch,0,1,0,0,1,7
-2026-12,,Vrouwenpolder,0,1,0,0,1,7
-2026-12,Zeeland,Waarde,0,1,0,0,1,7
-2026-12,Zuid-Holland,Waarder,1,0,0,0,1,7
-2026-12,Noord-Brabant,Waardhuizen,0,1,0,0,1,7
-2026-12,Zeeland,Walsoorden,0,1,0,0,1,7
-2026-12,Gelderland,Wamel,0,1,0,0,1,7
-2026-12,Noord-Brabant,Wanroij,0,1,0,0,1,7
-2026-12,,Warder,0,1,0,0,1,7
-2026-12,Utrecht,Waverveen,0,1,0,0,1,7
-2026-12,Overijssel,Weerselo,0,0,1,0,1,7
-2026-12,,Wemeldinge,0,1,0,0,1,7
-2026-12,Fryslân,Wergea,0,0,1,0,1,7
-2026-12,Noord-Holland,West-Graftdijk,0,1,0,0,1,7
-2026-12,Noord-Holland,Westbeemster,0,1,0,0,1,7
-2026-12,Zeeland,Westdorpe,0,1,0,0,1,7
-2026-12,Noord-Brabant,Westerbeek,0,1,0,0,1,7
-2026-12,Noord-Holland,Westerland,0,1,0,0,1,7
-2026-12,Noord-Holland,Westwoud,1,0,0,0,1,7
-2026-12,Overijssel,Wierden,0,0,1,0,1,7
-2026-12,Limburg,Wijnandsrade,0,1,0,0,1,7
-2026-12,Zuid-Holland,Wijngaarden,0,1,0,0,1,7
-2026-12,Groningen,Wildervank,0,0,1,0,1,7
-2026-12,Groningen,Winsum,0,0,1,0,1,7
-2026-12,Noord-Brabant,Wintelre,0,1,0,0,1,7
-2026-12,Gelderland,Winterswijk Corle,0,1,0,0,1,7
-2026-12,Gelderland,Winterswijk Meddo,0,1,0,0,1,7
-2026-12,Zeeland,Wissenkerke,1,0,0,0,1,7
-2026-12,Noord-Brabant,Woensdrecht,0,1,0,0,1,7
-2026-12,Fryslân,Wolvega,0,0,1,0,1,7
-2026-12,Noord-Brabant,Wouw,0,1,0,0,1,7
-2026-12,Noord-Brabant,Wouwse Plantage,0,1,0,0,1,7
-2026-12,Limburg,Ysselsteyn,1,0,0,0,1,7
-2026-12,Overijssel,Zalk,1,0,0,0,1,7
-2026-12,Utrecht,Zegveld,0,1,0,0,1,7
-2026-12,Groningen,Zuidbroek,1,0,0,0,1,7
-2026-12,Gelderland,Zuilichem,1,0,0,0,1,7
-2026-12,Fryslân,Zurich,0,1,0,0,1,7
-2026-12,Drenthe,Zweeloo,0,0,1,0,1,7
+2026-12,Noord-Holland,Amsterdam,437,2676,148,0,3261,14
+2026-12,Zuid-Holland,Rotterdam,382,2694,170,0,3246,14
+2026-12,,Den Haag,413,2335,118,0,2866,14
+2026-12,Noord-Brabant,Eindhoven,89,977,47,0,1113,14
+2026-12,Noord-Brabant,Tilburg,64,829,40,0,933,14
+2026-12,Gelderland,Apeldoorn,61,454,314,0,829,14
+2026-12,Noord-Brabant,Breda,61,685,30,0,776,14
+2026-12,Utrecht,Utrecht,129,582,59,0,770,14
+2026-12,,Almere,64,560,23,0,647,14
+2026-12,Zuid-Holland,Dordrecht,48,567,29,0,644,14
+2026-12,Gelderland,Arnhem,64,524,29,0,617,14
+2026-12,Zuid-Holland,Leiden,83,503,23,0,609,14
+2026-12,Zuid-Holland,Zoetermeer,67,523,19,0,609,14
+2026-12,Zuid-Holland,Delft,63,500,17,0,580,14
+2026-12,Gelderland,Nijmegen,44,480,29,0,553,14
+2026-12,Noord-Brabant,'s-Hertogenbosch,41,458,27,0,526,14
+2026-12,Zuid-Holland,Voorburg,25,477,3,0,505,14
+2026-12,Noord-Holland,Haarlem,66,387,0,0,453,14
+2026-12,Zuid-Holland,Schiedam,42,388,19,0,449,14
+2026-12,Zuid-Holland,Alphen aan den Rijn,38,368,17,0,423,14
+2026-12,Zuid-Holland,Spijkenisse,38,369,6,0,413,14
+2026-12,Zuid-Holland,Gouda,33,339,11,0,383,14
+2026-12,Utrecht,Amersfoort,39,305,20,0,364,14
+2026-12,Zuid-Holland,Vlaardingen,38,303,18,0,359,14
+2026-12,Zuid-Holland,Capelle aan den IJssel,27,328,3,0,358,14
+2026-12,,Lelystad,33,303,8,0,344,14
+2026-12,Noord-Brabant,Bergen op Zoom,16,312,15,0,343,14
+2026-12,Noord-Brabant,Helmond,22,306,9,0,337,14
+2026-12,Noord-Brabant,Roosendaal,12,287,13,0,312,14
+2026-12,Noord-Holland,Alkmaar,42,269,0,0,311,14
+2026-12,Zuid-Holland,Nootdorp,5,304,0,0,309,14
+2026-12,Noord-Holland,Zaandam,28,268,0,0,296,14
+2026-12,Noord-Holland,Hilversum,34,243,12,0,289,14
+2026-12,Gelderland,Ede,25,242,15,0,282,14
+2026-12,Zuid-Holland,Leidschendam,49,217,11,0,277,14
+2026-12,Zuid-Holland,Rijswijk,37,232,7,0,276,14
+2026-12,Noord-Holland,Amstelveen,26,239,10,0,275,14
+2026-12,Zuid-Holland,Naaldwijk,8,257,6,0,271,14
+2026-12,Noord-Holland,Hoofddorp,34,228,0,0,262,14
+2026-12,Noord-Holland,Purmerend,19,241,0,0,260,14
+2026-12,Noord-Brabant,Oss,15,233,6,0,254,14
+2026-12,Zuid-Holland,Ridderkerk,20,189,12,0,221,14
+2026-12,Utrecht,Nieuwegein,16,189,10,0,215,14
+2026-12,Noord-Brabant,Veldhoven,20,183,2,0,205,14
+2026-12,Noord-Brabant,Etten-Leur,15,182,6,0,203,14
+2026-12,Zuid-Holland,Barendrecht,9,165,27,0,201,14
+2026-12,Gelderland,Harderwijk,20,168,13,0,201,14
+2026-12,Zuid-Holland,Hoogvliet,21,167,12,0,200,14
+2026-12,Noord-Brabant,Oosterhout,7,185,6,0,198,14
+2026-12,Zuid-Holland,Zwijndrecht,15,167,12,0,194,14
+2026-12,Zuid-Holland,Hellevoetsluis,5,181,7,0,193,14
+2026-12,Zuid-Holland,Noordwijk,7,177,4,0,188,14
+2026-12,Zuid-Holland,Gorinchem,4,173,9,0,186,14
+2026-12,Noord-Brabant,Waalwijk,11,167,8,0,186,14
+2026-12,Zuid-Holland,Leiderdorp,23,157,3,0,183,14
+2026-12,Noord-Brabant,Uden,6,166,2,0,174,14
+2026-12,,Den Helder,14,157,0,0,171,14
+2026-12,Gelderland,Doetinchem,15,151,5,0,171,14
+2026-12,Zeeland,Goes,5,158,6,0,169,14
+2026-12,Utrecht,Veenendaal,11,150,8,0,169,14
+2026-12,Gelderland,Zutphen,8,156,5,0,169,14
+2026-12,Noord-Holland,Hoorn,11,153,2,0,166,14
+2026-12,Zeeland,Middelburg,10,151,3,0,164,14
+2026-12,Gelderland,Nunspeet,4,142,10,0,156,14
+2026-12,Noord-Holland,Beverwijk,23,129,0,0,152,14
+2026-12,Limburg,Geleen,12,129,10,0,151,14
+2026-12,Noord-Holland,Heerhugowaard,14,136,0,0,150,14
+2026-12,Zuid-Holland,Maassluis,8,137,3,0,148,14
+2026-12,Noord-Brabant,Geldrop,5,139,3,0,147,14
+2026-12,Zuid-Holland,Katwijk,13,128,4,0,145,14
+2026-12,Zuid-Holland,Waddinxveen,39,99,7,0,145,14
+2026-12,Zuid-Holland,Papendrecht,6,127,6,0,139,14
+2026-12,Utrecht,Zeist,10,124,5,0,139,14
+2026-12,Noord-Holland,Huizen,17,112,5,0,134,14
+2026-12,Zuid-Holland,Hendrik-Ido-Ambacht,29,95,7,0,131,14
+2026-12,,Terneuzen,10,113,7,0,130,14
+2026-12,Noord-Brabant,Veghel,12,114,4,0,130,14
+2026-12,Limburg,Weert,18,103,4,0,125,14
+2026-12,Zuid-Holland,Oegstgeest,16,107,1,0,124,14
+2026-12,Zuid-Holland,Sliedrecht,10,106,5,0,121,14
+2026-12,Noord-Brabant,Vught,22,93,4,0,119,14
+2026-12,Zuid-Holland,Wassenaar,25,89,5,0,119,14
+2026-12,Overijssel,Enschede,61,30,27,0,118,14
+2026-12,Noord-Brabant,Rosmalen,4,106,7,0,117,14
+2026-12,Noord-Holland,Weesp,25,88,4,0,117,14
+2026-12,Gelderland,Barneveld,13,93,10,0,116,14
+2026-12,Flevoland,Dronten,4,109,3,0,116,14
+2026-12,Noord-Brabant,Raamsdonksveer,1,110,4,0,115,14
+2026-12,Limburg,Sittard,14,95,6,0,115,14
+2026-12,Flevoland,Emmeloord,13,96,5,0,114,14
+2026-12,,Vlissingen,9,102,3,0,114,14
+2026-12,Noord-Holland,Bussum,17,91,5,0,113,14
+2026-12,Zuid-Holland,Den Hoorn (Zuid-Holland),13,98,2,0,113,14
+2026-12,Flevoland,Zeewolde,15,87,11,0,113,14
+2026-12,Gelderland,Culemborg,7,100,5,0,112,14
+2026-12,Gelderland,Tiel,10,95,6,0,111,14
+2026-12,Groningen,Groningen,66,3,41,0,110,14
+2026-12,Noord-Holland,Heemskerk,9,101,0,0,110,14
+2026-12,Utrecht,Maarssen,11,95,4,0,110,14
+2026-12,Noord-Brabant,Oisterwijk,2,103,2,0,107,14
+2026-12,Zuid-Holland,Oud-Beijerland,14,86,7,0,107,14
+2026-12,Zuid-Holland,Bodegraven,19,81,5,0,105,14
+2026-12,Gelderland,Wijchen,9,91,5,0,105,14
+2026-12,Noord-Brabant,Valkenswaard,7,93,1,0,101,14
+2026-12,Zuid-Holland,Berkel en Rodenrijs,6,78,13,0,97,14
+2026-12,Zuid-Holland,Voorschoten,12,80,5,0,97,14
+2026-12,Gelderland,Wageningen,13,80,3,0,96,14
+2026-12,Zeeland,Zierikzee,2,90,4,0,96,14
+2026-12,Gelderland,Zevenaar,10,79,6,0,95,14
+2026-12,Zuid-Holland,Krimpen aan den IJssel,6,84,4,0,94,14
+2026-12,Noord-Holland,Nieuw-Vennep,15,79,0,0,94,14
+2026-12,Noord-Brabant,Oud Gastel,0,91,3,0,94,14
+2026-12,Limburg,Venlo,42,40,12,0,94,14
+2026-12,Noord-Brabant,Dongen,8,82,3,0,93,14
+2026-12,Gelderland,Groenlo,0,89,0,0,89,14
+2026-12,Limburg,Maastricht,51,20,17,0,88,14
+2026-12,Overijssel,Zwolle,41,0,47,0,88,14
+2026-12,Utrecht,Houten,14,69,4,0,87,14
+2026-12,Limburg,Roermond,41,35,11,0,87,14
+2026-12,Noord-Holland,Wormerveer,8,79,0,0,87,14
+2026-12,Noord-Holland,Heemstede,9,76,0,0,85,14
+2026-12,Noord-Holland,IJmuiden,11,74,0,0,85,14
+2026-12,Noord-Holland,Volendam,9,76,0,0,85,14
+2026-12,Zuid-Holland,Pijnacker,7,76,1,0,84,14
+2026-12,Gelderland,Ermelo,7,73,3,0,83,14
+2026-12,Noord-Brabant,Boxtel,2,80,0,0,82,14
+2026-12,Zuid-Holland,Dirksland,4,73,5,0,82,14
+2026-12,Zuid-Holland,Lisse,7,71,4,0,82,14
+2026-12,Gelderland,Groesbeek,8,67,6,0,81,14
+2026-12,Utrecht,Soest,13,66,2,0,81,14
+2026-12,Noord-Holland,Aalsmeer,6,71,3,0,80,14
+2026-12,Noord-Holland,Blaricum,11,69,0,0,80,14
+2026-12,Gelderland,Beneden-Leeuwen,3,76,0,0,79,14
+2026-12,Noord-Brabant,Deurne,5,70,4,0,79,14
+2026-12,Noord-Brabant,Nuenen,6,70,3,0,79,14
+2026-12,Noord-Holland,Schagen,8,71,0,0,79,14
+2026-12,Noord-Holland,Diemen,6,66,6,0,78,14
+2026-12,Noord-Brabant,Schijndel,5,70,3,0,78,14
+2026-12,Zuid-Holland,Alblasserdam,3,66,8,0,77,14
+2026-12,Gelderland,Duiven,7,65,4,0,76,14
+2026-12,Noord-Brabant,Asten,3,72,0,0,75,14
+2026-12,Noord-Brabant,Best,1,71,3,0,75,14
+2026-12,Gelderland,Dieren,8,66,1,0,75,14
+2026-12,Noord-Holland,Noord-Scharwoude,0,75,0,0,75,14
+2026-12,Gelderland,Winterswijk,6,67,1,0,74,14
+2026-12,Zuid-Holland,Bleiswijk,10,50,13,0,73,14
+2026-12,Zuid-Holland,Hillegom,8,61,4,0,73,14
+2026-12,Zeeland,Hulst,3,68,2,0,73,14
+2026-12,Gelderland,Waardenburg,4,67,2,0,73,14
+2026-12,Noord-Holland,Naarden,8,60,3,0,71,14
+2026-12,Zuid-Holland,Rozenburg,4,63,2,0,69,14
+2026-12,Noord-Holland,Uithoorn,6,62,0,0,68,14
+2026-12,Noord-Holland,Heiloo,7,60,0,0,67,14
+2026-12,Utrecht,IJsselstein,10,52,5,0,67,14
+2026-12,Noord-Brabant,Kaatsheuvel,3,62,2,0,67,14
+2026-12,Utrecht,Woerden,5,60,2,0,67,14
+2026-12,Zuid-Holland,Nieuwerkerk aan den IJssel,17,40,8,0,65,14
+2026-12,Gelderland,Nijkerk,5,54,6,0,65,14
+2026-12,Zuid-Holland,Rijnsburg,8,54,3,0,65,14
+2026-12,Noord-Holland,Schiphol,43,21,0,0,64,14
+2026-12,Zuid-Holland,Poortugaal,4,58,1,0,63,14
+2026-12,Zuid-Holland,Bergschenhoek,7,49,6,0,62,14
+2026-12,Fryslân,Leeuwarden,29,5,28,0,62,14
+2026-12,Gelderland,Renkum,1,61,0,0,62,14
+2026-12,Gelderland,Zaltbommel,6,54,1,0,61,14
+2026-12,Noord-Brabant,Bergeijk,6,53,1,0,60,14
+2026-12,Gelderland,Velp,4,53,3,0,60,14
+2026-12,Noord-Brabant,Drunen,5,53,1,0,59,14
+2026-12,Gelderland,Elst,9,46,4,0,59,14
+2026-12,Zuid-Holland,Voorhout,2,56,1,0,59,14
+2026-12,Noord-Brabant,Beek en Donk,1,56,1,0,58,14
+2026-12,Noord-Brabant,Goirle,1,57,0,0,58,14
+2026-12,Zuid-Holland,'s-Gravenzande,4,52,1,0,57,14
+2026-12,Noord-Brabant,Berlicum,0,56,1,0,57,14
+2026-12,Zuid-Holland,Moordrecht,19,34,4,0,57,14
+2026-12,Zuid-Holland,Brielle,9,47,0,0,56,14
+2026-12,Noord-Brabant,Rijen,1,53,2,0,56,14
+2026-12,Noord-Brabant,Zevenbergen,3,53,0,0,56,14
+2026-12,Utrecht,De Meern,4,42,9,0,55,14
+2026-12,Utrecht,Leusden,7,45,3,0,55,14
+2026-12,Utrecht,Baarn,5,48,1,0,54,14
+2026-12,Noord-Brabant,Oudenbosch,6,48,0,0,54,14
+2026-12,Gelderland,Putten,5,44,5,0,54,14
+2026-12,Gelderland,'t Harde,3,50,0,0,53,14
+2026-12,Noord-Brabant,Almkerk,0,53,0,0,53,14
+2026-12,Noord-Holland,Bergen (NH),10,43,0,0,53,14
+2026-12,Noord-Brabant,Oirschot,9,41,3,0,53,14
+2026-12,Zuid-Holland,Hoek van Holland,1,50,1,0,52,14
+2026-12,Noord-Brabant,Son en Breugel,3,49,0,0,52,14
+2026-12,Gelderland,Ubbergen,0,52,0,0,52,14
+2026-12,Zuid-Holland,Wateringen,5,44,3,0,52,14
+2026-12,Noord-Brabant,Cuijk,4,42,5,0,51,14
+2026-12,Utrecht,Vianen,6,42,3,0,51,14
+2026-12,Zuid-Holland,Boskoop,3,45,2,0,50,14
+2026-12,Gelderland,Didam,7,40,3,0,50,14
+2026-12,Limburg,Heerlen,25,15,10,0,50,14
+2026-12,Gelderland,Hengelo (Gld),3,36,11,0,50,14
+2026-12,Zuid-Holland,Rhoon,6,41,3,0,50,14
+2026-12,Noord-Holland,Zandvoort,7,43,0,0,50,14
+2026-12,Noord-Brabant,Gemert,1,46,2,0,49,14
+2026-12,Zuid-Holland,Monster,9,40,0,0,49,14
+2026-12,Limburg,Nederweert,21,28,0,0,49,14
+2026-12,Zuid-Holland,Sassenheim,11,36,2,0,49,14
+2026-12,Noord-Brabant,Someren,4,39,6,0,49,14
+2026-12,,Urk,6,39,4,0,49,14
+2026-12,Zuid-Holland,Bergambacht,6,40,2,0,48,14
+2026-12,Noord-Holland,Castricum,3,45,0,0,48,14
+2026-12,Noord-Holland,Laren,3,41,4,0,48,14
+2026-12,Noord-Brabant,Vlijmen,4,43,1,0,48,14
+2026-12,Gelderland,Heerde,4,42,1,0,47,14
+2026-12,Noord-Brabant,Sint-Oedenrode,0,45,2,0,47,14
+2026-12,Noord-Holland,Badhoevedorp,18,28,0,0,46,14
+2026-12,Noord-Brabant,Boxmeer,6,39,1,0,46,14
+2026-12,Utrecht,Doorn,0,46,0,0,46,14
+2026-12,Utrecht,Driebergen-Rijsenburg,8,37,1,0,46,14
+2026-12,Noord-Brabant,Gilze,1,45,0,0,46,14
+2026-12,Zeeland,IJzendijke,1,44,1,0,46,14
+2026-12,Noord-Holland,Krommenie,5,41,0,0,46,14
+2026-12,Utrecht,Vleuten,13,33,0,0,46,14
+2026-12,Overijssel,Almelo,25,8,12,0,45,14
+2026-12,Utrecht,Bunschoten-Spakenburg,10,34,1,0,45,14
+2026-12,Gelderland,Epe,3,41,1,0,45,14
+2026-12,Noord-Brabant,Halsteren,6,39,0,0,45,14
+2026-12,Gelderland,Huissen,8,36,1,0,45,14
+2026-12,Noord-Holland,Velsen-Zuid,3,42,0,0,45,14
+2026-12,Gelderland,Eerbeek,15,29,0,0,44,14
+2026-12,Gelderland,Geldermalsen,11,31,2,0,44,14
+2026-12,Noord-Brabant,Sint-Michielsgestel,1,43,0,0,44,14
+2026-12,Noord-Brabant,Steenbergen,5,38,1,0,44,14
+2026-12,Zuid-Holland,Botlek,23,13,7,0,43,14
+2026-12,Overijssel,Deventer,30,3,10,0,43,14
+2026-12,Zuid-Holland,Zevenhuizen (Zuid-Holland),14,28,1,0,43,14
+2026-12,Gelderland,Bennekom,7,30,5,0,42,14
+2026-12,Gelderland,Elburg,3,37,2,0,42,14
+2026-12,Zuid-Holland,Europoort,15,10,17,0,42,14
+2026-12,Noord-Brabant,Hoogerheide,3,38,1,0,42,14
+2026-12,Gelderland,Lochem,3,38,1,0,42,14
+2026-12,Gelderland,Terschuur,2,33,7,0,42,14
+2026-12,Noord-Brabant,Waalre,4,38,0,0,42,14
+2026-12,Noord-Brabant,Berkel-Enschot,0,40,1,0,41,14
+2026-12,Noord-Brabant,Beugen,0,41,0,0,41,14
+2026-12,Gelderland,Beuningen Gld,3,37,1,0,41,14
+2026-12,,Enkhuizen,2,39,0,0,41,14
+2026-12,Zeeland,Kruiningen,0,41,0,0,41,14
+2026-12,Gelderland,Lichtenvoorde,1,40,0,0,41,14
+2026-12,Zeeland,Oostburg,1,38,2,0,41,14
+2026-12,Drenthe,Assen,24,1,15,0,40,14
+2026-12,Utrecht,Mijdrecht,4,34,2,0,40,14
+2026-12,Zeeland,Oost-Souburg,2,36,2,0,40,14
+2026-12,Gelderland,Doesburg,2,35,2,0,39,14
+2026-12,Gelderland,Druten,7,29,3,0,39,14
+2026-12,Zuid-Holland,Oostvoorne,1,38,0,0,39,14
+2026-12,Noord-Holland,Wognum,0,39,0,0,39,14
+2026-12,Noord-Holland,Zwaag,0,39,0,0,39,14
+2026-12,Zuid-Holland,Hardinxveld-Giessendam,4,34,0,0,38,14
+2026-12,Gelderland,Oosterbeek,7,29,2,0,38,14
+2026-12,Gelderland,Voorst,0,38,0,0,38,14
+2026-12,Utrecht,Bilthoven,6,31,0,0,37,14
+2026-12,Zuid-Holland,Honselersdijk,6,29,2,0,37,14
+2026-12,Noord-Holland,Assendelft,2,34,0,0,36,14
+2026-12,Noord-Brabant,Hapert,0,36,0,0,36,14
+2026-12,Noord-Holland,Hoogkarspel,2,34,0,0,36,14
+2026-12,Noord-Holland,Julianadorp,2,34,0,0,36,14
+2026-12,Gelderland,Lunteren,3,30,3,0,36,14
+2026-12,Noord-Brabant,Mierlo,0,34,2,0,36,14
+2026-12,Noord-Brabant,Sprang-Capelle,5,29,2,0,36,14
+2026-12,Noord-Holland,Velsen-Noord,7,29,0,0,36,14
+2026-12,Gelderland,Warnsveld,2,32,2,0,36,14
+2026-12,Zuid-Holland,Zoeterwoude,12,21,3,0,36,14
+2026-12,Gelderland,Bemmel,0,33,2,0,35,14
+2026-12,Utrecht,Breukelen,5,27,3,0,35,14
+2026-12,Gelderland,Brummen,5,29,1,0,35,14
+2026-12,Zuid-Holland,Klaaswaal,5,29,1,0,35,14
+2026-12,Noord-Holland,Koog aan de Zaan,10,25,0,0,35,14
+2026-12,Noord-Brabant,Baarle-Nassau,2,32,0,0,34,14
+2026-12,Noord-Brabant,Eersel,0,33,1,0,34,14
+2026-12,Utrecht,Leerdam,1,33,0,0,34,14
+2026-12,Zuid-Holland,Maasvlakte,22,10,2,0,34,14
+2026-12,Noord-Holland,Velserbroek,4,30,0,0,34,14
+2026-12,Gelderland,Westervoort,0,34,0,0,34,14
+2026-12,Drenthe,Emmen,18,0,15,0,33,14
+2026-12,Gelderland,Heteren,10,20,3,0,33,14
+2026-12,Zuid-Holland,Noordwijkerhout,4,28,1,0,33,14
+2026-12,Zuid-Holland,Schoonhoven,1,30,2,0,33,14
+2026-12,Gelderland,Voorthuizen,2,26,5,0,33,14
+2026-12,Noord-Holland,Wormer,2,31,0,0,33,14
+2026-12,Gelderland,Aalten,3,28,1,0,32,14
+2026-12,Zuid-Holland,Numansdorp,0,30,2,0,32,14
+2026-12,Zuid-Holland,Reeuwijk,10,22,0,0,32,14
+2026-12,Noord-Brabant,Reusel,7,24,1,0,32,14
+2026-12,Noord-Holland,Uitgeest,6,26,0,0,32,14
+2026-12,Limburg,Beek,2,24,5,0,31,14
+2026-12,Zuid-Holland,De Lier,3,25,3,0,31,14
+2026-12,Noord-Holland,Den Burg,1,30,0,0,31,14
+2026-12,Utrecht,Eemnes,1,21,9,0,31,14
+2026-12,Noord-Brabant,Fijnaart,6,25,0,0,31,14
+2026-12,Limburg,Gennep,1,28,2,0,31,14
+2026-12,Noord-Brabant,Hoeven,1,27,3,0,31,14
+2026-12,Limburg,Nuth,6,24,1,0,31,14
+2026-12,Noord-Holland,Oostzaan,3,28,0,0,31,14
+2026-12,Zuid-Holland,Poeldijk,4,23,4,0,31,14
+2026-12,Noord-Brabant,Sint Willebrord,0,30,1,0,31,14
+2026-12,Noord-Brabant,Waspik,1,30,0,0,31,14
+2026-12,Zeeland,Axel,1,28,1,0,30,14
+2026-12,Gelderland,Borculo,4,26,0,0,30,14
+2026-12,Limburg,Brunssum,8,21,1,0,30,14
+2026-12,Noord-Brabant,Heesch,3,27,0,0,30,14
+2026-12,Overijssel,Hengelo,22,5,3,0,30,14
+2026-12,Gelderland,Kesteren,2,28,0,0,30,14
+2026-12,Noord-Holland,Loosdrecht,2,28,0,0,30,14
+2026-12,Zuid-Holland,Nieuw-Lekkerland,5,25,0,0,30,14
+2026-12,Zuid-Holland,Rockanje,3,25,2,0,30,14
+2026-12,Gelderland,Vaassen,4,26,0,0,30,14
+2026-12,Gelderland,Varsseveld,0,29,1,0,30,14
+2026-12,Noord-Brabant,Zundert,2,27,1,0,30,14
+2026-12,Noord-Brabant,Budel,0,27,2,0,29,14
+2026-12,Noord-Brabant,Geertruidenberg,1,28,0,0,29,14
+2026-12,Zuid-Holland,Hazerswoude-Rijndijk,6,22,1,0,29,14
+2026-12,,Medemblik,1,28,0,0,29,14
+2026-12,Noord-Brabant,Prinsenbeek,1,27,1,0,29,14
+2026-12,Zuid-Holland,Ter Aar,3,23,3,0,29,14
+2026-12,Gelderland,Ulft,3,26,0,0,29,14
+2026-12,Zeeland,Vogelwaarde,1,28,0,0,29,14
+2026-12,Overijssel,Raalte,15,1,12,0,28,14
+2026-12,Zuid-Holland,Sommelsdijk,0,28,0,0,28,14
+2026-12,Noord-Brabant,Teteringen,1,26,1,0,28,14
+2026-12,Utrecht,Vinkeveen,10,18,0,0,28,14
+2026-12,Noord-Holland,Zwanenburg,4,24,0,0,28,14
+2026-12,Noord-Brabant,Heeze,0,27,0,0,27,14
+2026-12,Zeeland,Kapelle,3,21,3,0,27,14
+2026-12,Zuid-Holland,Krimpen aan de Lek,3,22,2,0,27,14
+2026-12,Noord-Brabant,Made,0,26,1,0,27,14
+2026-12,Noord-Holland,Monnickendam,5,22,0,0,27,14
+2026-12,Noord-Brabant,Ossendrecht,2,25,0,0,27,14
+2026-12,Zuid-Holland,Roelofarendsveen,6,19,2,0,27,14
+2026-12,Zeeland,Tholen,4,22,1,0,27,14
+2026-12,Gelderland,Wezep,0,25,2,0,27,14
+2026-12,Utrecht,Wijk bij Duurstede,1,26,0,0,27,14
+2026-12,Zeeland,Grijpskerke,0,26,0,0,26,14
+2026-12,,Muiden,4,19,3,0,26,14
+2026-12,Zuid-Holland,Pernis,4,13,9,0,26,14
+2026-12,Noord-Brabant,Werkendam,2,24,0,0,26,14
+2026-12,Noord-Brabant,Wijk en Aalburg,2,24,0,0,26,14
+2026-12,Gelderland,Zelhem,4,20,2,0,26,14
+2026-12,Gelderland,'s-Heerenberg,2,23,0,0,25,14
+2026-12,Noord-Brabant,Boekel,0,25,0,0,25,14
+2026-12,Fryslân,Drachten,11,3,11,0,25,14
+2026-12,Noord-Brabant,Grave,2,21,2,0,25,14
+2026-12,Noord-Brabant,Loon op Zand,2,21,2,0,25,14
+2026-12,Zuid-Holland,Puttershoek,3,21,1,0,25,14
+2026-12,Noord-Brabant,Schaijk,2,22,1,0,25,14
+2026-12,,Wieringerwerf,1,24,0,0,25,14
+2026-12,Noord-Holland,Zaandijk,2,23,0,0,25,14
+2026-12,Noord-Holland,Grootebroek,2,22,0,0,24,14
+2026-12,Zuid-Holland,Heerjansdam,3,20,1,0,24,14
+2026-12,Gelderland,Malden,2,22,0,0,24,14
+2026-12,Zuid-Holland,Strijen,4,18,2,0,24,14
+2026-12,Noord-Brabant,Bavel,1,22,0,0,23,14
+2026-12,Zeeland,Breskens,2,21,0,0,23,14
+2026-12,Zuid-Holland,Delfgauw,2,20,1,0,23,14
+2026-12,Limburg,Elsloo (Limburg),1,20,2,0,23,14
+2026-12,Limburg,Hoensbroek,7,13,3,0,23,14
+2026-12,Utrecht,Leersum,5,17,1,0,23,14
+2026-12,Zuid-Holland,Maasdijk,7,12,4,0,23,14
+2026-12,Zuid-Holland,Nieuwkoop,1,21,1,0,23,14
+2026-12,Zuid-Holland,Ouddorp,4,18,1,0,23,14
+2026-12,Utrecht,Rhenen,5,18,0,0,23,14
+2026-12,Gelderland,Scherpenzeel,0,22,1,0,23,14
+2026-12,Limburg,Susteren,11,11,1,0,23,14
+2026-12,Flevoland,Biddinghuizen,1,19,2,0,22,14
+2026-12,Noord-Brabant,Bladel,2,20,0,0,22,14
+2026-12,Utrecht,Bunnik,3,15,4,0,22,14
+2026-12,Gelderland,Doorwerth,4,17,1,0,22,14
+2026-12,Noord-Holland,Edam,4,18,0,0,22,14
+2026-12,Zuid-Holland,Heinenoord,3,14,5,0,22,14
+2026-12,Overijssel,Kampen,15,1,6,0,22,14
+2026-12,Noord-Holland,Lijnden,1,21,0,0,22,14
+2026-12,Zuid-Holland,Middelharnis,1,20,1,0,22,14
+2026-12,Noord-Brabant,Sleeuwijk,1,16,5,0,22,14
+2026-12,Gelderland,Ugchelen,3,15,4,0,22,14
+2026-12,Gelderland,Wehl,2,14,6,0,22,14
+2026-12,Noord-Holland,Westzaan,2,20,0,0,22,14
+2026-12,Utrecht,Woudenberg,2,16,4,0,22,14
+2026-12,,Yerseke,3,19,0,0,22,14
+2026-12,Noord-Brabant,Zeeland,0,20,2,0,22,14
+2026-12,Zuid-Holland,'s-Gravendeel,2,19,0,0,21,14
+2026-12,Noord-Holland,Bovenkarspel,0,21,0,0,21,14
+2026-12,Noord-Brabant,Haps,0,19,2,0,21,14
+2026-12,Drenthe,Hoogeveen,12,1,8,0,21,14
+2026-12,Gelderland,Kerkdriel,5,16,0,0,21,14
+2026-12,Zuid-Holland,Nieuwveen,0,20,1,0,21,14
+2026-12,Gelderland,Oldebroek,4,17,0,0,21,14
+2026-12,Zuid-Holland,Oude-Tonge,2,18,1,0,21,14
+2026-12,Zeeland,Poortvliet,0,21,0,0,21,14
+2026-12,Noord-Brabant,Ulvenhout,0,21,0,0,21,14
+2026-12,Noord-Brabant,Aarle-Rixtel,1,19,0,0,20,14
+2026-12,Gelderland,Beekbergen,4,13,3,0,20,14
+2026-12,Gelderland,Eibergen,2,17,1,0,20,14
+2026-12,Noord-Holland,Kortenhoef,3,17,0,0,20,14
+2026-12,Noord-Holland,Landsmeer,4,16,0,0,20,14
+2026-12,Zuid-Holland,Lekkerkerk,0,20,0,0,20,14
+2026-12,Gelderland,Lienden,5,12,3,0,20,14
+2026-12,Limburg,Maastricht-Airport,0,20,0,0,20,14
+2026-12,Gelderland,Neede,2,18,0,0,20,14
+2026-12,Noord-Holland,Ouderkerk aan de Amstel,0,17,3,0,20,14
+2026-12,Gelderland,Rheden,2,17,1,0,20,14
+2026-12,Groningen,Veendam,15,1,4,0,20,14
+2026-12,Zuid-Holland,Zuid-Beijerland,2,18,0,0,20,14
+2026-12,Noord-Brabant,Berghem,1,18,0,0,19,14
+2026-12,Utrecht,De Bilt,1,15,3,0,19,14
+2026-12,Noord-Brabant,Heeswijk-Dinther,1,18,0,0,19,14
+2026-12,Zeeland,Hoek,6,13,0,0,19,14
+2026-12,Noord-Brabant,Klundert,2,17,0,0,19,14
+2026-12,Limburg,Landgraaf,15,3,1,0,19,14
+2026-12,Gelderland,Lent,3,15,1,0,19,14
+2026-12,Flevoland,Luttelgeest,11,7,1,0,19,14
+2026-12,Utrecht,Maarn,5,13,1,0,19,14
+2026-12,Zuid-Holland,Maasland,5,14,0,0,19,14
+2026-12,Drenthe,Meppel,14,0,5,0,19,14
+2026-12,Noord-Brabant,Mill,0,18,1,0,19,14
+2026-12,Utrecht,Soesterberg,7,12,0,0,19,14
+2026-12,Noord-Brabant,Sprundel,1,18,0,0,19,14
+2026-12,Limburg,Stein,1,18,0,0,19,14
+2026-12,Noord-Brabant,Udenhout,0,17,2,0,19,14
+2026-12,Limburg,Born,2,16,0,0,18,14
+2026-12,Zeeland,Burgh-Haamstede,1,16,1,0,18,14
+2026-12,Noord-Holland,Duivendrecht,4,14,0,0,18,14
+2026-12,Noord-Holland,Halfweg,6,12,0,0,18,14
+2026-12,Utrecht,Harmelen,2,14,2,0,18,14
+2026-12,Gelderland,Hoevelaken,1,16,1,0,18,14
+2026-12,Zeeland,Koewacht,4,14,0,0,18,14
+2026-12,Utrecht,Lopik,1,17,0,0,18,14
+2026-12,Zuid-Holland,Maasdam,1,17,0,0,18,14
+2026-12,Noord-Brabant,Moerdijk,3,12,3,0,18,14
+2026-12,Noord-Brabant,Moergestel,1,17,0,0,18,14
+2026-12,Utrecht,Montfoort,2,15,1,0,18,14
+2026-12,Gelderland,Silvolde,1,14,3,0,18,14
+2026-12,Noord-Brabant,Terheijden,3,15,0,0,18,14
+2026-12,Gelderland,Vuren,7,8,3,0,18,14
+2026-12,Gelderland,Ammerzoden,0,16,1,0,17,14
+2026-12,Overijssel,Borne,11,2,4,0,17,14
+2026-12,Gelderland,Dodewaard,3,13,1,0,17,14
+2026-12,Limburg,Echt,3,11,3,0,17,14
+2026-12,Gelderland,Eefde,7,9,1,0,17,14
+2026-12,Zuid-Holland,Groot-Ammers,2,15,0,0,17,14
+2026-12,Noord-Brabant,Haaren,0,17,0,0,17,14
+2026-12,Noord-Holland,Middenmeer,2,15,0,0,17,14
+2026-12,Noord-Brabant,Rijsbergen,2,15,0,0,17,14
+2026-12,Gelderland,Ruurlo,1,16,0,0,17,14
+2026-12,Utrecht,Abcoude,2,12,2,0,16,14
+2026-12,,Andijk,2,14,0,0,16,14
+2026-12,Zeeland,Arnemuiden,1,15,0,0,16,14
+2026-12,Noord-Holland,Blokker,1,15,0,0,16,14
+2026-12,Noord-Holland,Broek op Langedijk,2,14,0,0,16,14
+2026-12,Noord-Brabant,Dinteloord,3,11,2,0,16,14
+2026-12,Noord-Brabant,Geffen,1,15,0,0,16,14
+2026-12,Zuid-Holland,Haastrecht,6,10,0,0,16,14
+2026-12,Noord-Holland,Kudelstaart,0,15,1,0,16,14
+2026-12,Gelderland,Millingen aan de Rijn,2,14,0,0,16,14
+2026-12,Zuid-Holland,Nieuw-Beijerland,7,5,4,0,16,14
+2026-12,Zeeland,Nieuwerkerk,4,12,0,0,16,14
+2026-12,Noord-Holland,Santpoort-Noord,1,15,0,0,16,14
+2026-12,Zuid-Holland,Schelluinen,0,16,0,0,16,14
+2026-12,Noord-Holland,Schoorl,1,15,0,0,16,14
+2026-12,Noord-Holland,Slootdorp,4,12,0,0,16,14
+2026-12,Zuid-Holland,Stellendam,5,11,0,0,16,14
+2026-12,Limburg,Tegelen,5,9,2,0,16,14
+2026-12,Limburg,Urmond,1,12,3,0,16,14
+2026-12,Gelderland,Vorden,1,15,0,0,16,14
+2026-12,Zuid-Holland,Zuidland,1,15,0,0,16,14
+2026-12,Utrecht,Amerongen,1,13,1,0,15,14
+2026-12,Noord-Holland,Amsterdam-Duivendrecht,5,9,1,0,15,14
+2026-12,Noord-Holland,Bloemendaal,0,15,0,0,15,14
+2026-12,Noord-Holland,De Kwakel,1,14,0,0,15,14
+2026-12,Noord-Brabant,Den Dungen,0,15,0,0,15,14
+2026-12,Gelderland,Gaanderen,0,14,1,0,15,14
+2026-12,Zuid-Holland,Goedereede,1,13,1,0,15,14
+2026-12,Gelderland,Hattem,4,5,6,0,15,14
+2026-12,Noord-Brabant,Hilvarenbeek,1,14,0,0,15,14
+2026-12,Utrecht,Hoogland,2,13,0,0,15,14
+2026-12,Limburg,Kelpen-Oler,2,13,0,0,15,14
+2026-12,Limburg,Kerkrade,6,3,6,0,15,14
+2026-12,Noord-Brabant,Kruisland,3,11,1,0,15,14
+2026-12,Limburg,Maasbree,7,6,2,0,15,14
+2026-12,Noord-Holland,Nederhorst den Berg,0,15,0,0,15,14
+2026-12,Noord-Brabant,Nistelrode,1,13,1,0,15,14
+2026-12,Noord-Holland,Rijsenhout,1,14,0,0,15,14
+2026-12,Flevoland,Tollebeek,10,5,0,0,15,14
+2026-12,Noord-Brabant,Wernhout,0,14,1,0,15,14
+2026-12,Gelderland,Wolfheze,2,13,0,0,15,14
+2026-12,Noord-Brabant,Alphen,2,12,0,0,14,14
+2026-12,Noord-Holland,Anna Paulowna,2,12,0,0,14,14
+2026-12,Noord-Holland,Berkhout,2,12,0,0,14,14
+2026-12,Gelderland,Dinxperlo,1,13,0,0,14,14
+2026-12,Gelderland,Gorssel,2,12,0,0,14,14
+2026-12,Noord-Brabant,Huijbergen,1,13,0,0,14,14
+2026-12,Noord-Brabant,Lage Zwaluwe,0,14,0,0,14,14
+2026-12,Utrecht,Loenen aan de Vecht,4,10,0,0,14,14
+2026-12,Zuid-Holland,Nieuwe-Tonge,2,11,1,0,14,14
+2026-12,Noord-Holland,Obdam,0,14,0,0,14,14
+2026-12,Zuid-Holland,Ooltgensplaat,0,12,2,0,14,14
+2026-12,Gelderland,Oosterwolde Gld,1,12,1,0,14,14
+2026-12,Utrecht,Oudewater,1,13,0,0,14,14
+2026-12,Noord-Brabant,Rucphen,0,14,0,0,14,14
+2026-12,Gelderland,Terborg,0,14,0,0,14,14
+2026-12,Gelderland,Twello,5,7,2,0,14,14
+2026-12,Zuid-Holland,Warmond,4,10,0,0,14,14
+2026-12,Gelderland,Zeddam,0,11,3,0,14,14
+2026-12,Noord-Holland,Zuid-Scharwoude,2,12,0,0,14,14
+2026-12,Flevoland,Bant,2,9,2,0,13,14
+2026-12,Gelderland,Beusichem,10,3,0,0,13,14
+2026-12,Gelderland,Doornspijk,2,10,1,0,13,14
+2026-12,Flevoland,Ens,5,8,0,0,13,14
+2026-12,Limburg,Heythuysen,0,11,2,0,13,14
+2026-12,Groningen,Hoogezand,8,0,5,0,13,14
+2026-12,,Kloosterzande,0,12,1,0,13,14
+2026-12,Zeeland,Koudekerke,0,13,0,0,13,14
+2026-12,Zuid-Holland,Leimuiden,1,11,1,0,13,14
+2026-12,Gelderland,Loenen,0,11,2,0,13,14
+2026-12,Noord-Brabant,Luyksgestel,1,12,0,0,13,14
+2026-12,Gelderland,Maurik,2,11,0,0,13,14
+2026-12,Gelderland,Meteren,0,12,1,0,13,14
+2026-12,Noord-Holland,Middenbeemster,5,8,0,0,13,14
+2026-12,Limburg,Milsbeek,4,8,1,0,13,14
+2026-12,Noord-Brabant,Nieuwendijk,0,11,2,0,13,14
+2026-12,Noord-Brabant,Nuland,1,12,0,0,13,14
+2026-12,Noord-Brabant,Sint Anthonis,1,12,0,0,13,14
+2026-12,Flevoland,Swifterbant,2,11,0,0,13,14
+2026-12,Gelderland,Wapenveld,4,9,0,0,13,14
+2026-12,Gelderland,Altforst,9,2,1,0,12,14
+2026-12,Gelderland,Brakel,1,9,2,0,12,14
+2026-12,Gelderland,De Heurne,3,7,2,0,12,14
+2026-12,Noord-Holland,Driehuis (Noord-Holland),0,12,0,0,12,14
+2026-12,Noord-Holland,Egmond aan Zee,1,11,0,0,12,14
+2026-12,Gelderland,Gendt,2,9,1,0,12,14
+2026-12,Zuid-Holland,Giessenburg,1,10,1,0,12,14
+2026-12,Zeeland,Heinkenszand,1,11,0,0,12,14
+2026-12,Noord-Brabant,Helvoirt,3,9,0,0,12,14
+2026-12,Utrecht,Hooglanderveen,1,9,2,0,12,14
+2026-12,Noord-Holland,Hoogwoud,0,12,0,0,12,14
+2026-12,Limburg,Horn,2,9,1,0,12,14
+2026-12,Fryslân,Joure,11,0,1,0,12,14
+2026-12,Utrecht,Meerkerk,2,8,2,0,12,14
+2026-12,Limburg,Mook,4,8,0,0,12,14
+2026-12,Overijssel,Rijssen,5,3,4,0,12,14
+2026-12,Zeeland,Sas van Gent,0,12,0,0,12,14
+2026-12,Zeeland,Spui,0,12,0,0,12,14
+2026-12,Limburg,Venray,4,6,2,0,12,14
+2026-12,Noord-Brabant,Woudrichem,0,12,0,0,12,14
+2026-12,Gelderland,Zetten,1,11,0,0,12,14
+2026-12,Zuid-Holland,Zwammerdam,3,9,0,0,12,14
+2026-12,Noord-Brabant,Bakel,0,11,0,0,11,14
+2026-12,Utrecht,Benschop,3,7,1,0,11,14
+2026-12,Noord-Brabant,Chaam,1,8,2,0,11,14
+2026-12,Overijssel,Dedemsvaart,10,0,1,0,11,14
+2026-12,Gelderland,Garderen,2,7,2,0,11,14
+2026-12,Gelderland,Gendringen,0,11,0,0,11,14
+2026-12,Overijssel,Haaksbergen,6,4,1,0,11,14
+2026-12,Fryslân,Heerenveen,9,0,2,0,11,14
+2026-12,Overijssel,Holten,7,1,3,0,11,14
+2026-12,Zuid-Holland,Hoogblokland,0,9,2,0,11,14
+2026-12,Noord-Brabant,Leende,2,8,1,0,11,14
+2026-12,Utrecht,Lexmond,1,8,2,0,11,14
+2026-12,Noord-Brabant,Lieshout,0,8,3,0,11,14
+2026-12,Noord-Brabant,Maarheeze,0,11,0,0,11,14
+2026-12,Zuid-Holland,Moerkapelle,0,11,0,0,11,14
+2026-12,Limburg,Munstergeleen,4,7,0,0,11,14
+2026-12,Flevoland,Nagele,0,11,0,0,11,14
+2026-12,Overijssel,Oldenzaal,9,0,2,0,11,14
+2026-12,Noord-Holland,Oosthuizen,0,11,0,0,11,14
+2026-12,Limburg,Panningen,3,8,0,0,11,14
+2026-12,Noord-Brabant,Ravenstein,0,11,0,0,11,14
+2026-12,Zeeland,Rilland,0,9,2,0,11,14
+2026-12,Noord-Holland,Rozenburg (Noord-Holland),0,11,0,0,11,14
+2026-12,Noord-Brabant,Volkel,0,9,2,0,11,14
+2026-12,Zuid-Holland,Westmaas,1,9,1,0,11,14
+2026-12,Zuid-Holland,Woubrugge,3,8,0,0,11,14
+2026-12,Noord-Brabant,Zevenbergschen Hoek,0,9,2,0,11,14
+2026-12,Noord-Holland,'s-Graveland,0,8,2,0,10,14
+2026-12,Noord-Brabant,Andel,3,6,1,0,10,14
+2026-12,Gelderland,Angeren,1,9,0,0,10,14
+2026-12,Gelderland,Beesd,2,8,0,0,10,14
+2026-12,,De Cocksdorp,6,4,0,0,10,14
+2026-12,Noord-Holland,De Rijp,0,10,0,0,10,14
+2026-12,Gelderland,Deil,3,6,1,0,10,14
+2026-12,Noord-Brabant,Dorst,2,8,0,0,10,14
+2026-12,Gelderland,Emst,2,7,1,0,10,14
+2026-12,Fryslân,Franeker,9,0,1,0,10,14
+2026-12,Overijssel,Goor,7,3,0,0,10,14
+2026-12,Limburg,Haelen,2,7,1,0,10,14
+2026-12,Gelderland,Heelsum,0,10,0,0,10,14
+2026-12,Zuid-Holland,Heenvliet,1,9,0,0,10,14
+2026-12,Noord-Brabant,Hoogeloon,0,10,0,0,10,14
+2026-12,Noord-Brabant,Lierop,1,8,1,0,10,14
+2026-12,Noord-Holland,Limmen,0,10,0,0,10,14
+2026-12,Limburg,Maasbracht,2,8,0,0,10,14
+2026-12,Limburg,Meijel,0,9,1,0,10,14
+2026-12,Noord-Holland,Midwoud,1,9,0,0,10,14
+2026-12,Zuid-Holland,Mijnsheerenland,1,9,0,0,10,14
+2026-12,Gelderland,Nijkerkerveen,0,9,1,0,10,14
+2026-12,Overijssel,Nijverdal,4,3,3,0,10,14
+2026-12,Zuid-Holland,Oud Ade,6,3,1,0,10,14
+2026-12,Noord-Holland,Oudorp,0,10,0,0,10,14
+2026-12,Zeeland,Sint Philipsland,3,7,0,0,10,14
+2026-12,Fryslân,Sneek,7,0,3,0,10,14
+2026-12,Groningen,Stadskanaal,7,0,3,0,10,14
+2026-12,Overijssel,Steenwijk,9,0,1,0,10,14
+2026-12,Noord-Holland,Tuitjenhorn,2,8,0,0,10,14
+2026-12,Gelderland,Uddel,2,8,0,0,10,14
+2026-12,Zeeland,Veere,5,5,0,0,10,14
+2026-12,Gelderland,Wekerom,2,8,0,0,10,14
+2026-12,Noord-Holland,Wervershoof,0,10,0,0,10,14
+2026-12,Noord-Brabant,Willemstad,0,10,0,0,10,14
+2026-12,Zuid-Holland,Zwartewaal,2,6,2,0,10,14
+2026-12,Noord-Holland,'t Zand,3,6,0,0,9,14
+2026-12,Zuid-Holland,Arkel,1,8,0,0,9,14
+2026-12,Gelderland,Asperen,1,6,2,0,9,14
+2026-12,Noord-Holland,Avenhorn,1,8,0,0,9,14
+2026-12,Noord-Brabant,Bosschenhoofd,1,7,1,0,9,14
+2026-12,,Den Oever,4,5,0,0,9,14
+2026-12,Gelderland,Ederveen,1,7,1,0,9,14
+2026-12,Gelderland,Elspeet,0,9,0,0,9,14
+2026-12,Noord-Brabant,Erp,1,8,0,0,9,14
+2026-12,Noord-Brabant,Esch,2,7,0,0,9,14
+2026-12,Gelderland,Ewijk,2,7,0,0,9,14
+2026-12,Gelderland,Giesbeek,0,9,0,0,9,14
+2026-12,Zuid-Holland,Gouderak,1,8,0,0,9,14
+2026-12,Gelderland,Haaften,2,6,1,0,9,14
+2026-12,Gelderland,Hedel,1,6,2,0,9,14
+2026-12,Limburg,Horst,2,7,0,0,9,14
+2026-12,Gelderland,Kootwijkerbroek,0,9,0,0,9,14
+2026-12,Zeeland,Kortgene,0,9,0,0,9,14
+2026-12,Zuid-Holland,Kwintsheul,0,9,0,0,9,14
+2026-12,Noord-Brabant,Langenboom,1,8,0,0,9,14
+2026-12,Gelderland,Laren (Gelderland),1,8,0,0,9,14
+2026-12,Noord-Brabant,Liempde,0,8,1,0,9,14
+2026-12,Noord-Brabant,Molenschot,1,7,1,0,9,14
+2026-12,Noord-Brabant,Nispen,1,7,1,0,9,14
+2026-12,Gelderland,Ochten,1,7,1,0,9,14
+2026-12,Fryslân,Oldeholtwolde,6,2,1,0,9,14
+2026-12,Limburg,Ospel,1,8,0,0,9,14
+2026-12,Gelderland,Pannerden,2,6,1,0,9,14
+2026-12,Noord-Brabant,Putte,1,7,1,0,9,14
+2026-12,Drenthe,Roden,6,0,3,0,9,14
+2026-12,Limburg,Schinveld,7,2,0,0,9,14
+2026-12,Noord-Holland,Sint Pancras,0,9,0,0,9,14
+2026-12,Zeeland,Sluiskil,1,8,0,0,9,14
+2026-12,Noord-Brabant,Standdaarbuiten,0,9,0,0,9,14
+2026-12,Noord-Brabant,Sterksel,2,7,0,0,9,14
+2026-12,Zuid-Holland,Streefkerk,1,8,0,0,9,14
+2026-12,Limburg,Valkenburg,5,1,3,0,9,14
+2026-12,Noord-Holland,Vijfhuizen,1,8,0,0,9,14
+2026-12,Noord-Holland,Warmenhuizen,2,7,0,0,9,14
+2026-12,Overijssel,Wierden,6,1,2,0,9,14
+2026-12,Noord-Holland,Wijk aan Zee,0,9,0,0,9,14
+2026-12,Noord-Holland,Zwaanshoek,1,8,0,0,9,14
+2026-12,Zeeland,Aardenburg,1,7,0,0,8,14
+2026-12,Noord-Holland,Akersloot,0,8,0,0,8,14
+2026-12,Noord-Holland,Bennebroek,0,8,0,0,8,14
+2026-12,Gelderland,Berg en Dal,0,8,0,0,8,14
+2026-12,Fryslân,Bolsward,5,1,2,0,8,14
+2026-12,Zeeland,Borssele,0,6,2,0,8,14
+2026-12,Utrecht,Bosch en Duin,1,6,1,0,8,14
+2026-12,Limburg,Broekhuizenvorst,3,3,2,0,8,14
+2026-12,Overijssel,Diffelen,4,0,4,0,8,14
+2026-12,Gelderland,Driel,0,7,1,0,8,14
+2026-12,Noord-Holland,Egmond aan den Hoef,2,6,0,0,8,14
+2026-12,Gelderland,Gameren,0,8,0,0,8,14
+2026-12,Overijssel,Gramsbergen,2,0,6,0,8,14
+2026-12,Noord-Brabant,Hank,0,7,1,0,8,14
+2026-12,Overijssel,Hardenberg,4,0,4,0,8,14
+2026-12,Noord-Brabant,Herpen,0,7,1,0,8,14
+2026-12,Noord-Brabant,Heusden (Asten),1,7,0,0,8,14
+2026-12,Gelderland,Hierden,4,4,0,0,8,14
+2026-12,Noord-Brabant,Hooge Zwaluwe,1,6,1,0,8,14
+2026-12,Zeeland,Kloetinge,0,8,0,0,8,14
+2026-12,Zeeland,Krabbendijke,2,6,0,0,8,14
+2026-12,Zeeland,Lewedorp,4,4,0,0,8,14
+2026-12,Zuid-Holland,Melissant,2,6,0,0,8,14
+2026-12,,Nieuwdorp,2,5,1,0,8,14
+2026-12,Zeeland,Oud-Vossemeer,0,7,1,0,8,14
+2026-12,Noord-Brabant,Raamsdonk,0,7,1,0,8,14
+2026-12,Utrecht,Renswoude,0,5,3,0,8,14
+2026-12,Limburg,Reuver,0,8,0,0,8,14
+2026-12,,Ritthem,0,8,0,0,8,14
+2026-12,Limburg,Stramproy,0,8,0,0,8,14
+2026-12,Groningen,Ter Apel,6,0,2,0,8,14
+2026-12,Limburg,Ulestraten,7,1,0,0,8,14
+2026-12,Noord-Brabant,Ulicoten,2,6,0,0,8,14
+2026-12,Noord-Holland,Venhuizen,1,7,0,0,8,14
+2026-12,Zuid-Holland,Vierpolders,0,7,1,0,8,14
+2026-12,Noord-Holland,Watergang,1,7,0,0,8,14
+2026-12,Noord-Holland,Wijdenes,0,8,0,0,8,14
+2026-12,Utrecht,Wilnis,1,7,0,0,8,14
+2026-12,Groningen,Winschoten,2,0,6,0,8,14
+2026-12,Zeeland,Zaamslag,1,5,2,0,8,14
+2026-12,Noord-Brabant,Zegge,0,8,0,0,8,14
+2026-12,Zeeland,'s-Heerenhoek,0,7,0,0,7,14
+2026-12,Noord-Holland,'t Veld,0,7,0,0,7,14
+2026-12,Noord-Holland,Aerdenhout,1,6,0,0,7,14
+2026-12,Noord-Holland,Breezand,0,7,0,0,7,14
+2026-12,Drenthe,Coevorden,5,0,2,0,7,14
+2026-12,Noord-Holland,De Goorn,1,6,0,0,7,14
+2026-12,Overijssel,De Pol,4,3,0,0,7,14
+2026-12,Noord-Brabant,Den Hout,0,6,1,0,7,14
+2026-12,Noord-Brabant,Duizel,1,6,0,0,7,14
+2026-12,Gelderland,Echteld,1,2,4,0,7,14
+2026-12,Gelderland,Eck en Wiel,1,4,2,0,7,14
+2026-12,Limburg,Ell,0,6,1,0,7,14
+2026-12,Utrecht,Elst Ut,0,7,0,0,7,14
+2026-12,Noord-Brabant,Gassel,0,6,1,0,7,14
+2026-12,Zuid-Holland,Geervliet,0,7,0,0,7,14
+2026-12,Zuid-Holland,Hazerswoude-Dorp,3,4,0,0,7,14
+2026-12,Limburg,Helden,0,7,0,0,7,14
+2026-12,Overijssel,Hellendoorn,5,0,2,0,7,14
+2026-12,Gelderland,Herveld,0,5,2,0,7,14
+2026-12,Noord-Holland,Hippolytushoef,1,6,0,0,7,14
+2026-12,Noord-Holland,Katwoude,1,6,0,0,7,14
+2026-12,Gelderland,Kilder,0,7,0,0,7,14
+2026-12,Utrecht,Linschoten,0,6,1,0,7,14
+2026-12,Noord-Holland,Lutjebroek,0,7,0,0,7,14
+2026-12,Utrecht,Maartensdijk,0,6,1,0,7,14
+2026-12,Overijssel,Markelo,2,4,1,0,7,14
+2026-12,Flevoland,Marknesse,1,6,0,0,7,14
+2026-12,Zeeland,Nieuw Namen,0,6,1,0,7,14
+2026-12,Noord-Holland,Noordeinde,0,7,0,0,7,14
+2026-12,Overijssel,Ommen,3,0,4,0,7,14
+2026-12,Noord-Brabant,Oost West en Middelbeers,1,6,0,0,7,14
+2026-12,Noord-Holland,Oosterend (Noord-Holland),0,7,0,0,7,14
+2026-12,Zuid-Holland,Ouderkerk aan den IJssel,4,3,0,0,7,14
+2026-12,Noord-Holland,Oudesluis,5,2,0,0,7,14
+2026-12,Overijssel,Schalkhaar,3,2,2,0,7,14
+2026-12,Limburg,Sevenum,4,2,1,0,7,14
+2026-12,Zeeland,Sint Jansteen,2,5,0,0,7,14
+2026-12,Zeeland,Sint-Maartensdijk,1,6,0,0,7,14
+2026-12,Noord-Holland,Spaarndam,0,7,0,0,7,14
+2026-12,Zuid-Holland,Stolwijk,0,7,0,0,7,14
+2026-12,Limburg,Swalmen,4,3,0,0,7,14
+2026-12,Gelderland,Tolkamer,0,7,0,0,7,14
+2026-12,Noord-Holland,Wijdewormer,0,7,0,0,7,14
+2026-12,Noord-Brabant,'s Gravenmoer,2,4,0,0,6,14
+2026-12,Zeeland,'s-Heer Hendrikskinderen,3,2,1,0,6,14
+2026-12,Gelderland,Aalst,2,4,0,0,6,14
+2026-12,Gelderland,Achterveld,1,5,0,0,6,14
+2026-12,Zuid-Holland,Achthuizen,1,5,0,0,6,14
+2026-12,Noord-Holland,Ankeveen,1,5,0,0,6,14
+2026-12,Groningen,Appingedam,5,0,1,0,6,14
+2026-12,Noord-Holland,Barsingerhorn,3,3,0,0,6,14
+2026-12,Groningen,Bedum,6,0,0,0,6,14
+2026-12,Gelderland,Beek (Montferland),0,4,2,0,6,14
+2026-12,Drenthe,Beilen,3,0,3,0,6,14
+2026-12,Limburg,Belfeld,1,5,0,0,6,14
+2026-12,Groningen,Bellingwolde,5,0,1,0,6,14
+2026-12,Noord-Holland,Bentveld,0,6,0,0,6,14
+2026-12,Noord-Brabant,Biezenmortel,1,4,1,0,6,14
+2026-12,,Brouwershaven,1,5,0,0,6,14
+2026-12,Gelderland,Bruchem,5,1,0,0,6,14
+2026-12,Zeeland,Bruinisse,1,5,0,0,6,14
+2026-12,Noord-Holland,Burgerbrug,0,6,0,0,6,14
+2026-12,Zeeland,Cadzand,2,4,0,0,6,14
+2026-12,,Creil,1,4,1,0,6,14
+2026-12,Noord-Brabant,Cromvoirt,0,6,0,0,6,14
+2026-12,Overijssel,Dalfsen,4,0,2,0,6,14
+2026-12,,Delfzijl,6,0,0,0,6,14
+2026-12,Utrecht,Den Dolder,1,5,0,0,6,14
+2026-12,Overijssel,Denekamp,5,0,1,0,6,14
+2026-12,Gelderland,Doornenburg,0,6,0,0,6,14
+2026-12,Gelderland,Dreumel,1,5,0,0,6,14
+2026-12,Zeeland,Driewegen,5,1,0,0,6,14
+2026-12,Noord-Brabant,Drimmelen,0,6,0,0,6,14
+2026-12,Drenthe,Emmer-Compascuum,5,0,1,0,6,14
+2026-12,Zuid-Holland,Goudswaard,0,6,0,0,6,14
+2026-12,Fryslân,Grou,3,0,3,0,6,14
+2026-12,Noord-Brabant,Haarsteeg,0,6,0,0,6,14
+2026-12,Gelderland,Harskamp,1,5,0,0,6,14
+2026-12,Overijssel,Hasselt,6,0,0,0,6,14
+2026-12,Limburg,Herten,0,5,1,0,6,14
+2026-12,,Hoedekenskerke,0,6,0,0,6,14
+2026-12,Gelderland,Horssen,0,6,0,0,6,14
+2026-12,Gelderland,Ingen,1,5,0,0,6,14
+2026-12,Noord-Brabant,Landhorst,2,3,1,0,6,14
+2026-12,Gelderland,Lathum,0,6,0,0,6,14
+2026-12,Noord-Brabant,Lith,0,6,0,0,6,14
+2026-12,Gelderland,Lobith,0,6,0,0,6,14
+2026-12,Noord-Brabant,Mariahout,0,6,0,0,6,14
+2026-12,,Marken,0,6,0,0,6,14
+2026-12,Noord-Holland,Nieuwe Niedorp,1,5,0,0,6,14
+2026-12,Overijssel,Nieuwleusen,5,0,1,0,6,14
+2026-12,Zuid-Holland,Noordeloos,0,6,0,0,6,14
+2026-12,Noord-Brabant,Oeffelt,1,5,0,0,6,14
+2026-12,Noord-Brabant,Oosteind,1,5,0,0,6,14
+2026-12,Zeeland,Oostkapelle,3,3,0,0,6,14
+2026-12,Noord-Brabant,Oploo,0,6,0,0,6,14
+2026-12,Noord-Brabant,Oudheusden,1,4,1,0,6,14
+2026-12,Zuid-Holland,Piershil,0,6,0,0,6,14
+2026-12,Noord-Brabant,Rijkevoort,0,5,1,0,6,14
+2026-12,Noord-Brabant,Rijswijk (NB),0,6,0,0,6,14
+2026-12,Overijssel,Rouveen,3,0,3,0,6,14
+2026-12,Noord-Brabant,Schijf,0,6,0,0,6,14
+2026-12,Zuid-Holland,Schipluiden,0,6,0,0,6,14
+2026-12,Zeeland,Schoondijke,0,6,0,0,6,14
+2026-12,Noord-Brabant,Sint Hubert,0,6,0,0,6,14
+2026-12,Limburg,Sint Odiliënberg,0,5,1,0,6,14
+2026-12,Zeeland,Sluis,1,5,0,0,6,14
+2026-12,Gelderland,Spankeren,2,3,1,0,6,14
+2026-12,Limburg,Spaubeek,1,3,2,0,6,14
+2026-12,Noord-Brabant,Stampersgat,0,6,0,0,6,14
+2026-12,Overijssel,Staphorst,4,0,2,0,6,14
+2026-12,Noord-Holland,Ursem,0,6,0,0,6,14
+2026-12,Noord-Brabant,Vinkel,1,5,0,0,6,14
+2026-12,Utrecht,Vreeland,1,5,0,0,6,14
+2026-12,Fryslân,Waaksens,6,0,0,0,6,14
+2026-12,Noord-Holland,Waarland,0,6,0,0,6,14
+2026-12,Noord-Brabant,Wagenberg,0,6,0,0,6,14
+2026-12,,Wemeldinge,0,6,0,0,6,14
+2026-12,Gelderland,Wenum Wiesel,1,5,0,0,6,14
+2026-12,Noord-Holland,Weteringbrug,1,5,0,0,6,14
+2026-12,Gelderland,Weurt,1,5,0,0,6,14
+2026-12,Noord-Holland,Wieringerwaard,0,6,0,0,6,14
+2026-12,Noord-Holland,Winkel,0,6,0,0,6,14
+2026-12,Gelderland,Winterswijk Meddo,1,3,2,0,6,14
+2026-12,Noord-Holland,Abbenes,0,5,0,0,5,14
+2026-12,Gelderland,Afferden,0,5,0,0,5,14
+2026-12,Utrecht,Ameide,1,4,0,0,5,14
+2026-12,Limburg,Amstenrade,1,4,0,0,5,14
+2026-12,Gelderland,Babberich,4,1,0,0,5,14
+2026-12,Groningen,Bad Nieuweschans,4,0,1,0,5,14
+2026-12,Limburg,Baexem,0,5,0,0,5,14
+2026-12,Noord-Holland,Beets,1,4,0,0,5,14
+2026-12,Zeeland,Biervliet,1,4,0,0,5,14
+2026-12,Gelderland,Boven-Leeuwen,2,3,0,0,5,14
+2026-12,Gelderland,Braamt,0,5,0,0,5,14
+2026-12,Limburg,Buchten,1,3,1,0,5,14
+2026-12,Noord-Brabant,Budel-Schoot,0,5,0,0,5,14
+2026-12,Noord-Holland,Callantsoog,0,5,0,0,5,14
+2026-12,Utrecht,Cothen,0,4,1,0,5,14
+2026-12,Noord-Holland,De Koog,2,3,0,0,5,14
+2026-12,Zuid-Holland,De Zilk,1,4,0,0,5,14
+2026-12,Noord-Brabant,Diessen,1,4,0,0,5,14
+2026-12,Gelderland,Drempt,0,5,0,0,5,14
+2026-12,Drenthe,Dwingeloo,3,1,1,0,5,14
+2026-12,Zeeland,Ellewoutsdijk,0,5,0,0,5,14
+2026-12,Overijssel,Enter,2,0,3,0,5,14
+2026-12,Groningen,Finsterwolde,5,0,0,0,5,14
+2026-12,Noord-Brabant,Gemonde,0,5,0,0,5,14
+2026-12,Limburg,Geulle,2,3,0,0,5,14
+2026-12,Zeeland,Groede,1,4,0,0,5,14
+2026-12,Utrecht,Groenekan,0,2,3,0,5,14
+2026-12,Noord-Holland,Groet,0,5,0,0,5,14
+2026-12,Fryslân,Gytsjerk,3,2,0,0,5,14
+2026-12,Groningen,Haren Gn,3,0,2,0,5,14
+2026-12,Gelderland,Hattemerbroek,0,3,2,0,5,14
+2026-12,Drenthe,Havelte,3,0,2,0,5,14
+2026-12,Noord-Brabant,Heerle,0,5,0,0,5,14
+2026-12,Noord-Brabant,Heijningen,0,5,0,0,5,14
+2026-12,Zuid-Holland,Hoogmade,3,2,0,0,5,14
+2026-12,Noord-Holland,Ilpendam,0,5,0,0,5,14
+2026-12,Limburg,Kessel,2,2,1,0,5,14
+2026-12,Noord-Brabant,Klein Zundert,0,4,1,0,5,14
+2026-12,Noord-Brabant,Ledeacker,0,5,0,0,5,14
+2026-12,Noord-Brabant,Liessel,0,4,1,0,5,14
+2026-12,Noord-Holland,Lisserbroek,2,3,0,0,5,14
+2026-12,Noord-Holland,Lutjewinkel,0,5,0,0,5,14
+2026-12,Limburg,Melick,4,1,0,0,5,14
+2026-12,Noord-Brabant,Nieuwkuijk,0,5,0,0,5,14
+2026-12,Zuid-Holland,Nieuwpoort,1,4,0,0,5,14
+2026-12,Limburg,Obbicht,0,4,1,0,5,14
+2026-12,Utrecht,Odijk,2,3,0,0,5,14
+2026-12,Noord-Holland,Opmeer,0,5,0,0,5,14
+2026-12,Gelderland,Otterlo,0,5,0,0,5,14
+2026-12,Noord-Holland,Oude Meer,4,1,0,0,5,14
+2026-12,Fryslân,Oudehaske,1,0,4,0,5,14
+2026-12,Zuid-Holland,Oudenhoorn,0,4,1,0,5,14
+2026-12,Noord-Holland,Oudkarspel,0,5,0,0,5,14
+2026-12,Noord-Holland,Overveen,2,3,0,0,5,14
+2026-12,Noord-Brabant,Riel,0,5,0,0,5,14
+2026-12,Limburg,Roggel,0,5,0,0,5,14
+2026-12,Zuid-Holland,Rotterdam-Albrandswaard,2,3,0,0,5,14
+2026-12,Gelderland,Rozendaal,1,4,0,0,5,14
+2026-12,Gelderland,Rumpt,0,5,0,0,5,14
+2026-12,Drenthe,Schoonebeek,5,0,0,0,5,14
+2026-12,Zuid-Holland,Simonshaven,0,3,2,0,5,14
+2026-12,Noord-Holland,Spanbroek,0,5,0,0,5,14
+2026-12,Noord-Holland,Spierdijk,0,5,0,0,5,14
+2026-12,Groningen,Uithuizen,3,0,2,0,5,14
+2026-12,Noord-Brabant,Velp (Noord-Brabant),0,5,0,0,5,14
+2026-12,Noord-Brabant,Vortum-Mullem,0,5,0,0,5,14
+2026-12,Overijssel,Vroomshoop,3,1,1,0,5,14
+2026-12,Noord-Holland,West-Graftdijk,1,4,0,0,5,14
+2026-12,Zeeland,Westdorpe,0,5,0,0,5,14
+2026-12,Gelderland,Westendorp,0,5,0,0,5,14
+2026-12,Drenthe,Wijster,5,0,0,0,5,14
+2026-12,Gelderland,Wilp,0,4,1,0,5,14
+2026-12,Zuid-Holland,Woerdense Verlaat,1,4,0,0,5,14
+2026-12,Noord-Holland,Zuidoostbeemster,1,4,0,0,5,14
+2026-12,Zeeland,Aagtekerke,0,4,0,0,4,14
+2026-12,Noord-Brabant,Achtmaal,0,3,1,0,4,14
+2026-12,Gelderland,Almen,4,0,0,0,4,14
+2026-12,Gelderland,Baak,3,1,0,0,4,14
+2026-12,Limburg,Baarlo,0,4,0,0,4,14
+2026-12,Overijssel,Balkbrug,3,0,1,0,4,14
+2026-12,Zuid-Holland,Berkenwoude,0,4,0,0,4,14
+2026-12,Zuid-Holland,Bleskensgraaf ca,0,3,1,0,4,14
+2026-12,Fryslân,Buitenpost,3,0,1,0,4,14
+2026-12,Gelderland,Buren,0,4,0,0,4,14
+2026-12,Fryslân,Burgum,3,1,0,0,4,14
+2026-12,Zeeland,Clinge,0,4,0,0,4,14
+2026-12,Noord-Holland,Cruquius,0,4,0,0,4,14
+2026-12,Noord-Brabant,De Moer,0,4,0,0,4,14
+2026-12,Fryslân,De Westereen,2,0,2,0,4,14
+2026-12,Gelderland,Deest,1,3,0,0,4,14
+2026-12,Overijssel,Den Ham,0,2,2,0,4,14
+2026-12,Fryslân,Dokkum,1,0,3,0,4,14
+2026-12,Fryslân,Dronryp,1,0,3,0,4,14
+2026-12,Noord-Holland,Egmond-Binnen,0,4,0,0,4,14
+2026-12,Gelderland,Enspijk,0,3,1,0,4,14
+2026-12,Gelderland,Geesteren (Gelderland),0,4,0,0,4,14
+2026-12,Noord-Brabant,Giessen,1,3,0,0,4,14
+2026-12,Limburg,Grathem,1,3,0,0,4,14
+2026-12,Limburg,Grevenbicht,1,3,0,0,4,14
+2026-12,Gelderland,Groessen,0,4,0,0,4,14
+2026-12,Utrecht,Haarzuilens,0,4,0,0,4,14
+2026-12,Utrecht,Hagestein,1,3,0,0,4,14
+2026-12,Limburg,Haler,0,4,0,0,4,14
+2026-12,Fryslân,Haskerhorne,1,0,3,0,4,14
+2026-12,Overijssel,Heino,3,0,1,0,4,14
+2026-12,Zuid-Holland,Hekelingen,0,3,1,0,4,14
+2026-12,Noord-Holland,Hensbroek,0,4,0,0,4,14
+2026-12,Noord-Brabant,Herpt,0,3,1,0,4,14
+2026-12,Gelderland,Heukelum,1,3,0,0,4,14
+2026-12,Noord-Brabant,Hooge Mierde,0,4,0,0,4,14
+2026-12,Zuid-Holland,Hoornaar,0,4,0,0,4,14
+2026-12,Noord-Holland,Huisduinen,0,4,0,0,4,14
+2026-12,Gelderland,Hulshorst,1,2,1,0,4,14
+2026-12,Noord-Brabant,Hulten,0,4,0,0,4,14
+2026-12,Gelderland,Joppe,2,2,0,0,4,14
+2026-12,Utrecht,Kamerik,0,4,0,0,4,14
+2026-12,Gelderland,Kekerdom,3,1,0,0,4,14
+2026-12,,Kerkwerve,3,1,0,0,4,14
+2026-12,Utrecht,Kockengen,0,4,0,0,4,14
+2026-12,Zuid-Holland,Koudekerk aan den Rijn,0,4,0,0,4,14
+2026-12,Noord-Holland,Kreileroord,0,4,0,0,4,14
+2026-12,Gelderland,Laag-Soeren,2,2,0,0,4,14
+2026-12,Zuid-Holland,Langerak,0,4,0,0,4,14
+2026-12,Noord-Brabant,Langeweg,0,3,1,0,4,14
+2026-12,Noord-Holland,Leimuiderbrug,0,4,0,0,4,14
+2026-12,Noord-Brabant,Lepelstraat,0,4,0,0,4,14
+2026-12,Limburg,Meerssen,1,3,0,0,4,14
+2026-12,Gelderland,Megchelen,0,4,0,0,4,14
+2026-12,Noord-Brabant,Milheeze,0,4,0,0,4,14
+2026-12,Limburg,Molenhoek,0,4,0,0,4,14
+2026-12,Zuid-Holland,Nieuwe Wetering,3,1,0,0,4,14
+2026-12,Drenthe,Nieuwediep,4,0,0,0,4,14
+2026-12,Limburg,Nieuwstadt,0,4,0,0,4,14
+2026-12,Drenthe,Nooitgedacht,4,0,0,0,4,14
+2026-12,Limburg,Oirsbeek,0,4,0,0,4,14
+2026-12,Noord-Holland,Oostwoud,2,2,0,0,4,14
+2026-12,Drenthe,Oranje,0,4,0,0,4,14
+2026-12,Limburg,Ottersum,0,4,0,0,4,14
+2026-12,Groningen,Oude Pekela,1,1,2,0,4,14
+2026-12,Gelderland,Overasselt,0,4,0,0,4,14
+2026-12,Noord-Holland,Petten,0,4,0,0,4,14
+2026-12,Zeeland,Philippine,1,3,0,0,4,14
+2026-12,Noord-Brabant,Riethoven,1,3,0,0,4,14
+2026-12,Zuid-Holland,Rijpwetering,1,3,0,0,4,14
+2026-12,Gelderland,Rossum (Gelderland),2,2,0,0,4,14
+2026-12,Zeeland,Scherpenisse,0,4,0,0,4,14
+2026-12,Noord-Holland,Schiphol-Rijk,2,2,0,0,4,14
+2026-12,Utrecht,Schoonrewoerd,1,2,1,0,4,14
+2026-12,Zeeland,Sint Kruis,2,1,1,0,4,14
+2026-12,Zeeland,Sint-Annaland,0,4,0,0,4,14
+2026-12,Gelderland,Slijk-Ewijk,1,3,0,0,4,14
+2026-12,Zuid-Holland,Stad aan 't Haringvliet,0,4,0,0,4,14
+2026-12,Gelderland,Steenderen,1,3,0,0,4,14
+2026-12,Noord-Brabant,Strijbeek,1,2,1,0,4,14
+2026-12,Gelderland,Tricht,0,4,0,0,4,14
+2026-12,Overijssel,Tubbergen,3,0,1,0,4,14
+2026-12,Drenthe,Ubbena,4,0,0,0,4,14
+2026-12,Limburg,Velden,4,0,0,0,4,14
+2026-12,Limburg,Vijlen,4,0,0,0,4,14
+2026-12,Limburg,Voerendaal,4,0,0,0,4,14
+2026-12,Overijssel,Vollenhove,1,2,1,0,4,14
+2026-12,Noord-Brabant,Wanroij,0,4,0,0,4,14
+2026-12,Utrecht,Werkhoven,1,3,0,0,4,14
+2026-12,Overijssel,Wijhe,2,0,2,0,4,14
+2026-12,Gelderland,Winssen,0,4,0,0,4,14
+2026-12,Gelderland,Winterswijk Woold,1,3,0,0,4,14
+2026-12,Noord-Brabant,Wouw,0,3,1,0,4,14
+2026-12,Noord-Brabant,Wouwse Plantage,1,3,0,0,4,14
+2026-12,Zeeland,Zuiddorpe,1,2,1,0,4,14
+2026-12,Noord-Holland,Zwaagdijk-Oost,0,4,0,0,4,14
+2026-12,Gelderland,Zwartebroek,2,1,1,0,4,14
+2026-12,Zeeland,'s-Heer Arendskerke,0,3,0,0,3,14
+2026-12,Overijssel,'s-Heerenbroek,2,0,1,0,3,14
+2026-12,Gelderland,'t Loo,0,3,0,0,3,14
+2026-12,Drenthe,Aalden,1,0,2,0,3,14
+2026-12,Noord-Holland,Abbekerk,0,3,0,0,3,14
+2026-12,Zuid-Holland,Abbenbroek,0,3,0,0,3,14
+2026-12,Gelderland,Andelst,0,3,0,0,3,14
+2026-12,Limburg,Arcen,2,0,1,0,3,14
+2026-12,Gelderland,Asch,0,2,1,0,3,14
+2026-12,Utrecht,Austerlitz,0,2,1,0,3,14
+2026-12,Gelderland,Azewijn,1,2,0,0,3,14
+2026-12,,Baarland,0,3,0,0,3,14
+2026-12,Fryslân,Bakkeveen,2,0,1,0,3,14
+2026-12,,Ballum,3,0,0,0,3,14
+2026-12,Gelderland,Barchem,2,1,0,0,3,14
+2026-12,Noord-Brabant,Beers (Noord-Brabant),0,3,0,0,3,14
+2026-12,Overijssel,Beerzerveld,0,1,2,0,3,14
+2026-12,Zuid-Holland,Benthuizen,3,0,0,0,3,14
+2026-12,Gelderland,Bergharen,0,3,0,0,3,14
+2026-12,Limburg,Beringe,1,2,0,0,3,14
+2026-12,Overijssel,Bornerbroek,2,1,0,0,3,14
+2026-12,Gelderland,Bredevoort,0,3,0,0,3,14
+2026-12,Noord-Holland,Broek in Waterland,2,1,0,0,3,14
+2026-12,Gelderland,Buurmalsen,1,2,0,0,3,14
+2026-12,Noord-Holland,De Waal,0,3,0,0,3,14
+2026-12,Overijssel,Delden,2,0,1,0,3,14
+2026-12,Overijssel,Diepenveen,3,0,0,0,3,14
+2026-12,Noord-Brabant,Dussen,0,3,0,0,3,14
+2026-12,Drenthe,Erm,0,0,3,0,3,14
+2026-12,Noord-Brabant,Esbeek,0,3,0,0,3,14
+2026-12,Gelderland,Est,1,1,1,0,3,14
+2026-12,Gelderland,Etten,0,3,0,0,3,14
+2026-12,Limburg,Eygelshoven,2,1,0,0,3,14
+2026-12,Groningen,Farmsum,3,0,0,0,3,14
+2026-12,Drenthe,Gasselternijveenschemond,2,0,1,0,3,14
+2026-12,Overijssel,Geesteren,0,2,1,0,3,14
+2026-12,Noord-Brabant,Genderen,0,3,0,0,3,14
+2026-12,Overijssel,Giethoorn,3,0,0,0,3,14
+2026-12,Fryslân,Gorredijk,1,1,1,0,3,14
+2026-12,Limburg,Gronsveld,1,1,1,0,3,14
+2026-12,Noord-Brabant,Handel,0,2,1,0,3,14
+2026-12,,Hansweert,0,3,0,0,3,14
+2026-12,Gelderland,Harfsen,0,3,0,0,3,14
+2026-12,,Harlingen,3,0,0,0,3,14
+2026-12,Limburg,Heijen,1,2,0,0,3,14
+2026-12,Gelderland,Heilig Landstichting,0,3,0,0,3,14
+2026-12,Noord-Holland,Hem,0,3,0,0,3,14
+2026-12,Limburg,Herkenbosch,2,1,0,0,3,14
+2026-12,Gelderland,Herwen,1,2,0,0,3,14
+2026-12,Gelderland,Herwijnen,0,3,0,0,3,14
+2026-12,Utrecht,Hollandsche Rading,0,3,0,0,3,14
+2026-12,Utrecht,Huis ter Heide (Utrecht),0,3,0,0,3,14
+2026-12,Zeeland,Kamperland,0,3,0,0,3,14
+2026-12,Zeeland,Kapellebrug,0,3,0,0,3,14
+2026-12,Noord-Holland,Kwadijk,0,3,0,0,3,14
+2026-12,Utrecht,Langbroek,1,2,0,0,3,14
+2026-12,Utrecht,Leerbroek,0,3,0,0,3,14
+2026-12,Overijssel,Lemelerveld,2,0,1,0,3,14
+2026-12,,Lemmer,0,1,2,0,3,14
+2026-12,Gelderland,Leuth,0,3,0,0,3,14
+2026-12,Gelderland,Lievelde,0,2,1,0,3,14
+2026-12,Limburg,Limbricht,1,2,0,0,3,14
+2026-12,Drenthe,Linde,0,3,0,0,3,14
+2026-12,Noord-Brabant,Linden,0,3,0,0,3,14
+2026-12,Limburg,Linne,0,3,0,0,3,14
+2026-12,Gelderland,Loerbeek,0,2,1,0,3,14
+2026-12,Groningen,Loppersum,2,0,1,0,3,14
+2026-12,Limburg,Lottum,1,2,0,0,3,14
+2026-12,Utrecht,Maarsbergen,3,0,0,0,3,14
+2026-12,Noord-Brabant,Macharen,0,3,0,0,3,14
+2026-12,Noord-Brabant,Maren-Kessel,0,2,1,0,3,14
+2026-12,Groningen,Meedhuizen,3,0,0,0,3,14
+2026-12,Noord-Brabant,Megen,1,2,0,0,3,14
+2026-12,Limburg,Merkelbeek,0,3,0,0,3,14
+2026-12,Limburg,Meterik,3,0,0,0,3,14
+2026-12,Noord-Holland,Middelie,0,3,0,0,3,14
+2026-12,Noord-Brabant,Moerstraten,0,3,0,0,3,14
+2026-12,Zuid-Holland,Molenaarsgraaf,0,2,1,0,3,14
+2026-12,Limburg,Neer,0,3,0,0,3,14
+2026-12,Fryslân,Nes (Ameland),2,0,1,0,3,14
+2026-12,Noord-Brabant,Nieuw-Vossemeer,0,3,0,0,3,14
+2026-12,Gelderland,Niftrik,1,1,1,0,3,14
+2026-12,Noord-Holland,Noordbeemster,0,3,0,0,3,14
+2026-12,Drenthe,Norg,3,0,0,0,3,14
+2026-12,Noord-Brabant,Odiliapeel,1,2,0,0,3,14
+2026-12,Overijssel,Olst,2,0,1,0,3,14
+2026-12,Fryslân,Oosterwolde,1,0,2,0,3,14
+2026-12,Groningen,Opende,3,0,0,0,3,14
+2026-12,Gelderland,Opheusden,0,3,0,0,3,14
+2026-12,Noord-Holland,Opperdoes,1,2,0,0,3,14
+2026-12,Noord-Holland,Oudendijk,0,3,0,0,3,14
+2026-12,,Oudeschild,0,3,0,0,3,14
+2026-12,Zeeland,Ouwerkerk,0,3,0,0,3,14
+2026-12,Zeeland,Ovezande,0,3,0,0,3,14
+2026-12,Limburg,Posterholt,2,1,0,0,3,14
+2026-12,Noord-Holland,Purmerland,0,3,0,0,3,14
+2026-12,Limburg,Puth,1,2,0,0,3,14
+2026-12,Gelderland,Randwijk,0,3,0,0,3,14
+2026-12,,Renesse,0,3,0,0,3,14
+2026-12,Noord-Brabant,Sambeek,0,3,0,0,3,14
+2026-12,Noord-Holland,Santpoort-Zuid,0,3,0,0,3,14
+2026-12,Zeeland,Scharendijke,0,3,0,0,3,14
+2026-12,,Schellinkhout,0,3,0,0,3,14
+2026-12,Zeeland,Schore,0,3,0,0,3,14
+2026-12,Fryslân,Sint Nicolaasga,2,0,1,0,3,14
+2026-12,Groningen,Ten Boer,2,0,1,0,3,14
+2026-12,Utrecht,Tienhoven aan de Lek,1,2,0,0,3,14
+2026-12,Noord-Brabant,Ulvenhout (Noord-Brabant),0,2,1,0,3,14
+2026-12,Limburg,Vaals,3,0,0,0,3,14
+2026-12,Zuid-Holland,Valkenburg (Zuid-Holland),3,0,0,0,3,14
+2026-12,Drenthe,Valthermond,3,0,0,0,3,14
+2026-12,Gelderland,Varik,0,2,1,0,3,14
+2026-12,Noord-Brabant,Veen,0,3,0,0,3,14
+2026-12,Limburg,Veulen,1,2,0,0,3,14
+2026-12,Noord-Brabant,Vlierden,0,3,0,0,3,14
+2026-12,Gelderland,Vorchten,1,1,1,0,3,14
+2026-12,Noord-Brabant,Vorstenbosch,1,2,0,0,3,14
+2026-12,Drenthe,Vries,0,0,3,0,3,14
+2026-12,,Vrouwenpolder,0,3,0,0,3,14
+2026-12,Zuid-Holland,Waarder,1,2,0,0,3,14
+2026-12,,Warder,0,3,0,0,3,14
+2026-12,Overijssel,Weerselo,2,0,1,0,3,14
+2026-12,Overijssel,Welsum,0,3,0,0,3,14
+2026-12,Overijssel,Wesepe,2,0,1,0,3,14
+2026-12,Noord-Brabant,Westerbeek,1,2,0,0,3,14
+2026-12,Noord-Holland,Westknollendam,0,3,0,0,3,14
+2026-12,Noord-Brabant,Wilbertoord,0,2,1,0,3,14
+2026-12,Groningen,Winsum,2,0,1,0,3,14
+2026-12,Gelderland,Winterswijk Huppel,0,2,1,0,3,14
+2026-12,,Workum,3,0,0,0,3,14
+2026-12,Limburg,Ysselsteyn,1,1,1,0,3,14
+2026-12,Zuid-Holland,Zevenhoven,1,2,0,0,3,14
+2026-12,Groningen,Zevenhuizen,1,1,1,0,3,14
+2026-12,Utrecht,Zijderveld,1,1,1,0,3,14
+2026-12,Groningen,Zijldijk,0,2,1,0,3,14
+2026-12,Groningen,Zuidhorn,2,0,1,0,3,14
+2026-12,Noord-Holland,Zuidschermer,0,3,0,0,3,14
+2026-12,Gelderland,Zuilichem,1,2,0,0,3,14
+2026-12,Zeeland,'s-Gravenpolder,0,2,0,0,2,14
+2026-12,Zuid-Holland,Aarlanderveen,1,1,0,0,2,14
+2026-12,Fryslân,Akkrum,1,0,1,0,2,14
+2026-12,Zuid-Holland,Ammerstol,0,2,0,0,2,14
+2026-12,Overijssel,Ane,0,0,2,0,2,14
+2026-12,Gelderland,Appeltern,0,2,0,0,2,14
+2026-12,Gelderland,Batenburg,0,2,0,0,2,14
+2026-12,Groningen,Beerta,0,0,2,0,2,14
+2026-12,Fryslân,Beetsterzwaag,1,0,1,0,2,14
+2026-12,Gelderland,Beltrum,0,2,0,0,2,14
+2026-12,Noord-Holland,Bergen aan Zee,1,1,0,0,2,14
+2026-12,Overijssel,Beuningen,2,0,0,0,2,14
+2026-12,Groningen,Blijham,2,0,0,0,2,14
+2026-12,Noord-Holland,Boesingheliede,0,2,0,0,2,14
+2026-12,Gelderland,Breedenbroek,0,2,0,0,2,14
+2026-12,Noord-Holland,Buitenkaag,0,2,0,0,2,14
+2026-12,Noord-Brabant,Casteren,1,1,0,0,2,14
+2026-12,Overijssel,Daarle,2,0,0,0,2,14
+2026-12,Zuid-Holland,Dalem,0,2,0,0,2,14
+2026-12,Noord-Brabant,De Rips,0,2,0,0,2,14
+2026-12,Drenthe,de Wijk,2,0,0,0,2,14
+2026-12,Gelderland,Deelen,1,1,0,0,2,14
+2026-12,Gelderland,Delwijnen,1,1,0,0,2,14
+2026-12,,Den Bommel,0,2,0,0,2,14
+2026-12,Noord-Holland,Den Hoorn,1,1,0,0,2,14
+2026-12,Noord-Holland,Den Ilp,0,2,0,0,2,14
+2026-12,Overijssel,Deurningen,0,0,2,0,2,14
+2026-12,Noord-Holland,Dirkshorn,0,2,0,0,2,14
+2026-12,Limburg,Doenrade,0,2,0,0,2,14
+2026-12,Zeeland,Domburg,0,2,0,0,2,14
+2026-12,Zeeland,Dreischor,0,2,0,0,2,14
+2026-12,Zuid-Holland,Driebruggen,2,0,0,0,2,14
+2026-12,Fryslân,Eanjum,0,0,2,0,2,14
+2026-12,Drenthe,Echten,1,0,1,0,2,14
+2026-12,Limburg,Einighausen,1,1,0,0,2,14
+2026-12,Noord-Brabant,Elshout,0,2,0,0,2,14
+2026-12,Gelderland,Empe,1,1,0,0,2,14
+2026-12,,Espel,0,2,0,0,2,14
+2026-12,Limburg,Evertsoord,0,2,0,0,2,14
+2026-12,Groningen,Garmerwolde,0,0,2,0,2,14
+2026-12,Noord-Brabant,Gastel,0,2,0,0,2,14
+2026-12,Fryslân,Goënga,1,0,1,0,2,14
+2026-12,Zuid-Holland,Goudriaan,0,2,0,0,2,14
+2026-12,Zeeland,Graauw,0,2,0,0,2,14
+2026-12,Limburg,Grubbenvorst,0,2,0,0,2,14
+2026-12,Noord-Brabant,Haghorst,0,2,0,0,2,14
+2026-12,Gelderland,Halle,1,1,0,0,2,14
+2026-12,Noord-Brabant,Hedikhuizen,0,2,0,0,2,14
+2026-12,Limburg,Heel,0,2,0,0,2,14
+2026-12,Gelderland,Heerewaarden,0,2,0,0,2,14
+2026-12,Gelderland,Heesselt,0,2,0,0,2,14
+2026-12,Limburg,Hegelsom,2,0,0,0,2,14
+2026-12,Noord-Brabant,Helenaveen,0,2,0,0,2,14
+2026-12,Gelderland,Heumen,0,2,0,0,2,14
+2026-12,Gelderland,Heveadorp,0,2,0,0,2,14
+2026-12,,Hindeloopen,0,2,0,0,2,14
+2026-12,Drenthe,Hollandscheveld,1,0,1,0,2,14
+2026-12,Limburg,Holtum,0,2,0,0,2,14
+2026-12,Groningen,Holwierde,1,0,1,0,2,14
+2026-12,Limburg,Hulsberg,2,0,0,0,2,14
+2026-12,Gelderland,Hummelo,0,2,0,0,2,14
+2026-12,Gelderland,Hurwenen,0,2,0,0,2,14
+2026-12,Limburg,Ittervoort,0,2,0,0,2,14
+2026-12,Noord-Brabant,Katwijk (Noord-Brabant),0,2,0,0,2,14
+2026-12,Noord-Brabant,Knegsel,0,1,1,0,2,14
+2026-12,Noord-Holland,Kolhorn,1,1,0,0,2,14
+2026-12,Fryslân,Kollum,1,0,1,0,2,14
+2026-12,Gelderland,Kootwijk,1,1,0,0,2,14
+2026-12,Flevoland,Kraggenburg,1,1,0,0,2,14
+2026-12,Noord-Holland,Lambertschaag,1,1,0,0,2,14
+2026-12,Groningen,Leens,2,0,0,0,2,14
+2026-12,Overijssel,Lemele,2,0,0,0,2,14
+2026-12,Utrecht,Loenersloot,0,2,0,0,2,14
+2026-12,Overijssel,Losser,2,0,0,0,2,14
+2026-12,Overijssel,Luttenberg,2,0,0,0,2,14
+2026-12,Gelderland,Maasbommel,0,2,0,0,2,14
+2026-12,Fryslân,Makkinga,0,2,0,0,2,14
+2026-12,Groningen,Marum,0,0,2,0,2,14
+2026-12,Zeeland,Meliskerke,0,2,0,0,2,14
+2026-12,Limburg,Middelaar,0,2,0,0,2,14
+2026-12,Groningen,Middelstum,2,0,0,0,2,14
+2026-12,Groningen,Musselkanaal,2,0,0,0,2,14
+2026-12,Gelderland,Nederhemert,0,2,0,0,2,14
+2026-12,Noord-Holland,Nibbixwoud,0,2,0,0,2,14
+2026-12,Groningen,Nieuw Beerta,1,0,1,0,2,14
+2026-12,Zuid-Holland,Nieuwerbrug aan den Rijn,0,2,0,0,2,14
+2026-12,Utrecht,Nigtevecht,0,2,0,0,2,14
+2026-12,Fryslân,Nij Beets,0,0,2,0,2,14
+2026-12,Noord-Brabant,Noordhoek,0,2,0,0,2,14
+2026-12,Groningen,Nuis,0,0,2,0,2,14
+2026-12,Gelderland,Oene,0,2,0,0,2,14
+2026-12,Noord-Brabant,Ommel,1,1,0,0,2,14
+2026-12,Gelderland,Ommeren,0,2,0,0,2,14
+2026-12,Gelderland,Ooij,0,2,0,0,2,14
+2026-12,Noord-Holland,Oosterblokker,0,2,0,0,2,14
+2026-12,Zeeland,Oosterland,0,2,0,0,2,14
+2026-12,Limburg,Oostrum,1,1,0,0,2,14
+2026-12,Gelderland,Ophemert,0,2,0,0,2,14
+2026-12,Fryslân,Oppenhuizen,2,0,0,0,2,14
+2026-12,Zuid-Holland,Ottoland,0,2,0,0,2,14
+2026-12,Zuid-Holland,Oud-Alblas,0,1,1,0,2,14
+2026-12,Zuid-Holland,Oude Wetering,0,2,0,0,2,14
+2026-12,Noord-Brabant,Overloon,1,1,0,0,2,14
+2026-12,Limburg,Plasmolen,0,2,0,0,2,14
+2026-12,Gelderland,Ravenswaaij,0,1,1,0,2,14
+2026-12,Noord-Brabant,Reek,0,2,0,0,2,14
+2026-12,Gelderland,Rekken,0,2,0,0,2,14
+2026-12,Gelderland,Rijswijk (GLD),0,2,0,0,2,14
+2026-12,Noord-Holland,Schardam,0,2,0,0,2,14
+2026-12,Noord-Holland,Scharwoude,0,2,0,0,2,14
+2026-12,Limburg,Schimmert,0,2,0,0,2,14
+2026-12,Drenthe,Schoonoord,1,1,0,0,2,14
+2026-12,Zeeland,Serooskerke (Veere),0,2,0,0,2,14
+2026-12,Fryslân,Sint Annaparochie,2,0,0,0,2,14
+2026-12,Noord-Holland,Spaarndam,0,2,0,0,2,14
+2026-12,Gelderland,Spijk (West Betuwe),0,2,0,0,2,14
+2026-12,Groningen,Startenhuizen,1,0,1,0,2,14
+2026-12,,Stavenisse,0,2,0,0,2,14
+2026-12,,Stavoren,2,0,0,0,2,14
+2026-12,Limburg,Steyl,1,1,0,0,2,14
+2026-12,Fryslân,Stiens,1,0,1,0,2,14
+2026-12,Gelderland,Stokkum,1,1,0,0,2,14
+2026-12,Zuid-Holland,Strijensas,0,2,0,0,2,14
+2026-12,Limburg,Sweikhuizen,0,2,0,0,2,14
+2026-12,Fryslân,Terwispel,2,0,0,0,2,14
+2026-12,Gelderland,Terwolde,0,2,0,0,2,14
+2026-12,Fryslân,Tjerkwerd,2,0,0,0,2,14
+2026-12,Gelderland,Toldijk,0,2,0,0,2,14
+2026-12,Gelderland,Tuil,1,1,0,0,2,14
+2026-12,Utrecht,Tull en 't Waal,1,1,0,0,2,14
+2026-12,Fryslân,Twijzel,0,1,1,0,2,14
+2026-12,Gelderland,Valburg,0,2,0,0,2,14
+2026-12,Gelderland,Varsselder,0,2,0,0,2,14
+2026-12,Gelderland,Velddriel,1,0,1,0,2,14
+2026-12,Gelderland,Vierhouten,1,1,0,0,2,14
+2026-12,Noord-Brabant,Vierlingsbeek,0,2,0,0,2,14
+2026-12,Groningen,Vlagtwedde,1,0,1,0,2,14
+2026-12,,Vlieland,1,1,0,0,2,14
+2026-12,Noord-Holland,Vogelenzang,0,2,0,0,2,14
+2026-12,Zeeland,Waarde,0,2,0,0,2,14
+2026-12,Fryslân,Wâlterswâld,2,0,0,0,2,14
+2026-12,Limburg,Wessem,0,2,0,0,2,14
+2026-12,Noord-Brabant,Westerhoven,0,2,0,0,2,14
+2026-12,Noord-Holland,Westerland,0,2,0,0,2,14
+2026-12,Groningen,Westerlee,0,1,1,0,2,14
+2026-12,Noord-Holland,Westwoud,1,1,0,0,2,14
+2026-12,Zuid-Holland,Wijngaarden,0,2,0,0,2,14
+2026-12,Zeeland,Wilhelminadorp,0,2,0,0,2,14
+2026-12,Gelderland,Winterswijk Corle,1,1,0,0,2,14
+2026-12,Limburg,Wittem,1,0,1,0,2,14
+2026-12,Drenthe,Witteveen,0,0,2,0,2,14
+2026-12,Zeeland,Wolphaartsdijk,0,2,0,0,2,14
+2026-12,Fryslân,Wolvega,1,0,1,0,2,14
+2026-12,Utrecht,Zegveld,0,2,0,0,2,14
+2026-12,Groningen,Zoutkamp,2,0,0,0,2,14
+2026-12,Groningen,Zuidbroek,1,0,1,0,2,14
+2026-12,Noord-Holland,Zuidermeer,1,1,0,0,2,14
+2026-12,Drenthe,Zuidwolde,1,0,1,0,2,14
+2026-12,Fryslân,Zweins,1,0,1,0,2,14
+2026-12,Zeeland,'s-Heer Abtskerke,0,1,0,0,1,14
+2026-12,Utrecht,'t Goy,0,1,0,0,1,14
+2026-12,Groningen,'t Zandt,1,0,0,0,1,14
+2026-12,Noord-Holland,Aartswoud,0,1,0,0,1,14
+2026-12,Fryslân,Achlum,0,0,1,0,1,14
+2026-12,Gelderland,Acquoy,1,0,0,0,1,14
+2026-12,Groningen,Adorp,0,0,1,0,1,14
+2026-12,Groningen,Aduard,1,0,0,0,1,14
+2026-12,Limburg,Afferden (Limburg),1,0,0,0,1,14
+2026-12,Gelderland,Alphen (Gelderland),0,1,0,0,1,14
+2026-12,Drenthe,Alteveer (De Wolden),0,0,1,0,1,14
+2026-12,Overijssel,Ambt Delden,0,1,0,0,1,14
+2026-12,Limburg,America,0,0,1,0,1,14
+2026-12,Utrecht,Amstelhoek,0,1,0,0,1,14
+2026-12,Gelderland,Angerlo,1,0,0,0,1,14
+2026-12,Drenthe,Anloo,1,0,0,0,1,14
+2026-12,Fryslân,Appelscha,0,0,1,0,1,14
+2026-12,Utrecht,Baambrugge,0,1,0,0,1,14
+2026-12,Gelderland,Balgoij,0,1,0,0,1,14
+2026-12,Fryslân,Bantega,1,0,0,0,1,14
+2026-12,Drenthe,Barger-Compascuum,0,0,1,0,1,14
+2026-12,Overijssel,Bathmen,1,0,0,0,1,14
+2026-12,Limburg,Beegden,1,0,0,0,1,14
+2026-12,Gelderland,Beemte Broekland,0,1,0,0,1,14
+2026-12,Overijssel,Beerze,1,0,0,0,1,14
+2026-12,Limburg,Beesel,0,1,0,0,1,14
+2026-12,Noord-Holland,Beinsdorp,0,1,0,0,1,14
+2026-12,Noord-Holland,Benningbroek,0,1,0,0,1,14
+2026-12,Limburg,Berg en Terblijt,0,0,1,0,1,14
+2026-12,Zeeland,Biggekerke,0,1,0,0,1,14
+2026-12,Limburg,Bingelrade,0,1,0,0,1,14
+2026-12,Fryslân,Blessum,1,0,0,0,1,14
+2026-12,Overijssel,Blokzijl,1,0,0,0,1,14
+2026-12,Limburg,Bocholtz,0,1,0,0,1,14
+2026-12,Drenthe,Borger,1,0,0,0,1,14
+2026-12,Noord-Holland,Breukeleveen,0,1,0,0,1,14
+2026-12,Gelderland,Bronkhorst,0,1,0,0,1,14
+2026-12,Noord-Brabant,Budel-Dorplein,0,1,0,0,1,14
+2026-12,Limburg,Buggenum,0,1,0,0,1,14
+2026-12,Zeeland,Colijnsplaat,0,1,0,0,1,14
+2026-12,Overijssel,Daarlerveen,1,0,0,0,1,14
+2026-12,Fryslân,Damwâld,0,0,1,0,1,14
+2026-12,Gelderland,De Glind,0,1,0,0,1,14
+2026-12,Noord-Brabant,De Heen,0,1,0,0,1,14
+2026-12,Gelderland,De Klomp,0,1,0,0,1,14
+2026-12,Fryslân,De Knipe,0,0,1,0,1,14
+2026-12,Overijssel,De Krim,0,1,0,0,1,14
+2026-12,Gelderland,De Steeg,0,1,0,0,1,14
+2026-12,Groningen,Den Ham (Groningen),0,0,1,0,1,14
+2026-12,Fryslân,Donkerbroek,0,0,1,0,1,14
+2026-12,Fryslân,Drachten-Azeven,0,0,1,0,1,14
+2026-12,Fryslân,Drogeham,1,0,0,0,1,14
+2026-12,Noord-Brabant,Drongelen,0,1,0,0,1,14
+2026-12,Fryslân,Easterein,0,0,1,0,1,14
+2026-12,Fryslân,Easternijtsjerk,0,1,0,0,1,14
+2026-12,Zeeland,Eede,0,1,0,0,1,14
+2026-12,Drenthe,Eelde,1,0,0,0,1,14
+2026-12,Drenthe,Een,1,0,0,0,1,14
+2026-12,Drenthe,Eeserveen,1,0,0,0,1,14
+2026-12,Noord-Brabant,Eethen,0,1,0,0,1,14
+2026-12,Drenthe,Eext,1,0,0,0,1,14
+2026-12,Limburg,Egchel,0,1,0,0,1,14
+2026-12,Limburg,Eijsden,0,1,0,0,1,14
+2026-12,Drenthe,Elim,0,0,1,0,1,14
+2026-12,Limburg,Elkenrade,1,0,0,0,1,14
+2026-12,Gelderland,Ellecom,0,1,0,0,1,14
+2026-12,Zeeland,Ellemeet,0,1,0,0,1,14
+2026-12,Gelderland,Epse,1,0,0,0,1,14
+2026-12,Gelderland,Erichem,0,1,0,0,1,14
+2026-12,Gelderland,Erlecom,0,1,0,0,1,14
+2026-12,Drenthe,Eursinge,0,0,1,0,1,14
+2026-12,Utrecht,Everdingen,0,1,0,0,1,14
+2026-12,Limburg,Eys,1,0,0,0,1,14
+2026-12,Drenthe,Frederiksoord,0,0,1,0,1,14
+2026-12,Zeeland,Gapinge,0,1,0,0,1,14
+2026-12,Fryslân,Garyp,0,0,1,0,1,14
+2026-12,Drenthe,Gasselte,1,0,0,0,1,14
+2026-12,Overijssel,Geerdijk,0,0,1,0,1,14
+2026-12,Zeeland,Geersdijk,0,1,0,0,1,14
+2026-12,Limburg,Geijsteren,0,0,1,0,1,14
+2026-12,Gelderland,Gellicum,0,1,0,0,1,14
+2026-12,Overijssel,Genemuiden,1,0,0,0,1,14
+2026-12,Overijssel,Glane,0,0,1,0,1,14
+2026-12,Noord-Brabant,Groeningen,0,1,0,0,1,14
+2026-12,Noord-Holland,Grootschermer,0,1,0,0,1,14
+2026-12,Limburg,Guttecoven,0,1,0,0,1,14
+2026-12,Gelderland,Haalderen,0,1,0,0,1,14
+2026-12,Noord-Holland,Haarlemmerliede,0,1,0,0,1,14
+2026-12,Gelderland,Haarlo,0,1,0,0,1,14
+2026-12,Gelderland,Harreveld,0,1,0,0,1,14
+2026-12,Fryslân,Haskerdijken,0,0,1,0,1,14
+2026-12,Fryslân,Haulerwijk,1,0,0,0,1,14
+2026-12,Noord-Holland,Hauwert,0,1,0,0,1,14
+2026-12,Gelderland,Heelweg,0,1,0,0,1,14
+2026-12,Overijssel,Heemserveen,0,0,1,0,1,14
+2026-12,Overijssel,Heeten,1,0,0,0,1,14
+2026-12,Limburg,Heide,0,0,1,0,1,14
+2026-12,Utrecht,Hekendorp,0,1,0,0,1,14
+2026-12,Gelderland,Hemmen,0,1,0,0,1,14
+2026-12,Fryslân,Hemrik,1,0,0,0,1,14
+2026-12,Zeeland,Hengstdijk,0,1,0,0,1,14
+2026-12,Zuid-Holland,Herkingen,0,1,0,0,1,14
+2026-12,Noord-Brabant,Heukelom,0,1,0,0,1,14
+2026-12,Noord-Brabant,Heusden,0,1,0,0,1,14
+2026-12,,Hoofdplaat,0,1,0,0,1,14
+2026-12,Gelderland,Hoog Soeren,0,1,0,0,1,14
+2026-12,Gelderland,Hoog-Keppel,0,1,0,0,1,14
+2026-12,Limburg,Hunsel,0,1,0,0,1,14
+2026-12,Overijssel,IJsselmuiden,1,0,0,0,1,14
+2026-12,Gelderland,IJzendoorn,0,1,0,0,1,14
+2026-12,Utrecht,Jaarsveld,0,1,0,0,1,14
+2026-12,Limburg,Jabeek,0,1,0,0,1,14
+2026-12,Noord-Holland,Jisp,1,0,0,0,1,14
+2026-12,Fryslân,Jubbega,1,0,0,0,1,14
+2026-12,Zuid-Holland,Kaag,0,1,0,0,1,14
+2026-12,Overijssel,Kamperveen,1,0,0,0,1,14
+2026-12,Utrecht,Kedichem,0,1,0,0,1,14
+2026-12,Gelderland,Keijenborg,0,1,0,0,1,14
+2026-12,Gelderland,Kerkwijk,0,1,0,0,1,14
+2026-12,Fryslân,Kimswerd,0,0,1,0,1,14
+2026-12,Drenthe,Klazienaveen,0,0,1,0,1,14
+2026-12,Overijssel,Kloosterhaar,1,0,0,0,1,14
+2026-12,Drenthe,Koekange,1,0,0,0,1,14
+2026-12,Groningen,Kolham,0,0,1,0,1,14
+2026-12,Fryslân,Kollumersweach,0,0,1,0,1,14
+2026-12,Limburg,Koningsbosch,0,1,0,0,1,14
+2026-12,Limburg,Koningslust,0,1,0,0,1,14
+2026-12,Fryslân,Kootstertille,1,0,0,0,1,14
+2026-12,Fryslân,Kortehemmen,0,0,1,0,1,14
+2026-12,Overijssel,Kuinre,1,0,0,0,1,14
+2026-12,Zeeland,Kwadendamme,0,1,0,0,1,14
+2026-12,Utrecht,Lage Vuursche,0,1,0,0,1,14
+2026-12,Fryslân,Langelille,1,0,0,0,1,14
+2026-12,Fryslân,Langweer,1,0,0,0,1,14
+2026-12,Groningen,Leek,1,0,0,0,1,14
+2026-12,Limburg,Lemiers,0,0,1,0,1,14
+2026-12,Gelderland,Lengel,0,1,0,0,1,14
+2026-12,Gelderland,Leuvenheim,0,1,0,0,1,14
+2026-12,Gelderland,Lieren,0,1,0,0,1,14
+2026-12,Noord-Brabant,Loosbroek,0,1,0,0,1,14
+2026-12,Groningen,Lutjegast,1,0,0,0,1,14
+2026-12,,Makkum,0,1,0,0,1,14
+2026-12,Limburg,Margraten,0,1,0,0,1,14
+2026-12,Overijssel,Mariënberg,0,0,1,0,1,14
+2026-12,Noord-Holland,Markenbinnen,0,1,0,0,1,14
+2026-12,Drenthe,Matsloot,1,0,0,0,1,14
+2026-12,Groningen,Meeden,0,0,1,0,1,14
+2026-12,Limburg,Melderslo,1,0,0,0,1,14
+2026-12,Limburg,Merselo,1,0,0,0,1,14
+2026-12,Groningen,Midwolda,1,0,0,0,1,14
+2026-12,Zuid-Holland,Mookhoek,1,0,0,0,1,14
+2026-12,Noord-Holland,Muiderberg,0,1,0,0,1,14
+2026-12,Fryslân,Mûnein,1,0,0,0,1,14
+2026-12,Gelderland,Nederasselt,0,1,0,0,1,14
+2026-12,Gelderland,Netterden,0,1,0,0,1,14
+2026-12,Groningen,Niebert,0,0,1,0,1,14
+2026-12,Groningen,Nieuw Scheemda,1,0,0,0,1,14
+2026-12,Drenthe,Nieuw-Amsterdam,0,0,1,0,1,14
+2026-12,Drenthe,Nieuw-Dordrecht,1,0,0,0,1,14
+2026-12,Drenthe,Nieuw-Weerdinge,0,0,1,0,1,14
+2026-12,Gelderland,Nieuwaal,1,0,0,0,1,14
+2026-12,Utrecht,Nieuwer Ter Aa,0,1,0,0,1,14
+2026-12,Utrecht,Nieuwland,1,0,0,0,1,14
+2026-12,Zeeland,Nieuwvliet,0,1,0,0,1,14
+2026-12,Fryslân,Nijeholtwolde,1,0,0,0,1,14
+2026-12,Drenthe,Nijeveen,1,0,0,0,1,14
+2026-12,Fryslân,Nijland,1,0,0,0,1,14
+2026-12,Fryslân,Noardburgum,0,0,1,0,1,14
+2026-12,Zuid-Holland,Noorden,0,1,0,0,1,14
+2026-12,Zeeland,Noordgouwe,0,1,0,0,1,14
+2026-12,Fryslân,Noordwolde,1,0,0,0,1,14
+2026-12,Drenthe,Odoorn,1,0,0,0,1,14
+2026-12,Limburg,Ohé en Laak,0,0,1,0,1,14
+2026-12,Noord-Brabant,Oijen,0,1,0,0,1,14
+2026-12,Fryslân,Oldeberkoop,1,0,0,0,1,14
+2026-12,Overijssel,Oldemarkt,1,0,0,0,1,14
+2026-12,Groningen,Onstwedde,1,0,0,0,1,14
+2026-12,,Oostdijk,0,1,0,0,1,14
+2026-12,Fryslân,Oosterbierum,1,0,0,0,1,14
+2026-12,Gelderland,Oosterhout (Gelderland),0,1,0,0,1,14
+2026-12,Groningen,Oostwold,0,1,0,0,1,14
+2026-12,Gelderland,Opijnen,0,1,0,0,1,14
+2026-12,Zeeland,Ossenisse,0,1,0,0,1,14
+2026-12,Utrecht,Oud Zuilen,0,1,0,0,1,14
+2026-12,Noord-Holland,Oude Niedorp,0,1,0,0,1,14
+2026-12,Noord-Brabant,Oudemolen,0,1,0,0,1,14
+2026-12,Overijssel,Overdinkel,1,0,0,0,1,14
+2026-12,Noord-Brabant,Overlangel,0,1,0,0,1,14
+2026-12,Utrecht,Papekop,0,1,0,0,1,14
+2026-12,Drenthe,Paterswolde,1,0,0,0,1,14
+2026-12,Gelderland,Persingen,0,1,0,0,1,14
+2026-12,Groningen,Pieterzijl,0,1,0,0,1,14
+2026-12,Gelderland,Poederoijen,0,1,0,0,1,14
+2026-12,Utrecht,Polsbroek,0,1,0,0,1,14
+2026-12,Gelderland,Puiflijk,0,1,0,0,1,14
+2026-12,Groningen,Rasquert,0,0,1,0,1,14
+2026-12,Limburg,Reijmerstok,1,0,0,0,1,14
+2026-12,Overijssel,Rheeze,1,0,0,0,1,14
+2026-12,Gelderland,Rhenoy,0,1,0,0,1,14
+2026-12,Gelderland,Rietmolen,0,1,0,0,1,14
+2026-12,Drenthe,Rolde,0,0,1,0,1,14
+2026-12,Flevoland,Rutten,1,0,0,0,1,14
+2026-12,Fryslân,Ryptsjerk,0,0,1,0,1,14
+2026-12,Utrecht,Schalkwijk,0,1,0,0,1,14
+2026-12,Groningen,Scharmer,1,0,0,0,1,14
+2026-12,Groningen,Scheemda,0,0,1,0,1,14
+2026-12,Noord-Holland,Schermerhorn,0,1,0,0,1,14
+2026-12,Fryslân,Schiermonnikoog,0,0,1,0,1,14
+2026-12,Limburg,Schinnen,0,1,0,0,1,14
+2026-12,Groningen,Sebaldeburen,0,0,1,0,1,14
+2026-12,Limburg,Siebengewald,1,0,0,0,1,14
+2026-12,Noord-Holland,Sijbekarspel,0,1,0,0,1,14
+2026-12,Limburg,Simpelveld,0,1,0,0,1,14
+2026-12,Noord-Brabant,Sint Agatha,0,1,0,0,1,14
+2026-12,Noord-Holland,Sint Maartensbrug,0,1,0,0,1,14
+2026-12,Zeeland,Sirjansland,0,1,0,0,1,14
+2026-12,Fryslân,Sloten,1,0,0,0,1,14
+2026-12,Utrecht,Snelrewaard,0,1,0,0,1,14
+2026-12,Noord-Brabant,Soerendonk,0,1,0,0,1,14
+2026-12,Noord-Brabant,Stevensbeek,0,1,0,0,1,14
+2026-12,Limburg,Stevensweert,0,1,0,0,1,14
+2026-12,Drenthe,Stieltjeskanaal,0,0,1,0,1,14
+2026-12,Noord-Holland,Stompetoren,0,1,0,0,1,14
+2026-12,Gelderland,Stroe,0,1,0,0,1,14
+2026-12,Fryslân,Stroobos,1,0,0,0,1,14
+2026-12,Fryslân,Surhuisterveen,1,0,0,0,1,14
+2026-12,Zuid-Holland,Ter Heijde,0,1,0,0,1,14
+2026-12,Fryslân,Terband,1,0,0,0,1,14
+2026-12,Gelderland,Teuge,0,1,0,0,1,14
+2026-12,Limburg,Thorn,0,1,0,0,1,14
+2026-12,Zuid-Holland,Tinte,0,1,0,0,1,14
+2026-12,Groningen,Tolbert,1,0,0,0,1,14
+2026-12,Fryslân,Tytsjerk,0,0,1,0,1,14
+2026-12,Noord-Holland,Uitdam,0,1,0,0,1,14
+2026-12,Groningen,Ulrum,1,0,0,0,1,14
+2026-12,Drenthe,Veenhuizen,1,0,0,0,1,14
+2026-12,Drenthe,Veeningen,1,0,0,0,1,14
+2026-12,Noord-Brabant,Vessem,0,1,0,0,1,14
+2026-12,Noord-Brabant,Vianen (Noord-Brabant),0,1,0,0,1,14
+2026-12,Gelderland,Vierakker,0,1,0,0,1,14
+2026-12,Drenthe,Vledder,1,0,0,0,1,14
+2026-12,Zuid-Holland,Vlist,1,0,0,0,1,14
+2026-12,Limburg,Vlodrop,0,1,0,0,1,14
+2026-12,Zuid-Holland,Vondelingenplaat,1,0,0,0,1,14
+2026-12,Gelderland,Voorst (Oude IJsselstreek),0,1,0,0,1,14
+2026-12,Gelderland,Vragender,0,1,0,0,1,14
+2026-12,Overijssel,Vriezenveen,0,1,0,0,1,14
+2026-12,Noord-Brabant,Waardhuizen,0,1,0,0,1,14
+2026-12,Gelderland,Wadenoijen,0,1,0,0,1,14
+2026-12,Zeeland,Walsoorden,0,1,0,0,1,14
+2026-12,Gelderland,Wamel,0,1,0,0,1,14
+2026-12,Overijssel,Wanneperveen,1,0,0,0,1,14
+2026-12,Limburg,Wanssum,1,0,0,0,1,14
+2026-12,Drenthe,Wapserveen,0,0,1,0,1,14
+2026-12,Drenthe,Wateren,1,0,0,0,1,14
+2026-12,Utrecht,Waverveen,0,1,0,0,1,14
+2026-12,Limburg,Well (Limburg),0,0,1,0,1,14
+2026-12,Fryslân,Wergea,0,0,1,0,1,14
+2026-12,Noord-Holland,Westbeemster,0,1,0,0,1,14
+2026-12,Utrecht,Westbroek,1,0,0,0,1,14
+2026-12,Groningen,Westerbroek,1,0,0,0,1,14
+2026-12,Fryslân,Westergeast,0,0,1,0,1,14
+2026-12,Zeeland,Westkapelle,0,1,0,0,1,14
+2026-12,Limburg,Wijnandsrade,0,1,0,0,1,14
+2026-12,Groningen,Wildervank,0,0,1,0,1,14
+2026-12,Overijssel,Willemsoord,1,0,0,0,1,14
+2026-12,Fryslân,Winsum (Fryslân),0,0,1,0,1,14
+2026-12,Noord-Brabant,Wintelre,0,1,0,0,1,14
+2026-12,Zeeland,Wissenkerke,1,0,0,0,1,14
+2026-12,Noord-Brabant,Woensdrecht,0,1,0,0,1,14
+2026-12,Groningen,Woldendorp,1,0,0,0,1,14
+2026-12,Fryslân,Wons,0,0,1,0,1,14
+2026-12,Overijssel,Zalk,1,0,0,0,1,14
+2026-12,Gelderland,Zieuwent,1,0,0,0,1,14
+2026-12,Zeeland,Zonnemaire,0,1,0,0,1,14
+2026-12,Zeeland,Zoutelande,1,0,0,0,1,14
+2026-12,Noord-Holland,Zuiderwoude,0,1,0,0,1,14
+2026-12,Overijssel,Zuidveen,0,0,1,0,1,14
+2026-12,Fryslân,Zurich,0,1,0,0,1,14
+2026-12,Drenthe,Zwartemeer,0,0,1,0,1,14
+2026-12,Drenthe,Zweeloo,0,0,1,0,1,14
