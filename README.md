@@ -11,9 +11,13 @@ openbare meldingen op [p2000overzicht.nl](https://p2000overzicht.nl/cijfers). Vr
 | `data/cijfers.json` | alles, met uitleg en licentie |
 
 Kolommen: `maand` (JJJJ-MM), `provincie`, `plaats`, `brandweer`, `ambulance`, `politie`, `onbekend`,
-`totaal` en `dagen_geteld`. De telling begon op 10 november 2026, dus de eerste maand is niet volledig:
+`totaal` en `dagen_geteld`. De telling begint op 13 november 2026, dus de eerste maand is niet volledig:
 deel door `dagen_geteld` om maanden te vergelijken. Het is een telling van wat P2000 publiek maakt, geen
 officiële cijfers van de veiligheidsregio's.
+
+Sinds 24 december 2026 tellen ambulances die zonder noodgeval ergens gaan klaarstaan niet meer mee, ook niet
+in eerdere maanden. De aantallen zijn daardoor lager dan in oudere versies van deze bestanden, vooral in
+Voorburg, Nootdorp en Naaldwijk.
 
 Deze map wordt elke week bijgewerkt (zie `.github/workflows/bijwerken.yml`). De actuele bestanden staan
 ook op `https://p2000overzicht.nl/data/` (zelfde namen).
